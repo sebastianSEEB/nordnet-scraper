@@ -1,9 +1,23 @@
 {
   "slug": "telenor-tel-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/telenor-tel-xosl",
-  "scraped_at": "2026-11-28T11:09:01.424501+00:00",
+  "scraped_at": "2026-11-28T19:21:43.357275+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "01df1082efe037ef",
+      "author": "MrRokke",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrrokke",
+      "posted_relative": "for 5 min siden",
+      "text": "Hvor mange mb linje prater vi om på starlink? Er det samme linje eller kan man velge.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 85,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,41 @@
 {
   "slug": "hafnia-hafni-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hafnia-hafni-xosl",
-  "scraped_at": "2026-11-28T11:03:55.024155+00:00",
+  "scraped_at": "2026-11-28T19:16:31.216689+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "e26adc44c8e69e66",
+      "author": "Bjorge Flopp",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bjorge-flopp",
+      "posted_relative": null,
+      "text": "24. nov. Bra podcast, men skulle gjerne sett at dere satt av litt mer tid til å diskutere utbyttecaset til Hafnia. Nå drukner stikket i din co-hosts iver etter å snakke videre om Jacktelsalget.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 193,
+      "has_link": false
+    },
+    {
+      "key": "528e2a7ff7190ffc",
+      "author": "Rabbaghast",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rabbaghast",
+      "posted_relative": null,
+      "text": "24. nov. Første kvartal av 2027, vilken dato blir det? Tenker å få en go posisjon før da. (Med tanke på utbytte og extra aksjer) Takk. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        3
+      ],
+      "links": [],
+      "char_count": 154,
+      "has_link": false
+    }
+  ]
 }
