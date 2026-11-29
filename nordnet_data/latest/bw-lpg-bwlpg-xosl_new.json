@@ -1,9 +1,40 @@
 {
   "slug": "bw-lpg-bwlpg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/bw-lpg-bwlpg-xosl",
-  "scraped_at": "2026-11-29T00:54:44.689389+00:00",
+  "scraped_at": "2026-11-29T08:06:14.667790+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "134a3743908fb2b6",
+      "author": "ALLVIS",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/allvis",
+      "posted_relative": null,
+      "text": "25. nov. BW offshore, kan være av interesse, legger link her , om ikke annet, så ser man god drift i BW generelt.https://www.nordnet.no/market/news/a4816aae-405c-4f50-890d-7e5e9fa500dd",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [
+        "https://www.nordnet.no/market/news/a4816aae-405c-4f50-890d-7e5e9fa500dd"
+      ],
+      "char_count": 184,
+      "has_link": true
+    },
+    {
+      "key": "c07db4fd7efe730a",
+      "author": "ALLVIS",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/allvis",
+      "posted_relative": null,
+      "text": "25. nov. har du ikke hørt at julenissen mistet maska si?;-)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 59,
+      "has_link": false
+    }
+  ]
 }
