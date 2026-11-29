@@ -1,9 +1,39 @@
 {
   "slug": "constellation-oil-services-holding-cosh-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/constellation-oil-services-holding-cosh-xosl",
-  "scraped_at": "2026-11-29T08:08:20.202819+00:00",
+  "scraped_at": "2026-11-29T17:19:29.991097+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "5c41ba243932c0e9",
+      "author": "Bearto",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bearto",
+      "posted_relative": null,
+      "text": "25. nov. Var deres innehav låst opp til nå? Kursen var konstant høyere under våren?",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 83,
+      "has_link": false
+    },
+    {
+      "key": "efad4c9088ae5b18",
+      "author": "Verdens sterkeste bjørn",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/verdens-sterkeste-bjrn",
+      "posted_relative": null,
+      "text": "25. nov. er kursen flat til tross for at den har gått ex-utbytte?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        10
+      ],
+      "links": [],
+      "char_count": 65,
+      "has_link": false
+    }
+  ]
 }
