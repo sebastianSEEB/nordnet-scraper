@@ -1,9 +1,42 @@
 {
   "slug": "reach-subsea-reach-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/reach-subsea-reach-xosl",
-  "scraped_at": "2026-11-28T19:23:55.923835+00:00",
+  "scraped_at": "2026-11-29T01:01:56.477848+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "12686126e0088642",
+      "author": "h3nk1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/h3nk1",
+      "posted_relative": "for 4 t siden",
+      "text": "Les og nyt: https://www.nrk.no/vestfoldogtelemark/kan-bli-norges-store-skipseventyr-_-bygger-30-ubemannede-skip-1.18083345",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.nrk.no/vestfoldogtelemark/kan-bli-norges-store-skipseventyr-_-bygger-30-ubemannede-skip-1.18083345"
+      ],
+      "char_count": 122,
+      "has_link": true
+    },
+    {
+      "key": "3cd3ee5ffc9acd04",
+      "author": "Marineromarine",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/marineromarine",
+      "posted_relative": "for 5 t siden",
+      "text": "https://www.nrk.no/vestfoldogtelemark/kan-bli-norges-store-skipseventyr-_-bygger-30-ubemannede-skip-1.18083345",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [
+        "https://www.nrk.no/vestfoldogtelemark/kan-bli-norges-store-skipseventyr-_-bygger-30-ubemannede-skip-1.18083345"
+      ],
+      "char_count": 110,
+      "has_link": true
+    }
+  ]
 }
