@@ -1,9 +1,25 @@
 {
   "slug": "norbit-norbt-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norbit-norbt-xosl",
-  "scraped_at": "2026-11-29T17:19:14.254432+00:00",
+  "scraped_at": "2026-11-29T23:30:26.923782+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "19537f33a3fecab3",
+      "author": "Kjernekar",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kjernekar",
+      "posted_relative": "for 4 t siden",
+      "text": "Ja Folketrygdfondet låner ut aksjer, de har fått pepper om dette tidligere, da svarer de at de låner hvis de kan tjene på det.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 126,
+      "has_link": false
+    }
+  ]
 }
