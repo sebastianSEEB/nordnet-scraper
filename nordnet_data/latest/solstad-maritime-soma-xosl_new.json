@@ -1,9 +1,54 @@
 {
   "slug": "solstad-maritime-soma-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/solstad-maritime-soma-xosl",
-  "scraped_at": "2026-11-30T05:04:39.781772+00:00",
+  "scraped_at": "2026-11-30T16:42:10.763748+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "ee2d898e15c96b00",
+      "author": "AndersLys",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/anderslys",
+      "posted_relative": "for 7 t siden",
+      "text": "Merkelige greier, bra sikker på at jeg ikke la inn kjøpet mitt på 28,45",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 71,
+      "has_link": false
+    },
+    {
+      "key": "1f52b2cf349db4af",
+      "author": "victoriawin",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/victoriawin",
+      "posted_relative": "for 8 t siden",
+      "text": "Har handelen stoppet? Hvorfor? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        5
+      ],
+      "links": [],
+      "char_count": 50,
+      "has_link": false
+    },
+    {
+      "key": "0800b18b0be9b33b",
+      "author": "uklar",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/uklar",
+      "posted_relative": "for 8 t siden",
+      "text": "Tilbakekjøpsprogram ✅",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 21,
+      "has_link": false
+    }
+  ]
 }

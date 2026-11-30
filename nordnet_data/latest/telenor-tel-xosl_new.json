@@ -1,9 +1,39 @@
 {
   "slug": "telenor-tel-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/telenor-tel-xosl",
-  "scraped_at": "2026-11-30T05:04:09.701602+00:00",
+  "scraped_at": "2026-11-30T16:41:37.942914+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "4464b05c9d520fba",
+      "author": "Ole Brum",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ole-brum",
+      "posted_relative": "for 8 t siden",
+      "text": "Starlink kan ikke matche fiber på stabilitet og kapasitet i tettbygde strøk. Telenor kan spisse markedsføringen og produktutviklingen mot områder der satellitt kommer til kort:  Finansavisen Stabilitet og forsinkelse: Fiber gir symmetrisk hastighet og minimal forsinkelse (latency), mens Starlink har delt båndbredde, lavere opplastingshastighet (typisk 10–30 Mbit/s) og er mer sårbar for værforhold og fysiske hindringer.  Finansavisen + 1 Hybridløsninger: Kombinere fiber og 5G for sømløs overgang og garantert oppetid, samt innendørs dekning – noe en utendørs satellittantenne ikke løser alene.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        1
+      ],
+      "links": [],
+      "char_count": 597,
+      "has_link": false
+    },
+    {
+      "key": "b33316a3d20faf45",
+      "author": "clanz",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/clanz",
+      "posted_relative": "for 3 t siden",
+      "text": "nei, men det er et alternativ for mange allikevel. Og teknologien blir bare bedre og bedre. Spørsmålet er vel hvor lenge disse satelittene holder før de må erstattes.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 166,
+      "has_link": false
+    }
+  ]
 }

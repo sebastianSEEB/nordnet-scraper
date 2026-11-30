@@ -1,9 +1,54 @@
 {
   "slug": "elkem-elk-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/elkem-elk-xosl",
-  "scraped_at": "2026-11-30T05:01:15.213811+00:00",
+  "scraped_at": "2026-11-30T16:38:34.012124+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "00c11c4817cc2f05",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": "for 3 t siden",
+      "text": "Tenker langsiktig jeg også. Denne blir en vinner, for den tålmodige, når prisene for silisium og ferrosilisium øker fremover. Den tid kommer, for sure. Have faith !",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 164,
+      "has_link": false
+    },
+    {
+      "key": "50c5a9af6b50c015",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": "for 1 t siden",
+      "text": "Er det fare for at vi bikker 33-grensen ila uken ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 50,
+      "has_link": false
+    },
+    {
+      "key": "0b5defc8cfb32a2c",
+      "author": "Tor01",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tor01",
+      "posted_relative": "for 1 t siden",
+      "text": "Prøver i dag :-)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 16,
+      "has_link": false
+    }
+  ]
 }

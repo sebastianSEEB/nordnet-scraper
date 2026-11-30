@@ -1,9 +1,25 @@
 {
   "slug": "solstad-offshore-soff-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/solstad-offshore-soff-xosl",
-  "scraped_at": "2026-11-30T04:59:59.600104+00:00",
+  "scraped_at": "2026-11-30T16:37:13.576061+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "97b3029cfcc02073",
+      "author": "Bragegu",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bragegu",
+      "posted_relative": "for 2 t siden",
+      "text": "https://www.dn.no/jus/aker/kistefos/ankesaken-mellom-sveaas-og-rokke-starter-november-2027/2-1-2081648",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.dn.no/jus/aker/kistefos/ankesaken-mellom-sveaas-og-rokke-starter-november-2027/2-1-2081648"
+      ],
+      "char_count": 102,
+      "has_link": true
+    }
+  ]
 }

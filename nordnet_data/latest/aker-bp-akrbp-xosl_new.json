@@ -1,9 +1,66 @@
 {
   "slug": "aker-bp-akrbp-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/aker-bp-akrbp-xosl",
-  "scraped_at": "2026-11-30T05:04:06.019252+00:00",
+  "scraped_at": "2026-11-30T16:41:33.873346+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "dbcefd98ece91f92",
+      "author": "Elchaval",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/elchaval",
+      "posted_relative": null,
+      "text": "26. nov. Litt \"hopium\" på morrakvisten: https://x.com/great_martis/status/2125775103720042613?a=gOc7YS1j5BhgS-YB82g&s=20",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://x.com/great_martis/status/2125775103720042613?a=gOc7YS1j5BhgS-YB82g&s=20"
+      ],
+      "char_count": 120,
+      "has_link": true
+    },
+    {
+      "key": "8085259ca9efbb45",
+      "author": "Thoralf",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/thoralf",
+      "posted_relative": null,
+      "text": "26. nov. · USAs krig med Iran og i tillegg krigen i Ukraina gjorde at jeg tok et kjøpsstopp for olje/gass-selskaper på grunn av de høye kursene. Nå begynner det å bli kjøpsläge igjen om man er langsiktig og vil ha en bra utbytteaksje i porteføljen.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 248,
+      "has_link": false
+    },
+    {
+      "key": "a2fe64a0dfaab21f",
+      "author": "Miguel.",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/miguel-1",
+      "posted_relative": null,
+      "text": "26. nov. Hva tror folk om kursen her, skal vi lenger ned eller er det lurt å kjøpe seg inn nå. Jeg har en GAV på 316kr",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        8
+      ],
+      "links": [],
+      "char_count": 118,
+      "has_link": false
+    },
+    {
+      "key": "7e0e27a07edfc396",
+      "author": "StockGod",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stockgod",
+      "posted_relative": "for 1 t siden",
+      "text": "5mil bare? skal inn med 10 nå snart",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 35,
+      "has_link": false
+    }
+  ]
 }

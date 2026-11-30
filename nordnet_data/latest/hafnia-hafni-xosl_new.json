@@ -1,9 +1,39 @@
 {
   "slug": "hafnia-hafni-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hafnia-hafni-xosl",
-  "scraped_at": "2026-11-30T04:59:10.585917+00:00",
+  "scraped_at": "2026-11-30T16:36:20.543708+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "6111021c11ba1548",
+      "author": "O skorpio",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/o-skorpio",
+      "posted_relative": null,
+      "text": "26. nov. Dette blir spennende, en annen ting man må huske på er at Torm kursen vises i DKK, ergo gange med ca 1,5. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        3
+      ],
+      "links": [],
+      "char_count": 134,
+      "has_link": false
+    },
+    {
+      "key": "3fa75f744c5fe889",
+      "author": "The Mechanic",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/the-mechanic",
+      "posted_relative": null,
+      "text": "26. nov. · Du vet vel at det vedtatte utbyttet er reflektert i aksjekursen? Det er ikke gratis",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 94,
+      "has_link": false
+    }
+  ]
 }

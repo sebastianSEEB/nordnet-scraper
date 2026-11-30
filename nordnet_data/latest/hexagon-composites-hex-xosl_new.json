@@ -1,22 +1,59 @@
 {
   "slug": "hexagon-composites-hex-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hexagon-composites-hex-xosl",
-  "scraped_at": "2026-11-30T05:03:00.355265+00:00",
+  "scraped_at": "2026-11-30T16:40:26.505583+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 1,
+  "total_posts_on_page": 9,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "8e3f99da6f401856",
-      "author": "Zagam",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/zagam",
-      "posted_relative": "for 4 t siden · Endret",
-      "text": "· Jeg er ikke veldig bekymret etter å ha lest om CCFTs salgsnettverksandeler av hele lastebilmarkedet (~6%) eller gasslastebilmarkedet (~30%) og hvordan lastebilkjøperne bestemmer hvilke drivstoffsystemer som skal installeres (leveringshastighet, det å ikke ville være avhengig av én leverandør, letteste gasstanker for maksimal rekkevidde, god historisk merittliste vs. nye \"uprøvde\" gasstanker i drift i 1 år osv.) og at X15N og drivstoffsystemer selges separat og hva som skjer hvis det blir en større adopsjon av den nye X15N-motoren (bedre volum selv om noe markedsandeler tapes). Spesielt når det er sterk støtte for Hexagons mobile rørledningsvirksomhet fra datasentre og gassleveranser til den økende mengden bensinstasjoner (takket være X15N) som ikke har en gassrørforbindelse enda.",
+      "key": "cdbb74badb1c43a8",
+      "author": "fiskarta",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fiskarta",
+      "posted_relative": null,
+      "text": "26. nov. Fant denne på ett annet forum, mye som kan bli stang inn for Hex nå: Saksdokumenter til et møte i Lyon County 10. november beskriver et anlegg som skal komprimere rørledningsgass og laste den på trailere for transport til et kraftproduksjonsanlegg i nabofylket Storey County. Certarus er oppgitt som forventet operatør, og planlagt driftsperiode er omtrent tre–fem år. Dokumentene beskriver en søknad, ikke en bekreftet ferdig godkjenning. https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_11102026-2134?utm_source=chatgpt.com Vis 1 kommentar til",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        15,
+        2
+      ],
+      "links": [
+        "https://www.lyon-county.org/AgendaCenter/ViewFile/Agenda/_11102026-2134?utm_source=chatgpt.com"
+      ],
+      "char_count": 563,
+      "has_link": true
+    },
+    {
+      "key": "eaafa240f25430f2",
+      "author": "fiskarta",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fiskarta",
+      "posted_relative": "for 9 t siden",
+      "text": "Amazon har fått tillatelse til 280 gassdrevne generatorer ved et datasenter i Pennsylvania. Tillatelsen gjelder fase 2 ved Keystone Trade Center i Falls Township, og omfatter også tre dieseldrevne nødgeneratorer. https://pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-48/56_48_not.pdf?utm_source=chatgpt.com Enda en plass hvor det kan åpne seg opp muligheter for Hex.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        17
+      ],
+      "links": [
+        "https://pacodeandbulletin.gov/secure/pabulletin/data/vol56/56-48/56_48_not.pdf?utm_source=chatgpt.com"
+      ],
+      "char_count": 374,
+      "has_link": true
+    },
+    {
+      "key": "b9e628037563eaec",
+      "author": "ælgoksen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lgoksen",
+      "posted_relative": null,
+      "text": "26. nov. Veldig spennende nytt for HEX! Storkunden REV LNG inngår partnerskap for å forsyne nye AI-datasentre i USA med mobil gass, fordi faste rørledninger og strømnett ligger flere år etter skjema. REV LNG er en av de største kjøperne av Hexagon Agilitys Mobile Pipeline-moduler. Når de nå skalerer opp for å dekke datasenter-boomen, bør det love veldig godt for nye, store utstyrsordre til Hexagon fremover",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
       "links": [],
-      "char_count": 792,
+      "char_count": 409,
       "has_link": false
     }
   ]

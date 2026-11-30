@@ -1,9 +1,40 @@
 {
   "slug": "storebrand-stb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/storebrand-stb-xosl",
-  "scraped_at": "2026-11-30T05:04:32.408112+00:00",
+  "scraped_at": "2026-11-30T16:42:02.713497+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "46eeb6e52c3bc281",
+      "author": "Adr00n",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/adr00n",
+      "posted_relative": "for 1 t siden",
+      "text": "17% i år uten utbytte Tar gjerne dette neste år også jeg 😊",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 58,
+      "has_link": false
+    },
+    {
+      "key": "6e6cbfe82c50411f",
+      "author": "Sasha15",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sasha15",
+      "posted_relative": "for 2 t siden",
+      "text": "Kjedelig kursutvikling 🤔",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 24,
+      "has_link": false
+    }
+  ]
 }

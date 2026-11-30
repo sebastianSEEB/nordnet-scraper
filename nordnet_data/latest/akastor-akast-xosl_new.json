@@ -1,9 +1,25 @@
 {
   "slug": "akastor-akast-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/akastor-akast-xosl",
-  "scraped_at": "2026-11-30T05:03:35.037100+00:00",
+  "scraped_at": "2026-11-30T16:41:01.753490+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "cf91a6b5613ea378",
+      "author": "CP_1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cp_1",
+      "posted_relative": "for 6 t siden",
+      "text": "ja, de gir jo svært gode utbytter. kr. 4,90 bare i 2026",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 55,
+      "has_link": false
+    }
+  ]
 }

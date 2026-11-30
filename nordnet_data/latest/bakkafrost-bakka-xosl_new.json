@@ -1,9 +1,38 @@
 {
   "slug": "bakkafrost-bakka-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/bakkafrost-bakka-xosl",
-  "scraped_at": "2026-11-30T05:01:34.417446+00:00",
+  "scraped_at": "2026-11-30T16:38:54.877658+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "6878a3ef2d00a432",
+      "author": "vetikke4",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vetikke4",
+      "posted_relative": "for 1 døgn siden",
+      "text": "Hvorfor var bakkafrost så veldig mye høyere i 2024 og etter det så har den vært så lav? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 107,
+      "has_link": false
+    },
+    {
+      "key": "18baa0c45fe0588c",
+      "author": "splashell",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/splashell",
+      "posted_relative": "for 2 min siden",
+      "text": "· Handelsvolumet er enormt, kan være en indikasjon på en nær kapitulasjonsbunn.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 79,
+      "has_link": false
+    }
+  ]
 }

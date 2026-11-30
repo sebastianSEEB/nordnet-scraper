@@ -1,9 +1,68 @@
 {
   "slug": "vend-marketplaces-vend-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/vend-marketplaces-vend-xosl",
-  "scraped_at": "2026-11-30T05:00:37.148007+00:00",
+  "scraped_at": "2026-11-30T16:37:53.472680+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "210897bb6730b8a2",
+      "author": "EP00",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ep00",
+      "posted_relative": null,
+      "text": "26. nov. Spørsmål til alle som er bull på VEND. Selv om AI-trusselen potensielt er overvurdert, kan AI frykten i markedet vare i mange år fremover. Regner dere med god avkastning på dagens multippel, eller er dere avhengige av reprising i deres prognoser?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        8
+      ],
+      "links": [],
+      "char_count": 255,
+      "has_link": false
+    },
+    {
+      "key": "5fe2f88ce883b657",
+      "author": "tronsan",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tronsan",
+      "posted_relative": "for 5 t siden",
+      "text": "er vel optismisk når selskapet nå er verdsatt til mellom 25-30 gangeren ? Ikke mye oppgang her nei, men kanskje tvert i mot når selskapet ikke leverer ...",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 154,
+      "has_link": false
+    },
+    {
+      "key": "3e6cdf7b67421ea3",
+      "author": "Shearer1989",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/shearer1989",
+      "posted_relative": "for 7 t siden",
+      "text": "Skal kjøpes ca. 185.000 aksjer pr. dag fram til og med 31.mars gitt snittkurs 240.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 82,
+      "has_link": false
+    },
+    {
+      "key": "580655a9628a7d81",
+      "author": "Rockeseller",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rockeseller",
+      "posted_relative": null,
+      "text": "26. nov. Vends shortandel gått ned enda bittelitt fra 4,68 til 4,60 %",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 69,
+      "has_link": false
+    }
+  ]
 }

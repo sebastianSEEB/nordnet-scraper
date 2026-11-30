@@ -1,9 +1,83 @@
 {
   "slug": "dno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dno-xosl",
-  "scraped_at": "2026-11-30T05:02:37.991710+00:00",
+  "scraped_at": "2026-11-30T16:40:01.889978+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 5,
+  "posts": [
+    {
+      "key": "6f69035fc16cef19",
+      "author": "Chapman12",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/chapman12",
+      "posted_relative": "for 2 t siden",
+      "text": "· Detta verkar inte bra: https://www.ninanews.net/website/News/Details?Key=1328351 https://peregraf.com/en/news/13150 Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        3
+      ],
+      "links": [
+        "https://peregraf.com/en/news/13150",
+        "https://www.ninanews.net/website/News/Details?Key=1328351"
+      ],
+      "char_count": 137,
+      "has_link": true
+    },
+    {
+      "key": "b45d7a3d50d7b0a5",
+      "author": "Esir",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/esir",
+      "posted_relative": null,
+      "text": "Mindre enn ett minutt siden Tja hva som er sikkert? Produksjonen i Sør-Irak er:  Kraftig redusert, ifølge kilder …..Reuters «har snakket med».  . Utskipning fra de sørlige terminalene:  Det bekrefter ikke om terminalene er helt stengt eller hvor mange tankskip som faktisk laster. . Eksport gjennom Hormuz:  Ikke normal for Irak samlet sett, fordi landet er avhengig av denne ruten og produksjonen allerede er kraftig kuttet.  . Iraks oljeinntekter:  En separat NRK-melding omtaler et fall på rundt 70 prosent, noe som understøtter at eksportforstyrrelsene er alvorlige.  .  Jeg skulle for egen regning anta: Iraks regjering og SOMO ikke provosere Tyrkia til å stenge ledningen i nord en gang til…… det var et helvetes strev å få den åpnet sist😊 . Dagens eksportforhold er amputerte  ……... mens en ny konflikt entydig er ett «No Way Out»-senario…..for oljen.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 858,
+      "has_link": false
+    },
+    {
+      "key": "6847cbf389471a2a",
+      "author": "Mattias Karlsson",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mattias-karlsson",
+      "posted_relative": "for 3 t siden",
+      "text": "· De har ingen nettolån etter dette kvartalet. Jeg hørte på kvartalspresentasjonen, og de bekreftet at utbytte blir diskutert. Det er på tide å gi mer tilbake til aksjonærene, slik andre i Norge allerede har gjort, som Vår Energi og OKEA. Jeg vil ha NOK 0,50 per aksje NÅ!",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 272,
+      "has_link": false
+    },
+    {
+      "key": "d0ad2e00b2ab22d8",
+      "author": "Huskis56",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/huskis56",
+      "posted_relative": "for 1 t siden",
+      "text": "Er her nor nytt på gang med oljeeksporten fra Kurdistan. Noe med litt hold i.?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 78,
+      "has_link": false
+    },
+    {
+      "key": "ecec1080b9095acb",
+      "author": "stian1992",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stian1992",
+      "posted_relative": "for 1 t siden",
+      "text": "Høres ikke bra ut nei. Drar mye ned om kontantstrømmen derifra stopper opp.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 75,
+      "has_link": false
+    }
+  ]
 }
