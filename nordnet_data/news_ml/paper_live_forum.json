@@ -1,40 +1,7 @@
 {
  "started": "2026-10-30",
- "cash": 320.19794,
+ "cash": 37743.200929,
  "positions": [
-  {
-   "ticker": "NSKOG.OL",
-   "signal_date": "2026-11-13",
-   "entry_date": "2026-11-16",
-   "entry_px": 35.400002,
-   "shares": 357.191316,
-   "cost": 12669.912941,
-   "held": 9,
-   "p": 1.0,
-   "last_px": 36.599998
-  },
-  {
-   "ticker": "PRS.OL",
-   "signal_date": "2026-11-13",
-   "entry_date": "2026-11-16",
-   "entry_px": 0.246223,
-   "shares": 51354.135565,
-   "cost": 12669.912941,
-   "held": 9,
-   "p": 0.978495,
-   "last_px": 0.201203
-  },
-  {
-   "ticker": "OKEA.OL",
-   "signal_date": "2026-11-13",
-   "entry_date": "2026-11-16",
-   "entry_px": 46.349998,
-   "shares": 272.806333,
-   "cost": 12669.912941,
-   "held": 9,
-   "p": 0.967742,
-   "last_px": 47.0
-  },
   {
    "ticker": "PLSV.OL",
    "signal_date": "2026-11-17",
@@ -42,9 +9,9 @@
    "entry_px": 49.0,
    "shares": 253.208172,
    "cost": 12432.064572,
-   "held": 7,
+   "held": 8,
    "p": 1.0,
-   "last_px": 49.549999
+   "last_px": 51.0
   },
   {
    "ticker": "TOM.OL",
@@ -53,9 +20,9 @@
    "entry_px": 92.150002,
    "shares": 134.641348,
    "cost": 12432.064572,
-   "held": 7,
+   "held": 8,
    "p": 0.978261,
-   "last_px": 81.25
+   "last_px": 82.599998
   },
   {
    "ticker": "VEND.OL",
@@ -64,9 +31,9 @@
    "entry_px": 227.0,
    "shares": 54.657271,
    "cost": 12432.064572,
-   "held": 7,
+   "held": 8,
    "p": 0.956522,
-   "last_px": 225.600006
+   "last_px": 228.0
   },
   {
    "ticker": "SCATC.OL",
@@ -75,9 +42,9 @@
    "entry_px": 85.5,
    "shares": 143.828922,
    "cost": 12322.016888,
-   "held": 6,
+   "held": 7,
    "p": 1.0,
-   "last_px": 83.349998
+   "last_px": 83.900002
   },
   {
    "ticker": "DOFG.OL",
@@ -86,12 +53,31 @@
    "entry_px": 129.395947,
    "shares": 95.03677,
    "cost": 12322.016888,
-   "held": 6,
+   "held": 7,
    "p": 0.989362,
-   "last_px": 133.899994
+   "last_px": 137.800003
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "ticker": "BNOR.OL",
+   "signal_date": "2026-11-27",
+   "alloc": 12425.420575,
+   "p": 1.0
+  },
+  {
+   "ticker": "YAR.OL",
+   "signal_date": "2026-11-27",
+   "alloc": 12425.420575,
+   "p": 0.989583
+  },
+  {
+   "ticker": "RING.OL",
+   "signal_date": "2026-11-27",
+   "alloc": 12425.420575,
+   "p": 0.979167
+  }
+ ],
  "closed": [
   {
    "ticker": "ENDUR.OL",
@@ -196,6 +182,45 @@
    "last_px": 385.799988,
    "exit_date": "2026-11-18",
    "ret": -0.002186
+  },
+  {
+   "ticker": "NSKOG.OL",
+   "signal_date": "2026-11-13",
+   "entry_date": "2026-11-16",
+   "entry_px": 35.400002,
+   "shares": 357.191316,
+   "cost": 12669.912941,
+   "held": 10,
+   "p": 1.0,
+   "last_px": 37.099998,
+   "exit_date": "2026-11-27",
+   "ret": 0.043835
+  },
+  {
+   "ticker": "PRS.OL",
+   "signal_date": "2026-11-13",
+   "entry_date": "2026-11-16",
+   "entry_px": 0.246223,
+   "shares": 51354.135565,
+   "cost": 12669.912941,
+   "held": 10,
+   "p": 0.978495,
+   "last_px": 0.21343,
+   "exit_date": "2026-11-27",
+   "ret": -0.136647
+  },
+  {
+   "ticker": "OKEA.OL",
+   "signal_date": "2026-11-13",
+   "entry_date": "2026-11-16",
+   "entry_px": 46.349998,
+   "shares": 272.806333,
+   "cost": 12669.912941,
+   "held": 10,
+   "p": 0.967742,
+   "last_px": 48.700001,
+   "exit_date": "2026-11-27",
+   "ret": 0.046503
   }
  ],
  "equity": [
@@ -278,7 +303,11 @@
   {
    "date": "2026-11-26",
    "equity": 97078.201269
+  },
+  {
+   "date": "2026-11-27",
+   "equity": 99403.3646
   }
  ],
- "last_date": "2026-11-26"
+ "last_date": "2026-11-27"
 }
