@@ -1,9 +1,38 @@
 {
   "slug": "kitron-kit-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kitron-kit-xosl",
-  "scraped_at": "2026-11-30T19:44:18.409091+00:00",
+  "scraped_at": "2026-12-01T07:26:50.055299+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "5e1d7758f29e51e7",
+      "author": "oliverrrr999",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/oliverrrr999",
+      "posted_relative": "for 9 t siden",
+      "text": "Nope, heller for tidlig da jeg ville venta til den bryter gjennom 90",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 68,
+      "has_link": false
+    },
+    {
+      "key": "ec947d103b1c3b27",
+      "author": "Samuevj",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/samuevj",
+      "posted_relative": "for 10 t siden",
+      "text": "Er det forseint å kjøpe seg inn no Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 54,
+      "has_link": false
+    }
+  ]
 }

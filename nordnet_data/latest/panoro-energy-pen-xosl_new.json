@@ -1,9 +1,28 @@
 {
   "slug": "panoro-energy-pen-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/panoro-energy-pen-xosl",
-  "scraped_at": "2026-11-30T19:44:22.104820+00:00",
+  "scraped_at": "2026-12-01T07:26:54.149206+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "6f5c03ea3e8d02e6",
+      "author": "Skontorp",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/skontorp",
+      "posted_relative": null,
+      "text": "27. nov. Hyggelig omtale i pengepodden i gårsdagens episode med Teodor Sveen-Nilsen. Kjent toppvalg for han og SB1 markets, men likevel fint å få løftet i populære podder; https://podcasts.apple.com/no/podcast/pengepodden/id1001063872?l=nb&i=1000804174831 Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        9,
+        3
+      ],
+      "links": [
+        "https://podcasts.apple.com/no/podcast/pengepodden/id1001063872?l=nb&i=1000804174831"
+      ],
+      "char_count": 275,
+      "has_link": true
+    }
+  ]
 }

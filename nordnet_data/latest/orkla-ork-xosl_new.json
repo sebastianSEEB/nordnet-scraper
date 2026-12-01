@@ -1,9 +1,64 @@
 {
   "slug": "orkla-ork-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/orkla-ork-xosl",
-  "scraped_at": "2026-11-30T19:48:06.409087+00:00",
+  "scraped_at": "2026-12-01T07:30:38.576281+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "772452a1c725e718",
+      "author": "NoPressure",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nopressure",
+      "posted_relative": "for 57 min siden",
+      "text": "Er det noen her ute som kan forklare hvorfor det er ingen merkbar reaksjon på at Orkla selger HSNG ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 100,
+      "has_link": false
+    },
+    {
+      "key": "2e29c0b87af43cf7",
+      "author": "ruuno88",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ruuno88",
+      "posted_relative": null,
+      "text": "26. nov. Etterpåklokskap, er jo varslet i 6 måneder. Se Felix phrenn sine videoer. Ex banker",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 92,
+      "has_link": false
+    },
+    {
+      "key": "c98ede68fe549faa",
+      "author": "Ophon",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ophon",
+      "posted_relative": "for 54 min siden",
+      "text": "Utgjør litt under 60 øre per aksje så er vell ikke så mye å reagere på :)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 73,
+      "has_link": false
+    },
+    {
+      "key": "83647995d0261007",
+      "author": "Kodda",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kodda",
+      "posted_relative": "for 10 t siden",
+      "text": "Jeg er også med og vært med lenge",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 33,
+      "has_link": false
+    }
+  ]
 }

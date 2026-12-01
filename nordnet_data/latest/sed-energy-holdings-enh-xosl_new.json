@@ -1,9 +1,39 @@
 {
   "slug": "sed-energy-holdings-enh-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sed-energy-holdings-enh-xosl",
-  "scraped_at": "2026-11-30T19:45:28.430590+00:00",
+  "scraped_at": "2026-12-01T07:27:59.935278+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "1598b5dd11e0297d",
+      "author": "AuroraEdge",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/auroraedge",
+      "posted_relative": "for 20 t siden · Endret",
+      "text": "Virker som det er noen større som selger seg ut, kjøres større ordre. Utnytter det, påfyll her☺️ Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        4
+      ],
+      "links": [],
+      "char_count": 116,
+      "has_link": false
+    },
+    {
+      "key": "dc75dcc939e4ddc6",
+      "author": "HeikenHei",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/heikenhei",
+      "posted_relative": "for 5 min siden",
+      "text": "Store ut og du inn ? Invers moment teori ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 42,
+      "has_link": false
+    }
+  ]
 }
