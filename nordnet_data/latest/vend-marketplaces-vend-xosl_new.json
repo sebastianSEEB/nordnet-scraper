@@ -1,38 +1,53 @@
 {
   "slug": "vend-marketplaces-vend-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/vend-marketplaces-vend-xosl",
-  "scraped_at": "2026-12-01T07:26:42.290045+00:00",
+  "scraped_at": "2026-12-02T03:32:40.096681+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 2,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "9e328f58c772e5ac",
+      "key": "0d548eee9ec39f83",
       "author": "Leo95",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/leo95",
-      "posted_relative": "for 15 min siden",
-      "text": "Tålmodighetsprøve fra øverste hylle denne.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 42,
-      "has_link": false
-    },
-    {
-      "key": "3bb7b3b5a31a2fda",
-      "author": "Heimevernet",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/heimevernet",
-      "posted_relative": "for 1 t siden",
-      "text": "· Snu, for pokker",
+      "posted_relative": "for 15 t siden",
+      "text": "Virker å være surt for markedsplassene på børs denne uken. Etterdønninger fra økt bruk av agenter i USA under black friday shoppingen?  Mr market har voldsomme humørsvingninger for tiden. Mange meglerhus og analytikere er positive til Vend (ref dagens oppdateringer i morges). Det er jeg og, men det kan ta uventet lang tid før markedet ikke fortsetter å prise inn worst case scenarioer med tanke på AI. Skjer det ikke i 2027 så i 2028.  Hvor mange gidder å sitte i denne ut 2028? 🙋🏼‍♂️",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        1,
+        4,
         1
       ],
       "links": [],
-      "char_count": 17,
+      "char_count": 486,
+      "has_link": false
+    },
+    {
+      "key": "1499c5839ae0e9ab",
+      "author": "tangodeltahotel",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tangodeltahotel",
+      "posted_relative": "for 15 t siden",
+      "text": "Jeg gidder det",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 14,
+      "has_link": false
+    },
+    {
+      "key": "e9698db466bf7544",
+      "author": "Dinglekile",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dinglekile",
+      "posted_relative": "for 17 t siden",
+      "text": "fra når",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 7,
       "has_link": false
     }
   ]

@@ -1,9 +1,25 @@
 {
   "slug": "borregaard-brg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/borregaard-brg-xosl",
-  "scraped_at": "2026-12-01T07:29:47.020292+00:00",
+  "scraped_at": "2026-12-02T03:36:03.618558+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "c08a03be7fd54959",
+      "author": "otbmaster",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/otbmaster",
+      "posted_relative": null,
+      "text": "27. nov. Stortingets budsjett framlegger en dobling av omsetting av biodrivstoff for fiskeflåten .  Detter er vel et kjerneområde for Borregaard ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 146,
+      "has_link": false
+    }
+  ]
 }

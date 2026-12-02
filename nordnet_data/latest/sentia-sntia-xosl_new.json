@@ -1,9 +1,39 @@
 {
   "slug": "sentia-sntia-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sentia-sntia-xosl",
-  "scraped_at": "2026-12-01T07:31:01.450101+00:00",
+  "scraped_at": "2026-12-02T03:37:22.402711+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "384ba8fab2e3a4d2",
+      "author": "Pengesluk 2.0",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pengesluk-20",
+      "posted_relative": "for 16 t siden",
+      "text": "100 før jul? Gleder meg til Q4 og nye tall med NRK medregnet.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        11,
+        1
+      ],
+      "links": [],
+      "char_count": 61,
+      "has_link": false
+    },
+    {
+      "key": "ac65ce4c51431a45",
+      "author": "svartdrops",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/svartdrops",
+      "posted_relative": "for 13 t siden",
+      "text": "Aksjen som aldri slutter å imponere.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 36,
+      "has_link": false
+    }
+  ]
 }

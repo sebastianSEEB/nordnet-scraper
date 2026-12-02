@@ -1,9 +1,40 @@
 {
   "slug": "aker-bp-akrbp-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/aker-bp-akrbp-xosl",
-  "scraped_at": "2026-12-01T07:30:14.541646+00:00",
+  "scraped_at": "2026-12-02T03:36:33.345530+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "293ea1758567616d",
+      "author": "trubaduren64",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trubaduren64",
+      "posted_relative": "for 7 t siden",
+      "text": "Anbefalt investering for neste år av pareto for svært god mulighet for store utbytter for det nye året 🙏",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 104,
+      "has_link": false
+    },
+    {
+      "key": "f05c684678d065d5",
+      "author": "Gatornor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gatornor",
+      "posted_relative": "for 13 t siden",
+      "text": "jeg tror på 10 til 15% innen utgangen av januar",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 47,
+      "has_link": false
+    }
+  ]
 }

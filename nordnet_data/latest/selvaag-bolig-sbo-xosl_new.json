@@ -1,9 +1,68 @@
 {
   "slug": "selvaag-bolig-sbo-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/selvaag-bolig-sbo-xosl",
-  "scraped_at": "2026-12-01T07:31:58.058703+00:00",
+  "scraped_at": "2026-12-02T03:38:23.378256+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "4264a312cbfa38b3",
+      "author": "Investforfuture",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/investforfuture",
+      "posted_relative": "for 18 t siden",
+      "text": "4 personer i ledergruppen får tilbud om å kjøpe aksjer for inntil 1 årslønn med 30% rabatt, mot at de binder seg til å holde aksjene i minst 3 år. Øvrige ansatte får tilbud om å kjøpe aksjer med 20% rabatt, og beløpsgrensen her var 200 000 kr pr person (i fjor i allefall). Disse har binding i 2 år.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 299,
+      "has_link": false
+    },
+    {
+      "key": "ef3af17844be8dd2",
+      "author": "Tyinholmen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tyinholmen",
+      "posted_relative": "for 19 t siden",
+      "text": "Ofte pleier man å måtte litt opp på slike kjøp. Typisk rundt 32, men det er umulig å si. Poenget er at det kommer en kjøper som skal ha mye på en gang, da går det normalt litt opp.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 180,
+      "has_link": false
+    },
+    {
+      "key": "06c244d54fa4a792",
+      "author": "turnaraound123",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/turnaraound123",
+      "posted_relative": "for 20 t siden",
+      "text": "Tilbakekjøp av 750k aksjer er jo en god del, noen som har datapunkter på hvor mange aksjer de gir til ansatte hvert år? Nesten 30mnok virker jo for mye",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 151,
+      "has_link": false
+    },
+    {
+      "key": "b7af93c464822382",
+      "author": "Solgull",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/solgull",
+      "posted_relative": "for 19 t siden · Endret",
+      "text": "Pris ? Ser ikke hvor mye de vil betale pr aksje ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 49,
+      "has_link": false
+    }
+  ]
 }
