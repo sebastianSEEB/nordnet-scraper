@@ -1,81 +1,59 @@
 {
  "started": "2026-10-30",
- "cash": 37743.200929,
+ "cash": 63511.181586,
  "positions": [
-  {
-   "ticker": "PLSV.OL",
-   "signal_date": "2026-11-17",
-   "entry_date": "2026-11-18",
-   "entry_px": 49.0,
-   "shares": 253.208172,
-   "cost": 12432.064572,
-   "held": 8,
-   "p": 1.0,
-   "last_px": 51.0
-  },
-  {
-   "ticker": "TOM.OL",
-   "signal_date": "2026-11-17",
-   "entry_date": "2026-11-18",
-   "entry_px": 92.150002,
-   "shares": 134.641348,
-   "cost": 12432.064572,
-   "held": 8,
-   "p": 0.978261,
-   "last_px": 82.599998
-  },
-  {
-   "ticker": "VEND.OL",
-   "signal_date": "2026-11-17",
-   "entry_date": "2026-11-18",
-   "entry_px": 227.0,
-   "shares": 54.657271,
-   "cost": 12432.064572,
-   "held": 8,
-   "p": 0.956522,
-   "last_px": 228.0
-  },
-  {
-   "ticker": "SCATC.OL",
-   "signal_date": "2026-11-18",
-   "entry_date": "2026-11-19",
-   "entry_px": 85.5,
-   "shares": 143.828922,
-   "cost": 12322.016888,
-   "held": 7,
-   "p": 1.0,
-   "last_px": 83.900002
-  },
-  {
-   "ticker": "DOFG.OL",
-   "signal_date": "2026-11-18",
-   "entry_date": "2026-11-19",
-   "entry_px": 129.395947,
-   "shares": 95.03677,
-   "cost": 12322.016888,
-   "held": 7,
-   "p": 0.989362,
-   "last_px": 137.800003
-  }
- ],
- "pending": [
   {
    "ticker": "BNOR.OL",
    "signal_date": "2026-11-27",
-   "alloc": 12425.420575,
-   "p": 1.0
+   "entry_date": "2026-11-30",
+   "entry_px": 510.0,
+   "shares": 24.314843,
+   "cost": 12425.420575,
+   "held": 3,
+   "p": 1.0,
+   "last_px": 518.0
   },
   {
    "ticker": "YAR.OL",
    "signal_date": "2026-11-27",
-   "alloc": 12425.420575,
-   "p": 0.989583
+   "entry_date": "2026-11-30",
+   "entry_px": 385.700012,
+   "shares": 32.150815,
+   "cost": 12425.420575,
+   "held": 3,
+   "p": 0.989583,
+   "last_px": 398.0
   },
   {
    "ticker": "RING.OL",
    "signal_date": "2026-11-27",
-   "alloc": 12425.420575,
-   "p": 0.979167
+   "entry_date": "2026-11-30",
+   "entry_px": 441.0,
+   "shares": 28.119206,
+   "cost": 12425.420575,
+   "held": 3,
+   "p": 0.979167,
+   "last_px": 450.0
+  }
+ ],
+ "pending": [
+  {
+   "ticker": "EPR.OL",
+   "signal_date": "2026-12-02",
+   "alloc": 12694.492126,
+   "p": 1.0
+  },
+  {
+   "ticker": "PROT.OL",
+   "signal_date": "2026-12-02",
+   "alloc": 12694.492126,
+   "p": 0.989691
+  },
+  {
+   "ticker": "PARB.OL",
+   "signal_date": "2026-12-02",
+   "alloc": 12694.492126,
+   "p": 0.969072
   }
  ],
  "closed": [
@@ -221,6 +199,71 @@
    "last_px": 48.700001,
    "exit_date": "2026-11-27",
    "ret": 0.046503
+  },
+  {
+   "ticker": "PLSV.OL",
+   "signal_date": "2026-11-17",
+   "entry_date": "2026-11-18",
+   "entry_px": 49.0,
+   "shares": 253.208172,
+   "cost": 12432.064572,
+   "held": 10,
+   "p": 1.0,
+   "last_px": 51.649998,
+   "exit_date": "2026-12-01",
+   "ret": 0.049869
+  },
+  {
+   "ticker": "TOM.OL",
+   "signal_date": "2026-11-17",
+   "entry_date": "2026-11-18",
+   "entry_px": 92.150002,
+   "shares": 134.641348,
+   "cost": 12432.064572,
+   "held": 10,
+   "p": 0.978261,
+   "last_px": 82.349998,
+   "exit_date": "2026-12-01",
+   "ret": -0.109919
+  },
+  {
+   "ticker": "VEND.OL",
+   "signal_date": "2026-11-17",
+   "entry_date": "2026-11-18",
+   "entry_px": 227.0,
+   "shares": 54.657271,
+   "cost": 12432.064572,
+   "held": 10,
+   "p": 0.956522,
+   "last_px": 221.199997,
+   "exit_date": "2026-12-01",
+   "ret": -0.029445
+  },
+  {
+   "ticker": "SCATC.OL",
+   "signal_date": "2026-11-18",
+   "entry_date": "2026-11-19",
+   "entry_px": 85.5,
+   "shares": 143.828922,
+   "cost": 12322.016888,
+   "held": 10,
+   "p": 1.0,
+   "last_px": 91.449997,
+   "exit_date": "2026-12-02",
+   "ret": 0.065317
+  },
+  {
+   "ticker": "DOFG.OL",
+   "signal_date": "2026-11-18",
+   "entry_date": "2026-11-19",
+   "entry_px": 129.395947,
+   "shares": 95.03677,
+   "cost": 12322.016888,
+   "held": 10,
+   "p": 0.989362,
+   "last_px": 144.800003,
+   "exit_date": "2026-12-02",
+   "ret": 0.114574
   }
  ],
  "equity": [
@@ -307,7 +350,19 @@
   {
    "date": "2026-11-27",
    "equity": 99403.3646
+  },
+  {
+   "date": "2026-11-30",
+   "equity": 99209.743788
+  },
+  {
+   "date": "2026-12-01",
+   "equity": 99868.818849
+  },
+  {
+   "date": "2026-12-02",
+   "equity": 101555.937012
   }
  ],
- "last_date": "2026-11-27"
+ "last_date": "2026-12-02"
 }
