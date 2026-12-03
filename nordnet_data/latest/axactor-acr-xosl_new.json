@@ -1,37 +1,39 @@
 {
   "slug": "axactor-acr-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/axactor-acr-xosl",
-  "scraped_at": "2026-12-03T05:58:43.583343+00:00",
+  "scraped_at": "2026-12-03T08:19:36.902268+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
+  "total_posts_on_page": 10,
   "new_posts_count": 2,
   "posts": [
     {
-      "key": "5681c6e935889d97",
+      "key": "4f20204ed900a9ca",
       "author": "Moffzi",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/moffzi",
-      "posted_relative": "for 9 t siden",
-      "text": "Noen som vet hvem som kjøpte en million aksjer + den 30. november?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 66,
-      "has_link": false
-    },
-    {
-      "key": "469ba3e4502b7842",
-      "author": "neeskens",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/neeskens",
-      "posted_relative": "for 17 t siden",
-      "text": "Kjøper jevnt og trutt. Alt under 7.50 er rabatterte aksjer",
+      "posted_relative": "for 12 t siden",
+      "text": "Noen som vet hvem som kjøpte en million aksjer + den 30. november? Vis 1 kommentar til",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         2
       ],
       "links": [],
-      "char_count": 58,
+      "char_count": 86,
+      "has_link": false
+    },
+    {
+      "key": "b3ee38434c9b7a9f",
+      "author": "Nupen46",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nupen46",
+      "posted_relative": "for 26 min siden",
+      "text": "J.P. Morgan SE kjøpte 3.170.727 aksjer, selgerne var mer jevnt fordelt.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 71,
       "has_link": false
     }
   ]
