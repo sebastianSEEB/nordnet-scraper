@@ -1,6 +1,6 @@
 {
  "started": "2026-10-30",
- "cash": 63511.181586,
+ "cash": 25427.705208,
  "positions": [
   {
    "ticker": "BNOR.OL",
@@ -9,9 +9,9 @@
    "entry_px": 510.0,
    "shares": 24.314843,
    "cost": 12425.420575,
-   "held": 3,
+   "held": 4,
    "p": 1.0,
-   "last_px": 518.0
+   "last_px": 510.0
   },
   {
    "ticker": "YAR.OL",
@@ -20,9 +20,9 @@
    "entry_px": 385.700012,
    "shares": 32.150815,
    "cost": 12425.420575,
-   "held": 3,
+   "held": 4,
    "p": 0.989583,
-   "last_px": 398.0
+   "last_px": 392.5
   },
   {
    "ticker": "RING.OL",
@@ -31,29 +31,56 @@
    "entry_px": 441.0,
    "shares": 28.119206,
    "cost": 12425.420575,
-   "held": 3,
+   "held": 4,
    "p": 0.979167,
-   "last_px": 450.0
-  }
- ],
- "pending": [
+   "last_px": 446.5
+  },
   {
    "ticker": "EPR.OL",
    "signal_date": "2026-12-02",
-   "alloc": 12694.492126,
-   "p": 1.0
+   "entry_date": "2026-12-03",
+   "entry_px": 84.300003,
+   "shares": 150.285916,
+   "cost": 12694.492126,
+   "held": 1,
+   "p": 1.0,
+   "last_px": 85.0
   },
   {
    "ticker": "PROT.OL",
    "signal_date": "2026-12-02",
-   "alloc": 12694.492126,
-   "p": 0.989691
+   "entry_date": "2026-12-03",
+   "entry_px": 501.5,
+   "shares": 25.262419,
+   "cost": 12694.492126,
+   "held": 1,
+   "p": 0.989691,
+   "last_px": 501.5
   },
   {
    "ticker": "PARB.OL",
    "signal_date": "2026-12-02",
-   "alloc": 12694.492126,
-   "p": 0.969072
+   "entry_date": "2026-12-03",
+   "entry_px": 47.849998,
+   "shares": 264.767054,
+   "cost": 12694.492126,
+   "held": 1,
+   "p": 0.969072,
+   "last_px": 48.400002
+  }
+ ],
+ "pending": [
+  {
+   "ticker": "STB.OL",
+   "signal_date": "2026-12-03",
+   "alloc": 12657.603412,
+   "p": 1.0
+  },
+  {
+   "ticker": "AKSO.OL",
+   "signal_date": "2026-12-03",
+   "alloc": 12657.603412,
+   "p": 0.969388
   }
  ],
  "closed": [
@@ -362,7 +389,11 @@
   {
    "date": "2026-12-02",
    "equity": 101555.937012
+  },
+  {
+   "date": "2026-12-03",
+   "equity": 101260.8273
   }
  ],
- "last_date": "2026-12-02"
+ "last_date": "2026-12-03"
 }
