@@ -1,9 +1,23 @@
 {
   "slug": "havila-shipping-havi-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/havila-shipping-havi-xosl",
-  "scraped_at": "2026-12-02T05:11:38.553214+00:00",
+  "scraped_at": "2026-12-03T05:53:04.765870+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "6a58b5b158df82fb",
+      "author": "ThinkTwice",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/thinktwice",
+      "posted_relative": "for 20 t siden",
+      "text": "Det er snart jul.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 17,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,71 @@
 {
   "slug": "dof-group-dofg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dof-group-dofg-xosl",
-  "scraped_at": "2026-12-02T05:12:31.932380+00:00",
+  "scraped_at": "2026-12-03T05:53:59.899910+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "117fda61a8b717b6",
+      "author": "Fred1906",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fred1906",
+      "posted_relative": "for 13 t siden",
+      "text": "https://e24.no/boers-og-finans/i/pMAd6E/investtech-analyse-kjoep-disse-oljeserviceaksjene",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        11
+      ],
+      "links": [
+        "https://e24.no/boers-og-finans/i/pMAd6E/investtech-analyse-kjoep-disse-oljeserviceaksjene"
+      ],
+      "char_count": 89,
+      "has_link": true
+    },
+    {
+      "key": "0779aed4a5b8ffcc",
+      "author": "Vihaa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vihaa",
+      "posted_relative": "for 8 t siden",
+      "text": "· 10 dager på rad grønn, kan bli en liten korreksjon",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 52,
+      "has_link": false
+    },
+    {
+      "key": "c39e5a0195f7ea61",
+      "author": "jpm.norge",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jpmnorge",
+      "posted_relative": "for 14 t siden",
+      "text": "Fredriksen går for 250kr.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 25,
+      "has_link": false
+    },
+    {
+      "key": "9f155ec3e4c04fac",
+      "author": "baleros",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/baleros",
+      "posted_relative": "for 14 t siden",
+      "text": "går rett til 150 før jul",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        9,
+        1
+      ],
+      "links": [],
+      "char_count": 24,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,39 @@
 {
   "slug": "arendals-fossekompani-afk-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/arendals-fossekompani-afk-xosl",
-  "scraped_at": "2026-12-02T05:16:24.261162+00:00",
+  "scraped_at": "2026-12-03T05:58:02.055977+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "bae2464c481ac5d5",
+      "author": "Aperol",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aperol",
+      "posted_relative": "for 21 t siden",
+      "text": "NO 2 prisen på strøm er foreløpig på 1,87 etter 2 av 3 måneder. Bør gi god EBIT fra kraft. Prisen i Q3 var 1,31, så her er det snakk om en betydelig oppside i estimater etter min mening",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        2
+      ],
+      "links": [],
+      "char_count": 185,
+      "has_link": false
+    },
+    {
+      "key": "2835878ed5c3e1e6",
+      "author": "WithinTemptation",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/withintemptation",
+      "posted_relative": "for 15 t siden",
+      "text": "Har du aksjer i afk?",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 20,
+      "has_link": false
+    }
+  ]
 }

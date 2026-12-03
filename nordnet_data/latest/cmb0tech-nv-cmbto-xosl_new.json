@@ -1,9 +1,86 @@
 {
   "slug": "cmb0tech-nv-cmbto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/cmb0tech-nv-cmbto-xosl",
-  "scraped_at": "2026-12-02T05:11:49.612657+00:00",
+  "scraped_at": "2026-12-03T05:53:16.146236+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 5,
+  "posts": [
+    {
+      "key": "b369b8acd0842fbe",
+      "author": "Fred1906",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fred1906",
+      "posted_relative": "for 16 t siden",
+      "text": "https://www.finansavisen.no/shipping/2026/12/02/8400379/kraftig-oppgang-i-ratene",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [
+        "https://www.finansavisen.no/shipping/2026/12/02/8400379/kraftig-oppgang-i-ratene"
+      ],
+      "char_count": 80,
+      "has_link": true
+    },
+    {
+      "key": "40f94ae9508d69b7",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": "for 15 t siden",
+      "text": "Ifølge tall fra Clarksons Securities tjener et capesizeskip nå i snitt 44.900 dollar pr. dag,",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [],
+      "char_count": 93,
+      "has_link": false
+    },
+    {
+      "key": "78b50884c2fc1574",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": "for 15 t siden",
+      "text": "Også; Baltic Dry-indeksen er opp 2,98 prosent til 3.140 poeng, ifølge The Baltic Exchange.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 90,
+      "has_link": false
+    },
+    {
+      "key": "01fca00b1688dbe1",
+      "author": "WOCKY.47",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/wocky47",
+      "posted_relative": "for 1 døgn siden",
+      "text": "Burde gå inn nå? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 36,
+      "has_link": false
+    },
+    {
+      "key": "1e782ef5a8aefb72",
+      "author": "Vivio",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vivio",
+      "posted_relative": "for 17 t siden",
+      "text": "Ja, iht. Berenberg mfl.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 23,
+      "has_link": false
+    }
+  ]
 }

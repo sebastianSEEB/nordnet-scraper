@@ -1,9 +1,81 @@
 {
   "slug": "mpc-container-ships-mpcc-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/mpc-container-ships-mpcc-xosl",
-  "scraped_at": "2026-12-02T05:11:16.321081+00:00",
+  "scraped_at": "2026-12-03T05:52:42.440755+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 5,
+  "posts": [
+    {
+      "key": "7adeb0f51f9a4fdd",
+      "author": "RateRaketten",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rateraketten",
+      "posted_relative": "for 15 t siden",
+      "text": "https://www.finansavisen.no/shipping/2026/12/02/8400341/mener-mpcc-er-kraftig-underpriset",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        29
+      ],
+      "links": [
+        "https://www.finansavisen.no/shipping/2026/12/02/8400341/mener-mpcc-er-kraftig-underpriset"
+      ],
+      "char_count": 89,
+      "has_link": true
+    },
+    {
+      "key": "1ff3b7f9ddf5224b",
+      "author": "Sharon80",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sharon80",
+      "posted_relative": "for 18 t siden",
+      "text": "Denne kommer nok til å stige mot ex-dagen ifra tidligere trender. Det er 2 strategier en kan vurdere. 1.Sitte stille og ta utbytten 2. Selge før ex-dagen for så å kjøpe seg inn når kursen er lavere enn selve utbytte. Ofte går kursen mer ned enn selve utbyttet.",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 260,
+      "has_link": false
+    },
+    {
+      "key": "e9e7de25fb030a77",
+      "author": "aksjeinvestor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aksjeinvestor",
+      "posted_relative": "for 19 t siden",
+      "text": "Flere skip på vannet under kontrakt,tilsier vel mer i inntekt? Kanskje på tide å posisjonere seg for en opptur?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 111,
+      "has_link": false
+    },
+    {
+      "key": "6a4beed569fe2922",
+      "author": "WillHN",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/willhn",
+      "posted_relative": "for 20 t siden",
+      "text": "Kjøper vist den bryter gjennom 23 Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        10
+      ],
+      "links": [],
+      "char_count": 53,
+      "has_link": false
+    },
+    {
+      "key": "69067f2edd692d6a",
+      "author": "Lez",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lez",
+      "posted_relative": "for 10 t siden",
+      "text": "· Årsrekord vilt. Det er synd at året snart er slutt.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 53,
+      "has_link": false
+    }
+  ]
 }

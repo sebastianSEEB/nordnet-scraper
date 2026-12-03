@@ -1,9 +1,53 @@
 {
   "slug": "borregaard-brg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/borregaard-brg-xosl",
-  "scraped_at": "2026-12-02T05:15:15.161427+00:00",
+  "scraped_at": "2026-12-03T05:56:49.266648+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "08065d52894d5c7b",
+      "author": "Jompen1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jompen1",
+      "posted_relative": null,
+      "text": "28. nov. Borregaard produserer ikke HVO100 (fornybar diesel), men lager i stedet avansert bioetanol fra sukkeret i granvirke. Mens HVO100 krever oljer eller fett som råvare og erstatter diesel, er bioetanolen fra Borregaard en alkohol som blandes inn i vanlig bensin.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 267,
+      "has_link": false
+    },
+    {
+      "key": "4ec91125d950ada6",
+      "author": "alayim",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alayim",
+      "posted_relative": null,
+      "text": "10. nov. Vet noen hvorfor det er marginalt med innside-kjøp på disse nivåene, og etter en tilsynelatende god rapport? En solgte jo faktisk mye Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 162,
+      "has_link": false
+    },
+    {
+      "key": "0e4af566f03e8ab3",
+      "author": "Warp10",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/warp10",
+      "posted_relative": "for 14 t siden",
+      "text": "Ledelsen får mye aksjer, har mye aksjer, har opsjoner og selger en del aksjer.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 78,
+      "has_link": false
+    }
+  ]
 }

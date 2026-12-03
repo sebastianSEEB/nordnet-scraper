@@ -1,9 +1,38 @@
 {
   "slug": "axactor-acr-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/axactor-acr-xosl",
-  "scraped_at": "2026-12-02T05:17:05.850191+00:00",
+  "scraped_at": "2026-12-03T05:58:43.583343+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "5681c6e935889d97",
+      "author": "Moffzi",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/moffzi",
+      "posted_relative": "for 9 t siden",
+      "text": "Noen som vet hvem som kjøpte en million aksjer + den 30. november?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 66,
+      "has_link": false
+    },
+    {
+      "key": "469ba3e4502b7842",
+      "author": "neeskens",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/neeskens",
+      "posted_relative": "for 17 t siden",
+      "text": "Kjøper jevnt og trutt. Alt under 7.50 er rabatterte aksjer",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 58,
+      "has_link": false
+    }
+  ]
 }

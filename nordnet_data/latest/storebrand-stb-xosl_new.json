@@ -1,9 +1,25 @@
 {
   "slug": "storebrand-stb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/storebrand-stb-xosl",
-  "scraped_at": "2026-12-02T05:16:08.340194+00:00",
+  "scraped_at": "2026-12-03T05:57:46.556309+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "499374cef135d4ac",
+      "author": "Arthurs",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/arthurs",
+      "posted_relative": "for 22 t siden",
+      "text": "· SEB høyer kursmålet for Storebrand til 257 norske kroner (218), gjentar kjøp!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        28
+      ],
+      "links": [],
+      "char_count": 79,
+      "has_link": false
+    }
+  ]
 }
