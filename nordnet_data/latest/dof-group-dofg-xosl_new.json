@@ -1,9 +1,56 @@
 {
   "slug": "dof-group-dofg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dof-group-dofg-xosl",
-  "scraped_at": "2026-12-03T08:14:58.690207+00:00",
+  "scraped_at": "2026-12-04T06:34:53.666564+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "0ecfc4944c41fcb7",
+      "author": "villamaagero",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/villamaagero",
+      "posted_relative": "for 16 t siden",
+      "text": "Hvor mange grønne dager har vi hatt etter hverandre? En aldri så liten dupp,før det går løs igjen?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4,
+        1
+      ],
+      "links": [],
+      "char_count": 98,
+      "has_link": false
+    },
+    {
+      "key": "f9be64ab26d9d20b",
+      "author": "Henry Paul",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/henry-paul",
+      "posted_relative": "for 13 t siden",
+      "text": "Tror det ble 10 grønne dager etter hverandre. Kjempefint.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 57,
+      "has_link": false
+    },
+    {
+      "key": "67fc4e08d0a2d391",
+      "author": "MrKamel",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrkamel",
+      "posted_relative": "for 15 t siden",
+      "text": "Lenge til neste utbytte da😁",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 27,
+      "has_link": false
+    }
+  ]
 }

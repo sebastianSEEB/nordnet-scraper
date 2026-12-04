@@ -1,9 +1,39 @@
 {
   "slug": "odfjell-drilling-odl-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/odfjell-drilling-odl-xosl",
-  "scraped_at": "2026-12-03T08:15:21.960678+00:00",
+  "scraped_at": "2026-12-04T06:35:18.315474+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "08225e945d7d3e01",
+      "author": "Indubioproreo",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/indubioproreo",
+      "posted_relative": "for 10 t siden",
+      "text": "Jeg har mine aksjer i ett aksjeselskap. Ser de er Bermudaregistret men med hovedkontor i UK. I forhold til fritaksmodellen er det vel hovedkontoret som gjelder, men UK er vel utenfor EØS. Noen som vet hvordan dette er, er de innenfor fritaksmodellen eller må mitt selskap skatte av det som jeg forventer blir en stor gevinst på tre års sikt…?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 342,
+      "has_link": false
+    },
+    {
+      "key": "1553d5bf1e221f14",
+      "author": "investo786",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/investo786",
+      "posted_relative": "for 19 t siden",
+      "text": "Er det utbyttebeskatning med 37,84 % på utbyttene fra dette selskapet ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        7
+      ],
+      "links": [],
+      "char_count": 71,
+      "has_link": false
+    }
+  ]
 }

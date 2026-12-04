@@ -1,9 +1,28 @@
 {
   "slug": "sparebanken-norge-sbnor-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sparebanken-norge-sbnor-xosl",
-  "scraped_at": "2026-12-03T08:17:27.132207+00:00",
+  "scraped_at": "2026-12-04T06:37:26.323913+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "c0b949c93cf9bf66",
+      "author": "oransj-firkant",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/oransj-firkant",
+      "posted_relative": null,
+      "text": "29. nov. Spennende valg å så tvil rundt sin egen eksistens: https://e24.no/boers-og-finans/i/5309VK/frykter-for-sparebankenes-fremtid-naadestoetet",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        2
+      ],
+      "links": [
+        "https://e24.no/boers-og-finans/i/5309VK/frykter-for-sparebankenes-fremtid-naadestoetet"
+      ],
+      "char_count": 146,
+      "has_link": true
+    }
+  ]
 }

@@ -1,9 +1,41 @@
 {
   "slug": "vend-marketplaces-vend-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/vend-marketplaces-vend-xosl",
-  "scraped_at": "2026-12-03T08:14:39.904232+00:00",
+  "scraped_at": "2026-12-04T06:34:33.312319+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "dc7c66d282b06779",
+      "author": "Leo95",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/leo95",
+      "posted_relative": "for 21 t siden",
+      "text": "Chat gpt: Dersom Vinted kan forsvare €14–16 milliarder, mener jeg det styrker argumentet for at Vend kan være undervurdert på dagens børsverdi. Det interessante spørsmålet er om EQT, som allerede er en stor investor i Vinted, kan bruke denne typen verdsettelse som referanse når de vurderer andre europeiske markedsplasser – inkludert Vend.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 340,
+      "has_link": false
+    },
+    {
+      "key": "78a857434eeef30c",
+      "author": "Leo95",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/leo95",
+      "posted_relative": "for 21 t siden",
+      "text": "Dette kan kanskje være en interessant katalysator for reprising av markedsplasser på børs?: «Oslo (Infront TDN Direkt): Vinted er i samtaler om å hente inn egenkapital i en prosess som vil verdsette online markedsplattformen til 16 milliarder euro, melder Bloomberg News torsdag med henvisning til personer med kjennskap til saken».",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        1
+      ],
+      "links": [],
+      "char_count": 332,
+      "has_link": false
+    }
+  ]
 }

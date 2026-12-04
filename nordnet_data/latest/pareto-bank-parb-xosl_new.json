@@ -1,9 +1,23 @@
 {
   "slug": "pareto-bank-parb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/pareto-bank-parb-xosl",
-  "scraped_at": "2026-12-03T08:19:25.553148+00:00",
+  "scraped_at": "2026-12-04T06:39:27.504435+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "14a8c7f3a96eb516",
+      "author": "gunnar øie",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gunnar-ie",
+      "posted_relative": "for 9 t siden",
+      "text": "Arne Fredly øke",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 15,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,43 @@
 {
   "slug": "nykode-therapeutics-nykd-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/nykode-therapeutics-nykd-xosl",
-  "scraped_at": "2026-12-03T08:17:57.386788+00:00",
+  "scraped_at": "2026-12-04T06:37:57.510372+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "1f5b04ca1161356f",
+      "author": "omvo",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/omvo",
+      "posted_relative": "for 22 t siden",
+      "text": "https://medwatch.no/nyheter/legemidler_biotek/article19891272.ece?utm_campaign=MedWatch&utm_content=2026-12-03&utm_medium=email&utm_source=medwatch_no",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4,
+        1
+      ],
+      "links": [
+        "https://medwatch.no/nyheter/legemidler_biotek/article19891272.ece?utm_campaign=MedWatch&utm_content=2026-12-03&utm_medium=email&utm_source=medwatch_no"
+      ],
+      "char_count": 150,
+      "has_link": true
+    },
+    {
+      "key": "a24fa1c6d0b7a385",
+      "author": "ornen3",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ornen3",
+      "posted_relative": "for 21 t siden",
+      "text": "Krabber over 3 kr i dag .",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 25,
+      "has_link": false
+    }
+  ]
 }

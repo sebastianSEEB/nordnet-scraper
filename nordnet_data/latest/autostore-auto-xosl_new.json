@@ -1,27 +1,70 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-03T08:16:46.696399+00:00",
+  "scraped_at": "2026-12-04T06:36:45.468057+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 1,
+  "new_posts_count": 4,
   "posts": [
     {
-      "key": "0835793437e94595",
-      "author": "Solbakk",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/solbakk",
-      "posted_relative": "for 1 t siden",
-      "text": "Utvidelse i Georgia og nytt anlegg i Missouri hos Medline via Swisslog. Dette bringer dem opp på 22 anlegg med samlet ca 2200 roboter. https://www.prnewswire.com/news-releases/medline-and-swisslog-announce-two-additional-autostore-installations-302955768.html",
+      "key": "e3a80709aae53cfb",
+      "author": "Carbine29",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/carbine29",
+      "posted_relative": "for 21 t siden",
+      "text": "Analyse fra EFN i Sverige fra i går: https://efn.se/martin-blomgren-autostore-ar-pa-banan-igen-kop",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        9
+        14,
+        1
       ],
       "links": [
-        "https://www.prnewswire.com/news-releases/medline-and-swisslog-announce-two-additional-autostore-installations-302955768.html"
+        "https://efn.se/martin-blomgren-autostore-ar-pa-banan-igen-kop"
       ],
-      "char_count": 259,
+      "char_count": 98,
       "has_link": true
+    },
+    {
+      "key": "5ce133db7ff7335f",
+      "author": "OnklSkrue",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/onklskrue",
+      "posted_relative": "for 16 t siden",
+      "text": "Fokuserer mest på at aksjen har steget 40% i år, inkludert blokksalg og en gal verdens-orden. Kanskje blir selskapet tatt av børs på mandag, til nye 40%. Jeg vet ikke..",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 168,
+      "has_link": false
+    },
+    {
+      "key": "c7936e7a1bc70989",
+      "author": "4sloty",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/4sloty",
+      "posted_relative": "for 17 t siden",
+      "text": "THL lockup 90 dager utløper i morgen. Blir det nytt blokksalg på Mandag?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        5
+      ],
+      "links": [],
+      "char_count": 72,
+      "has_link": false
+    },
+    {
+      "key": "763e5b544748044f",
+      "author": "OnklSkrue",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/onklskrue",
+      "posted_relative": "for 21 t siden",
+      "text": "Herlig!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 7,
+      "has_link": false
     }
   ]
 }

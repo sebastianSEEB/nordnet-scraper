@@ -1,9 +1,26 @@
 {
   "slug": "atea-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/atea-xosl",
-  "scraped_at": "2026-12-03T08:17:34.593969+00:00",
+  "scraped_at": "2026-12-04T06:37:34.127602+00:00",
   "first_run": false,
   "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "6498b3fc02820b9e",
+      "author": "selgerpåbunn",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/selgerpabunn",
+      "posted_relative": null,
+      "text": "11. nov. Hvorfor er denne aksjen så slapp? Er ingen short registrert, det er en compounder, jeg mener den er lavt priset, snart utbytte osv.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 140,
+      "has_link": false
+    }
+  ]
 }
