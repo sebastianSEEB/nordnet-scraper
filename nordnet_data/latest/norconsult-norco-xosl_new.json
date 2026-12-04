@@ -1,9 +1,23 @@
 {
   "slug": "norconsult-norco-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norconsult-norco-xosl",
-  "scraped_at": "2026-12-04T06:35:38.795621+00:00",
+  "scraped_at": "2026-12-04T15:23:21.049220+00:00",
   "first_run": false,
   "total_posts_on_page": 11,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "b858031cac849d1f",
+      "author": "ØrsteinStraitBetalen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rsteinstraitbetalen",
+      "posted_relative": null,
+      "text": "30. nov. Et styremedlem før helga også...",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 41,
+      "has_link": false
+    }
+  ]
 }

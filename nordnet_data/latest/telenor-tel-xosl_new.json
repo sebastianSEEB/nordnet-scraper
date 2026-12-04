@@ -1,52 +1,53 @@
 {
   "slug": "telenor-tel-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/telenor-tel-xosl",
-  "scraped_at": "2026-12-04T06:38:17.456695+00:00",
+  "scraped_at": "2026-12-04T15:26:04.921514+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
+  "total_posts_on_page": 8,
   "new_posts_count": 3,
   "posts": [
     {
-      "key": "7bf74b357f45ea00",
+      "key": "78204f32e48f87d1",
       "author": "Ole Brum",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ole-brum",
-      "posted_relative": "for 18 t siden",
-      "text": "Telenors fotavtrykk innen europeisk forsvarskommunikasjon handler ikke om å bygge egne satellitter mot Starlink, men om å levere nasjonalt kontrollerte, bakkebaserte og satellittuavhengige systemer som fjerner den sikkerhetspolitiske sårbarheten ved å være avhengig av én privat amerikansk aktør.  Dagens PS Telenors tre hovedpilarer i forsvarskommunikasjon Satellittuavhengig taktisk samband (KNL): Telenors datterselskap KNL utvikler krypterte kommunikasjonssystemer som fungerer helt uavhengig av satellitter og er bygget for å tåle jamming og elektronisk krigføring. I september 2026 inngikk KNL en rammeavtale med det danske forsvarets anskaffelsesorganisasjon (DALO), med innledende ordre på 23,5 millioner euro (ca. 253 millioner kroner). Avtalen er utformet slik at alle de fem NORDEFCO-landene (Norge, Sverige, Danmark, Finland og Island) kan slutte seg til den, og KNL er i dialog med flere NATO-land.  Finansavisen + 1 Avansert 5G (5G Standalone) for NATO og Forsvaret: Telenor har aktivert 5G Standalone i hele det norske mobilnettet og leverte under NATO-øvelsen Cold Response 2026 dedikerte, adskilte militære «nettverksskiver» samt mobile dekningsforlengere (MDF) til bruk i felt. I mai 2026 vant Telenor også en rammeavtale med Forsvarsmateriell verdt 750–950 millioner kroner over inntil syv år.  Telenor + 2 Forsterket nasjonal infrastruktur: Telenor bygger fysisk motstandsdyktighet gjennom bunker-basestasjoner, flytting av kritisk utstyr bort fra utsatte områder og flere uavhengige tilkoblingspunkter mot utlandet – direkte koblet til NATOs krav om robuste sivile kommunikasjonssystemer.  Kan derfor bli en av årets nyttårsraketter",
+      "posted_relative": null,
+      "text": "30. nov. Starlink kan ikke matche fiber på stabilitet og kapasitet i tettbygde strøk. Telenor kan spisse markedsføringen og produktutviklingen mot områder der satellitt kommer til kort:  Finansavisen Stabilitet og forsinkelse: Fiber gir symmetrisk hastighet og minimal forsinkelse (latency), mens Starlink har delt båndbredde, lavere opplastingshastighet (typisk 10–30 Mbit/s) og er mer sårbar for værforhold og fysiske hindringer.  Finansavisen + 1 Hybridløsninger: Kombinere fiber og 5G for sømløs overgang og garantert oppetid, samt innendørs dekning – noe en utendørs satellittantenne ikke løser alene.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        7
+        15,
+        1
       ],
       "links": [],
-      "char_count": 1653,
+      "char_count": 606,
       "has_link": false
     },
     {
-      "key": "ebb2778f63491b2c",
-      "author": "Blackfrog",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/blackfrog",
+      "key": "ec546e4c38c100ba",
+      "author": "clanz",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/clanz",
       "posted_relative": null,
-      "text": "29. nov. Syns ikke det virker lurt når man ser Starlink gruser hovedinntekten til Telenor i et stadig høyere tempo",
+      "text": "30. nov. nei, men det er et alternativ for mange allikevel. Og teknologien blir bare bedre og bedre. Spørsmålet er vel hvor lenge disse satelittene holder før de må erstattes.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 175,
+      "has_link": false
+    },
+    {
+      "key": "689645ae8489fdaa",
+      "author": "Hr Dust",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hr-dust",
+      "posted_relative": "for 2 t siden",
+      "text": "Trygg plass og putte penger. TEL består.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         1
       ],
       "links": [],
-      "char_count": 114,
-      "has_link": false
-    },
-    {
-      "key": "b2796cae1198d860",
-      "author": "baardo",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/baardo",
-      "posted_relative": null,
-      "text": "29. nov. Kan velge, grunnpakken er sammenlignbar med 4g. Litt dårligere ytelse ut oppfatter jeg, god fart inn.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 110,
+      "char_count": 40,
       "has_link": false
     }
   ]

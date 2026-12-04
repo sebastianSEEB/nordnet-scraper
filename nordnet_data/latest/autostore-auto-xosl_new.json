@@ -1,69 +1,55 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-04T06:36:45.468057+00:00",
+  "scraped_at": "2026-12-04T15:24:29.405195+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 4,
+  "total_posts_on_page": 7,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "e3a80709aae53cfb",
-      "author": "Carbine29",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/carbine29",
-      "posted_relative": "for 21 t siden",
-      "text": "Analyse fra EFN i Sverige fra i går: https://efn.se/martin-blomgren-autostore-ar-pa-banan-igen-kop",
+      "key": "39b62c01417e7f4d",
+      "author": "GSol",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gsol",
+      "posted_relative": "for 3 t siden",
+      "text": "Kardex har implementert AutoStores CarouselAI hos Bleckmann i Nederland. Dette er en konkret kommersiell implementering av AutoStores AI-baserte robotteknologi, ikke bare en produktpresentasjon. Kardex bekrefter i en egen pressemelding at løsningen er implementert ved Bleckmanns logistikksenter i Bergen op Zoom. Det interessante er at AutoStore i økende grad kan tilby automatisering utover selve lagringen. Dette kan på sikt øke inntektspotensialet per kunde og skape flere salgsmuligheter i den eksisterende kundebasen. Kilde: https://www.kardex.com/en/company/news/bleckmann-and-kardex-take-the-next-step-in-automated-fulfilment-with-carouselai?utm_source=chatgpt.com",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        14,
-        1
+        13
       ],
       "links": [
-        "https://efn.se/martin-blomgren-autostore-ar-pa-banan-igen-kop"
+        "https://www.kardex.com/en/company/news/bleckmann-and-kardex-take-the-next-step-in-automated-fulfilment-with-carouselai?utm_source=chatgpt.com"
       ],
-      "char_count": 98,
+      "char_count": 672,
       "has_link": true
     },
     {
-      "key": "5ce133db7ff7335f",
-      "author": "OnklSkrue",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/onklskrue",
-      "posted_relative": "for 16 t siden",
-      "text": "Fokuserer mest på at aksjen har steget 40% i år, inkludert blokksalg og en gal verdens-orden. Kanskje blir selskapet tatt av børs på mandag, til nye 40%. Jeg vet ikke..",
-      "reply_count": 3,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 168,
-      "has_link": false
-    },
-    {
-      "key": "c7936e7a1bc70989",
+      "key": "438d00614028bebf",
       "author": "4sloty",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/4sloty",
-      "posted_relative": "for 17 t siden",
-      "text": "THL lockup 90 dager utløper i morgen. Blir det nytt blokksalg på Mandag?",
+      "posted_relative": "for 1 døgn siden",
+      "text": "THL lockup 90 dager utløper i morgen. Blir det nytt blokksalg på Mandag? Vis 1 kommentar til",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         3,
-        5
+        7
       ],
       "links": [],
-      "char_count": 72,
+      "char_count": 92,
       "has_link": false
     },
     {
-      "key": "763e5b544748044f",
-      "author": "OnklSkrue",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/onklskrue",
-      "posted_relative": "for 21 t siden",
-      "text": "Herlig!",
-      "reply_count": null,
+      "key": "6879999670bb2aa4",
+      "author": "KMWD",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kmwd",
+      "posted_relative": "for 4 t siden",
+      "text": "Er vel ikke før 10desember?",
+      "reply_count": 2,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 7,
+      "char_count": 27,
       "has_link": false
     }
   ]

@@ -1,9 +1,68 @@
 {
   "slug": "solstad-maritime-soma-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/solstad-maritime-soma-xosl",
-  "scraped_at": "2026-12-04T06:38:49.177962+00:00",
+  "scraped_at": "2026-12-04T15:26:38.940618+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "b8669c694c514031",
+      "author": "AndersLys",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/anderslys",
+      "posted_relative": null,
+      "text": "30. nov. Merkelige greier, bra sikker på at jeg ikke la inn kjøpet mitt på 28,45",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 80,
+      "has_link": false
+    },
+    {
+      "key": "08882908cb9e99f1",
+      "author": "victoriawin",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/victoriawin",
+      "posted_relative": null,
+      "text": "30. nov. Har handelen stoppet? Hvorfor? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        5
+      ],
+      "links": [],
+      "char_count": 59,
+      "has_link": false
+    },
+    {
+      "key": "1fa48f7cd5d7ece1",
+      "author": "Asuntomeklarit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/asuntomeklarit",
+      "posted_relative": "for 7 t siden",
+      "text": "· hvorfor faller den så hardt i dag ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 37,
+      "has_link": false
+    },
+    {
+      "key": "40677adc92f364e1",
+      "author": "uklar",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/uklar",
+      "posted_relative": null,
+      "text": "30. nov. Tilbakekjøpsprogram ✅",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        1
+      ],
+      "links": [],
+      "char_count": 30,
+      "has_link": false
+    }
+  ]
 }

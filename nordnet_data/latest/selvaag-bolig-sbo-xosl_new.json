@@ -1,9 +1,23 @@
 {
   "slug": "selvaag-bolig-sbo-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/selvaag-bolig-sbo-xosl",
-  "scraped_at": "2026-12-04T06:39:59.539778+00:00",
+  "scraped_at": "2026-12-04T15:27:51.059080+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "264c9cff093800e6",
+      "author": "Snasken",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/snasken",
+      "posted_relative": "for 2 t siden",
+      "text": "· Stor etterspørsel og lite tilbud i dag, ser jeg. Er det desember-rushet som setter inn no? Det skjer jo årlig, nesten uten unntak.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 132,
+      "has_link": false
+    }
+  ]
 }

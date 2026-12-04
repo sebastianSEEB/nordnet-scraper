@@ -1,9 +1,39 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-04T06:38:05.715310+00:00",
+  "scraped_at": "2026-12-04T15:25:52.307768+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "5a357fd440872a47",
+      "author": "GreenShip",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/greenship",
+      "posted_relative": "for 6 t siden",
+      "text": "trbj49 skrev \"Slikt skjer når de har store poster de vil bli kvitt\", hvis jeg forstår deg rett, så mener du at det er vanlig at aksjeanalytikere også er forvaltere av aksjefond, og at meglerhus også er selgere. Men KI/AI svarer på dette slik: \"Nei, det er ikke vanlig at samme person er både aksjeanalytiker (sell-side) og fondsforvalter samtidig....\"",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 351,
+      "has_link": false
+    },
+    {
+      "key": "661d8f921a665386",
+      "author": "trbj49",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trbj49",
+      "posted_relative": null,
+      "text": "25. nov. Meglerhusene kappes daglig om å heve kursmålet.  Slikt skjer når de har store poster de vil bli kvitt!  Selv solgte jeg det meste mandag16. nov. til kurs 330,80, men er fortsatt inne med en liten post.   Avventer kurser i området 270-290 til våren.  Men jeg kan gjøre feil, - den som lever får se!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        10
+      ],
+      "links": [],
+      "char_count": 306,
+      "has_link": false
+    }
+  ]
 }
