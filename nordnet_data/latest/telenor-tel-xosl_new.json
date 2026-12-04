@@ -1,54 +1,9 @@
 {
   "slug": "telenor-tel-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/telenor-tel-xosl",
-  "scraped_at": "2026-12-04T15:26:04.921514+00:00",
+  "scraped_at": "2026-12-04T15:34:52.693422+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 3,
-  "posts": [
-    {
-      "key": "78204f32e48f87d1",
-      "author": "Ole Brum",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ole-brum",
-      "posted_relative": null,
-      "text": "30. nov. Starlink kan ikke matche fiber på stabilitet og kapasitet i tettbygde strøk. Telenor kan spisse markedsføringen og produktutviklingen mot områder der satellitt kommer til kort:  Finansavisen Stabilitet og forsinkelse: Fiber gir symmetrisk hastighet og minimal forsinkelse (latency), mens Starlink har delt båndbredde, lavere opplastingshastighet (typisk 10–30 Mbit/s) og er mer sårbar for værforhold og fysiske hindringer.  Finansavisen + 1 Hybridløsninger: Kombinere fiber og 5G for sømløs overgang og garantert oppetid, samt innendørs dekning – noe en utendørs satellittantenne ikke løser alene.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        15,
-        1
-      ],
-      "links": [],
-      "char_count": 606,
-      "has_link": false
-    },
-    {
-      "key": "ec546e4c38c100ba",
-      "author": "clanz",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/clanz",
-      "posted_relative": null,
-      "text": "30. nov. nei, men det er et alternativ for mange allikevel. Og teknologien blir bare bedre og bedre. Spørsmålet er vel hvor lenge disse satelittene holder før de må erstattes.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 175,
-      "has_link": false
-    },
-    {
-      "key": "689645ae8489fdaa",
-      "author": "Hr Dust",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hr-dust",
-      "posted_relative": "for 2 t siden",
-      "text": "Trygg plass og putte penger. TEL består.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 40,
-      "has_link": false
-    }
-  ]
+  "new_posts_count": 0,
+  "posts": []
 }
