@@ -1,11 +1,9 @@
 {
   "tickers": 120,
-  "with_prices": 119,
+  "with_prices": 120,
   "benchmark": "OSEBX.OL",
-  "missing": [
-    "AGLX.OL"
-  ],
-  "rows": 196222,
+  "missing": [],
+  "rows": 197776,
   "with_shares": 119,
   "last_date": "2026-12-03"
 }
