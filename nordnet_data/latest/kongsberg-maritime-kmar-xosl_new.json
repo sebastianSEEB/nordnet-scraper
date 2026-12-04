@@ -1,9 +1,67 @@
 {
   "slug": "kongsberg-maritime-kmar-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-maritime-kmar-xosl",
-  "scraped_at": "2026-12-04T15:33:33.851121+00:00",
+  "scraped_at": "2026-12-04T22:55:54.428410+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "9e0db7d3fd352e9b",
+      "author": "AliceInWonderland",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aliceinwonderland",
+      "posted_relative": "for 2 t siden · Endret",
+      "text": "https://www.facebook.com/share/p/1Dp1dfkZVN/?mibextid=wwXIfr Litt heder og ære for KMARs CEO Lisa Edvardsen Haugan",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.facebook.com/share/p/1Dp1dfkZVN/?mibextid=wwXIfr"
+      ],
+      "char_count": 114,
+      "has_link": true
+    },
+    {
+      "key": "718ffe82b2f24196",
+      "author": "Solidum",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/solidum",
+      "posted_relative": "for 7 t siden",
+      "text": "Tre ulike lån på totalt 2,5 mrd kr utstedt i august. Har selskapet sagt hva pengene skal brukes til? ISIN NO0013759696 (1,6 mrd) ISIN NO0013759670 (400mill) ISIN NO0013759654 (500mill)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        5
+      ],
+      "links": [],
+      "char_count": 184,
+      "has_link": false
+    },
+    {
+      "key": "e311f895c49acf87",
+      "author": "Forvalter.M",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/forvalterm",
+      "posted_relative": "for 4 t siden",
+      "text": "Tenker at investorene forventer inntektsstrøm i samsvar med  utgifter sånn enkelt forklart. Ikke som Nvidia og de andre MAG7 som har utgifter langt over forventet inntekt.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 171,
+      "has_link": false
+    },
+    {
+      "key": "5c8e24af9062938e",
+      "author": "Forvalter.M",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/forvalterm",
+      "posted_relative": "for 7 t siden",
+      "text": "Blir med hele veien opp. Inn på dippene.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 40,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,38 @@
 {
   "slug": "end-r-endur-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/end-r-endur-xosl",
-  "scraped_at": "2026-12-04T15:33:41.430284+00:00",
+  "scraped_at": "2026-12-04T22:56:02.336655+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "5aeb3054d7c7d94d",
+      "author": "VåtPlanke",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vatplanke",
+      "posted_relative": "for 3 t siden",
+      "text": "burde man kjøpe seg inn her eller er det for sent? Takk for tips",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 64,
+      "has_link": false
+    },
+    {
+      "key": "bb3f221df0b74678",
+      "author": "Johnnie Walker",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/johnnie-walker",
+      "posted_relative": "for 4 min siden",
+      "text": "Tror Endur er en veldig bra investering også fra dagens kurs!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 61,
+      "has_link": false
+    }
+  ]
 }

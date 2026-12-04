@@ -1,9 +1,40 @@
 {
   "slug": "salmon-evolution-salme-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/salmon-evolution-salme-xosl",
-  "scraped_at": "2026-12-04T15:37:01.538159+00:00",
+  "scraped_at": "2026-12-04T22:59:30.816466+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "cad11ae9275a58c9",
+      "author": "MaxChill",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/maxchill",
+      "posted_relative": "for 5 t siden",
+      "text": "Gud jeg vet ikke om jeg orker den aksjen her lengre..",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 53,
+      "has_link": false
+    },
+    {
+      "key": "e97f53bf92b25b42",
+      "author": "HeGl",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hegl",
+      "posted_relative": "for 5 t siden",
+      "text": "Brukstillatelse ok 30.11.2026 for B35, B45.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 43,
+      "has_link": false
+    }
+  ]
 }

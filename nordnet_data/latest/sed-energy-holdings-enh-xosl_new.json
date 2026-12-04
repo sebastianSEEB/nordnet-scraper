@@ -1,9 +1,38 @@
 {
   "slug": "sed-energy-holdings-enh-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sed-energy-holdings-enh-xosl",
-  "scraped_at": "2026-12-04T15:32:37.345872+00:00",
+  "scraped_at": "2026-12-04T22:54:55.579736+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "1201ba43249bf9b2",
+      "author": "Ouzou",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ouzou",
+      "posted_relative": "for 3 t siden",
+      "text": "· For en tam dag. Er det noen som har et bedre syn på hvorfor det er så liten stigning før utbyttet? Frister ikke aksjen lenger like mye etter utsettelsen av vårutbyttene? Eller handler det om overkapasitet i olje?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 214,
+      "has_link": false
+    },
+    {
+      "key": "bc7844301850e5c3",
+      "author": "Mirty42",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mirty42",
+      "posted_relative": "for 7 t siden · Endret",
+      "text": "· Pr. i dag med dollar til 9,92 kroner: Pr aksje utbetales det 0,0342 USD 0.0342 x 9.92 = 0,3392 kroner pr aksje Da tar du 0,3392 og multipliserer med det antall aksjer du eier.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 177,
+      "has_link": false
+    }
+  ]
 }
