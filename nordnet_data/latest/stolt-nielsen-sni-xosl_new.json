@@ -1,9 +1,40 @@
 {
   "slug": "stolt-nielsen-sni-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/stolt-nielsen-sni-xosl",
-  "scraped_at": "2026-12-05T03:57:37.766718+00:00",
+  "scraped_at": "2026-12-05T12:52:27.796539+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "e7497dc926b0f13a",
+      "author": "Volven",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/volven",
+      "posted_relative": null,
+      "text": "1. des. Interessant det de skriver om at sea farm har et mål om å erstatte fiskemel og fiskeoljer i fôret til piggvar og såle i vesentlig grad før 2030. Det betyr vel at prisene på fiskemel og fiskeoljer blir så høye i framtiden pga overfiske og høy etterspørsel fra en sterkt voksende verdensbefolkning, at hele oppdrettsindustrien er truet, for kvaliteten på oppdrettsfisken vil utvilsom komme til å bli for dårlig når den ikke får et naturlig tilpasset fôr.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 460,
+      "has_link": false
+    },
+    {
+      "key": "deaa84501a23eff9",
+      "author": "The Mechanic",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/the-mechanic",
+      "posted_relative": null,
+      "text": "1. des. · Robottrading er vanlig. Bare sitt rolig eller kjøp med en annen ordrertype",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 84,
+      "has_link": false
+    }
+  ]
 }

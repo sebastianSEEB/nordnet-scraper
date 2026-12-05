@@ -1,9 +1,52 @@
 {
   "slug": "general-oceans-geno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/general-oceans-geno-xosl",
-  "scraped_at": "2026-12-05T04:04:01.219609+00:00",
+  "scraped_at": "2026-12-05T12:59:03.806816+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "bf7cf0d5c2dac337",
+      "author": "Stone Rokk",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stone-rokk",
+      "posted_relative": null,
+      "text": "1. des. Yes det var en overføring for å samle eierskap, til å bli nest største eier. Så ja en feil informasjon fra meg.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 119,
+      "has_link": false
+    },
+    {
+      "key": "b4e51add32ddfd93",
+      "author": "Stone Rokk",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stone-rokk",
+      "posted_relative": null,
+      "text": "1. des. Ferd AS kjøpt en haug Geno Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [],
+      "char_count": 54,
+      "has_link": false
+    },
+    {
+      "key": "77da3e52a86861d8",
+      "author": "Torsjan",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/torsjan",
+      "posted_relative": null,
+      "text": "1. des. Dårlig med nye kontrakter",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 33,
+      "has_link": false
+    }
+  ]
 }

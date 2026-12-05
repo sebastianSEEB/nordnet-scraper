@@ -1,9 +1,40 @@
 {
   "slug": "axactor-acr-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/axactor-acr-xosl",
-  "scraped_at": "2026-12-05T04:03:53.691514+00:00",
+  "scraped_at": "2026-12-05T12:58:55.835131+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "c1feb06cac17b83e",
+      "author": "neeskens",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/neeskens",
+      "posted_relative": null,
+      "text": "1. des. · Endret Kursfallet sammenfalt med salget til dukat. Så det var nok hoved grunnen. Så blir små sparere påvirket og redde straks de ser tallet sitt bli rødt. Uansett var det en god kjøps mulighet for oss andre som kom inn langt under fortress",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 249,
+      "has_link": false
+    },
+    {
+      "key": "be709cfd33d680f3",
+      "author": "alex70",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alex70",
+      "posted_relative": null,
+      "text": "1. des. Hvor ble det av kjøperen som hamstret på slutt auksjonen igår. Tror vedkommende venter på at kursen skal litt ned og starte igjen. Tror ikke de er ferdig med å kjøpe igår",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7
+      ],
+      "links": [],
+      "char_count": 178,
+      "has_link": false
+    }
+  ]
 }

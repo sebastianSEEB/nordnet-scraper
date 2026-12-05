@@ -1,9 +1,40 @@
 {
   "slug": "reach-subsea-reach-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/reach-subsea-reach-xosl",
-  "scraped_at": "2026-12-05T04:04:41.463675+00:00",
+  "scraped_at": "2026-12-05T12:59:46.347585+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "6e1199ab4fb62404",
+      "author": "h3nk1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/h3nk1",
+      "posted_relative": null,
+      "text": "1. des. · Endret Robert Næss / Nordea-fond på kjøperen igjen per nyeste liste. Positivt at de fortsatt er bull og øker en allerede stor posisjon på 10+ prosent av selskapet.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        13
+      ],
+      "links": [],
+      "char_count": 173,
+      "has_link": false
+    },
+    {
+      "key": "bdb90e6c4b132b36",
+      "author": "Middagsbuffet",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/middagsbuffet",
+      "posted_relative": null,
+      "text": "1. des. Sykt volum i morges?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 28,
+      "has_link": false
+    }
+  ]
 }
