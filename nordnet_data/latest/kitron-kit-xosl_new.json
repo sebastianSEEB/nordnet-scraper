@@ -1,9 +1,39 @@
 {
   "slug": "kitron-kit-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kitron-kit-xosl",
-  "scraped_at": "2026-12-05T12:54:02.593892+00:00",
+  "scraped_at": "2026-12-05T21:02:13.110734+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "b5258b29c034fad2",
+      "author": "Henry226",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/henry226",
+      "posted_relative": "for 1 døgn siden",
+      "text": "Den må for min del bare synke litt mer, gir bare nye kjøpsmuligheter for påfyll.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7,
+        1
+      ],
+      "links": [],
+      "char_count": 80,
+      "has_link": false
+    },
+    {
+      "key": "01da9364885c6bad",
+      "author": "Investipluss",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/investipluss",
+      "posted_relative": "for 1 døgn siden",
+      "text": "Samme her",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 9,
+      "has_link": false
+    }
+  ]
 }

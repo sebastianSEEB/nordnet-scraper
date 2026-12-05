@@ -1,9 +1,36 @@
 {
   "slug": "var-energi-var-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/var-energi-var-xosl",
-  "scraped_at": "2026-12-05T12:57:45.529670+00:00",
+  "scraped_at": "2026-12-05T21:05:55.727403+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "3adb15d41d011c37",
+      "author": "Feskarna",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/feskarna",
+      "posted_relative": "for 1 min siden",
+      "text": "Oppdatering: NÅ Revolusjonsgarden i Iran oppgir at fem tankskip har begynt å brenne i Hormuzstredet mens de angivelig forsøkte å transportere råolje via en rute som Iran ikke har godkjent.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 188,
+      "has_link": false
+    },
+    {
+      "key": "dcfd76f916ec1ad9",
+      "author": "-Dutchie-",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dutchie-1",
+      "posted_relative": "for 4 t siden",
+      "text": "Linken fungerer ikke.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 21,
+      "has_link": false
+    }
+  ]
 }

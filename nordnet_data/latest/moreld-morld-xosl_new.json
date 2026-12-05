@@ -1,9 +1,40 @@
 {
   "slug": "moreld-morld-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/moreld-morld-xosl",
-  "scraped_at": "2026-12-05T12:55:43.496846+00:00",
+  "scraped_at": "2026-12-05T21:03:54.532476+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "c4ab45ff45b0e477",
+      "author": "Knfo",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/knfo",
+      "posted_relative": null,
+      "text": "1. des. Oslo (Infront TDN Direkt):  Fearnley Securities tar inn Boliden, Kosmos Energy, Lerøy Seafood, MPC Container Ships, Odfjell Drilling, Tidewater og Vend Marketplaces blant sine toppvalg for desember. Det fremgår av en oppdatering fra meglerhuset tirsdag. Bouvet, DHT Holdings, Equinor, Moreld, Paratus Energy Services og Vår Energi tas ut. Scatec beholdes fra november.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 376,
+      "has_link": false
+    },
+    {
+      "key": "fa9dc1eadf3c2d45",
+      "author": "Reder",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/reder",
+      "posted_relative": null,
+      "text": "1. des. Når et meglerhus tar inn Moreld er det positivt, tar de dem ut trekker vi på skuldrene!",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 95,
+      "has_link": false
+    }
+  ]
 }
