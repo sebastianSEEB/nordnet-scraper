@@ -1,9 +1,39 @@
 {
   "slug": "blue-nord-bnor-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/blue-nord-bnor-xosl",
-  "scraped_at": "2026-12-05T21:01:49.692281+00:00",
+  "scraped_at": "2026-12-06T02:52:35.814224+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "32bf0e884f226b77",
+      "author": "BBBTRH",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bbbtrh",
+      "posted_relative": "for 4 t siden · Endret",
+      "text": "76,83 + 9,7153 x 1,368 (utbytte Q3)+ 9,7153 x 1,5 (utbytte Q4) Tror ikke oppgjøret er ferdig før februar. Muligens i januar, men da vil VAR aksjene bli levert før utbytte kjøres i februar. Uansett får du alt dette bare du holder BNOR.  I tillegg har de kommunisert noe ekstraordinært i tillegg. Det får bli en bonus😆",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 316,
+      "has_link": false
+    },
+    {
+      "key": "12bfa5e8227fc44f",
+      "author": "Krabbefisker",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/krabbefisker",
+      "posted_relative": null,
+      "text": "1. des. Får vi rente på tilbakeholdt utbytte + kontantutbetaling pga fusjon med Vår som bluenord eiere? Noen som vet?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        6
+      ],
+      "links": [],
+      "char_count": 117,
+      "has_link": false
+    }
+  ]
 }

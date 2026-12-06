@@ -1,9 +1,23 @@
 {
   "slug": "napatech-napa-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/napatech-napa-xosl",
-  "scraped_at": "2026-12-05T21:03:15.953631+00:00",
+  "scraped_at": "2026-12-06T02:53:58.464517+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "26c7dfe7e6f8a507",
+      "author": "Polarstjernen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/polarstjernen",
+      "posted_relative": "for 4 t siden · Endret",
+      "text": "Bitcoin og andre kryptovalutaer har stupt pga frykten for at kunstig intelligens kan knekke krypteringen som beskytter alt fra bankkontoer og e-post til bitcoin. Napatech må jo være perfekt posisjonert for slike utfordringer. Les avtalen mellom Eideticom og Napatech og løsningen som ble validert av NIST i forrige uke.  Kanskje en av få aktuelle løsninger for datasenter- eller finanskunder som ønsker å rulle ut og oppgradere til kvantesikker kryptering i nær fremtid? Hvis vi også ser for oss at nedgangen i USA ble priset inn på fredag, så kan det jo hende at mandagen ikke blir så ille som enkelte folk tror😀",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 613,
+      "has_link": false
+    }
+  ]
 }
