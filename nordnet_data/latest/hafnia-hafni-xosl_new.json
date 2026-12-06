@@ -1,9 +1,36 @@
 {
   "slug": "hafnia-hafni-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hafnia-hafni-xosl",
-  "scraped_at": "2026-12-06T02:51:23.944216+00:00",
+  "scraped_at": "2026-12-06T11:07:11.438721+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "ff36f7e2da037bc3",
+      "author": "altrad",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/altrad",
+      "posted_relative": null,
+      "text": "2. des. Kjøpte sist på 95. Med en lavere GAV fra del tidligere kjøp. Dette er min største posisjon",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 98,
+      "has_link": false
+    },
+    {
+      "key": "0d8acfe6699d0239",
+      "author": "EB1996",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/eb1996",
+      "posted_relative": null,
+      "text": "2. des. Når er evt ex day? Skulle avgjørelsen komme den 4 des?",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 62,
+      "has_link": false
+    }
+  ]
 }

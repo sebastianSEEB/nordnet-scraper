@@ -1,9 +1,71 @@
 {
   "slug": "orkla-ork-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/orkla-ork-xosl",
-  "scraped_at": "2026-12-06T02:56:38.197806+00:00",
+  "scraped_at": "2026-12-06T11:12:32.558876+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "76f2dbd4c248cce9",
+      "author": "idkwhatimdoing",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/idkwhatimdoing",
+      "posted_relative": null,
+      "text": "2. des. · Er det en risiko for at nordmenn stemmer for å fjerne tollen i det neste valget og at Orkla vil få konkurranse fra Aldi, Carrefour, Lidl osv.?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 152,
+      "has_link": false
+    },
+    {
+      "key": "4489401386e439f5",
+      "author": "TrustTheProcess.",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trusttheprocess-1",
+      "posted_relative": null,
+      "text": "2. des. Endelig litt grønne dager igjen for Orkla :)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        2
+      ],
+      "links": [],
+      "char_count": 52,
+      "has_link": false
+    },
+    {
+      "key": "e85bf97696230479",
+      "author": "valiant_trader",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/valiant_trader",
+      "posted_relative": null,
+      "text": "2. des. Grumsen på bunnen av kaffen min spår så, ja",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 51,
+      "has_link": false
+    },
+    {
+      "key": "49d4f8b54ceda3a5",
+      "author": "Outo Sijoittaja",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/outo-sijoittaja",
+      "posted_relative": null,
+      "text": "2. des. · Endelig? Kursen har jo steget i en måned",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 50,
+      "has_link": false
+    }
+  ]
 }

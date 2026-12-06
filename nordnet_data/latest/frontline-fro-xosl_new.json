@@ -1,22 +1,37 @@
 {
   "slug": "frontline-fro-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/frontline-fro-xosl",
-  "scraped_at": "2026-12-06T02:51:16.158988+00:00",
+  "scraped_at": "2026-12-06T11:07:03.093774+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "6717ef0fe126a808",
-      "author": "Thatch",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/thatch",
-      "posted_relative": "for 5 t siden",
-      "text": "Dette er noe nytt. Tror ratene utenfor Hormuz kan få et løft nå",
+      "key": "0db59e40b8a42fb8",
+      "author": "Rattus",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rattus",
+      "posted_relative": "for 50 min siden · Endret",
+      "text": "Skal vi gjette på åpningskursen i morra🙄 485-486?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 49,
+      "has_link": false
+    },
+    {
+      "key": "540898321b4050c3",
+      "author": "Aksjebjørnen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aksjebjrnen",
+      "posted_relative": "for 29 min siden",
+      "text": "· O: 487 H: 495 C: 491",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 63,
+      "char_count": 22,
       "has_link": false
     }
   ]

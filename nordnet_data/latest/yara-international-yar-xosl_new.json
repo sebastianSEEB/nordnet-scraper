@@ -1,9 +1,54 @@
 {
   "slug": "yara-international-yar-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/yara-international-yar-xosl",
-  "scraped_at": "2026-12-06T02:56:34.467183+00:00",
+  "scraped_at": "2026-12-06T11:12:28.228695+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "98340a2e5de65616",
+      "author": "A20",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/a20",
+      "posted_relative": null,
+      "text": "2. des. Gassen styrer  Yara. Gassen er dyr og ser ikke den store oppgangen her. Men for all del,man kan ta feil",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 111,
+      "has_link": false
+    },
+    {
+      "key": "efbb48588ab582e9",
+      "author": "Yield",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/yield",
+      "posted_relative": null,
+      "text": "2. des. P/E 7 og P/B 1 før dagens oppgang.. kanskje på tide med reprising?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [],
+      "char_count": 74,
+      "has_link": false
+    },
+    {
+      "key": "86e3d45efb90e36c",
+      "author": "Thebrokebroker",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/thebrokebroker",
+      "posted_relative": null,
+      "text": "2. des. Men du liker det idag?",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 30,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,40 @@
 {
   "slug": "himalaya-shipping-hshp-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/himalaya-shipping-hshp-xosl",
-  "scraped_at": "2026-12-06T02:51:46.989375+00:00",
+  "scraped_at": "2026-12-06T11:07:35.758972+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "5dd5c5bc680a9689",
+      "author": "Gjøkur",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gjkur",
+      "posted_relative": null,
+      "text": "2. des. HSHP er Bermuda registrert, derfør ingen kildeskatt, og HSHP betaler \"return of capital\" ikke utbytte.",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 110,
+      "has_link": false
+    },
+    {
+      "key": "ccd3a1a82b2383ee",
+      "author": "Kennedy",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kennedy",
+      "posted_relative": null,
+      "text": "2. des. · Er det noen som vet hvorfor det ikke trekkes kildeskatt på utbytte for denne aksjen?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6
+      ],
+      "links": [],
+      "char_count": 94,
+      "has_link": false
+    }
+  ]
 }
