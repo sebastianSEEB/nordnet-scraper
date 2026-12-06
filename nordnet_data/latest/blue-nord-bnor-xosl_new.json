@@ -1,9 +1,41 @@
 {
   "slug": "blue-nord-bnor-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/blue-nord-bnor-xosl",
-  "scraped_at": "2026-12-06T11:08:24.635601+00:00",
+  "scraped_at": "2026-12-06T19:39:45.199862+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "3343e07d5a2ca6a4",
+      "author": "BBBTRH",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bbbtrh",
+      "posted_relative": "for 2 t siden",
+      "text": "Tror ikke MDG får endret den langsiktige oljepolitikken som det er bred enighet om på stortinget. Det kommer et eller annet drit om avgiftene på CO2/diesel slik at det blir dyrere for både folk og bedrifter, men de rører ikke oljekua som de må få melk fra😆",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 256,
+      "has_link": false
+    },
+    {
+      "key": "8c7b2a7949701f5f",
+      "author": "Pasjo",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pasjo",
+      "posted_relative": "for 8 t siden",
+      "text": "Håper for guds skyld at mdg ikke får gjennomslag i budsjettforhandlingene for en stopp av leting etter olje  oppi nord.Der vår energi,equinor og Aker bo samarbeider.Disse idealistene tror vi kan leve på luft å kjærlighet og havvind😂",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 232,
+      "has_link": false
+    }
+  ]
 }

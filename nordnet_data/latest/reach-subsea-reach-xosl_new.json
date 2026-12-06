@@ -1,9 +1,54 @@
 {
   "slug": "reach-subsea-reach-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/reach-subsea-reach-xosl",
-  "scraped_at": "2026-12-06T11:14:23.111049+00:00",
+  "scraped_at": "2026-12-06T19:45:59.902267+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "3f4dfffb3b021ee0",
+      "author": "offshore_wind",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/offshore_wind",
+      "posted_relative": null,
+      "text": "2. des. Alt annet i samme sektor er på all time high. Denne er langt nede. Så reprisingsmulighetene her må være helt ville.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        5
+      ],
+      "links": [],
+      "char_count": 123,
+      "has_link": false
+    },
+    {
+      "key": "3aaa484a32c1146e",
+      "author": "h3nk1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/h3nk1",
+      "posted_relative": null,
+      "text": "2. des. Enig i det, med lengre briller bør dagens nivå være attraktivt.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 71,
+      "has_link": false
+    },
+    {
+      "key": "5a7c01d973f99d2e",
+      "author": "Harries",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/harries",
+      "posted_relative": "for 7 t siden",
+      "text": "· man kan da håpe. ville jo være en opplagt partner.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 52,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,26 @@
 {
   "slug": "capital-tankers-corp-capt-merk",
   "url": "https://www.nordnet.no/aksjer/kurser/capital-tankers-corp-capt-merk",
-  "scraped_at": "2026-12-06T11:08:20.853233+00:00",
+  "scraped_at": "2026-12-06T19:39:40.936482+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "eb633cbd43aa8941",
+      "author": "Solbakken",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/solbakken",
+      "posted_relative": null,
+      "text": "2. des. Aksjen går minimum til kr 210 før publisering av Q4 .",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        12,
+        1
+      ],
+      "links": [],
+      "char_count": 61,
+      "has_link": false
+    }
+  ]
 }
