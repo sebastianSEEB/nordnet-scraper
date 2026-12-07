@@ -1,9 +1,25 @@
 {
   "slug": "kongsberg-maritime-kmar-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-maritime-kmar-xosl",
-  "scraped_at": "2026-12-06T19:42:21.964194+00:00",
+  "scraped_at": "2026-12-07T01:39:01.019204+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "b0087a72a3303208",
+      "author": "AliceInWonderland",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aliceinwonderland",
+      "posted_relative": "for 3 t siden",
+      "text": "Regner med du sikter til denne. https://tv.finansavisen.no/nb/watch/9513 Odin-forvalter: Har kjøpt seg opp i Kongsberg Maritime",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://tv.finansavisen.no/nb/watch/9513"
+      ],
+      "char_count": 127,
+      "has_link": true
+    }
+  ]
 }
