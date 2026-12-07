@@ -1,25 +1,100 @@
 {
   "slug": "kongsberg-maritime-kmar-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-maritime-kmar-xosl",
-  "scraped_at": "2026-12-07T01:39:01.019204+00:00",
+  "scraped_at": "2026-12-07T10:46:34.245231+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "total_posts_on_page": 10,
+  "new_posts_count": 6,
   "posts": [
     {
-      "key": "b0087a72a3303208",
+      "key": "7d5bdebb2b5ac7da",
       "author": "AliceInWonderland",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aliceinwonderland",
-      "posted_relative": "for 3 t siden",
-      "text": "Regner med du sikter til denne. https://tv.finansavisen.no/nb/watch/9513 Odin-forvalter: Har kjøpt seg opp i Kongsberg Maritime",
+      "posted_relative": "for 2 t siden",
+      "text": "https://tv.finansavisen.no/nb/watch/9513 Odin-forvalter har kjøpt seg opp i Kongsberg Maritime",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        12,
+        1
+      ],
       "links": [
         "https://tv.finansavisen.no/nb/watch/9513"
       ],
-      "char_count": 127,
+      "char_count": 94,
       "has_link": true
+    },
+    {
+      "key": "9167f3cb4f3db6c4",
+      "author": "utbytteinvestor88",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/utbytteinvestor88",
+      "posted_relative": "for 2 døgn siden",
+      "text": "Hvem no de trenger lån for å kjøpe opp? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        2
+      ],
+      "links": [],
+      "char_count": 59,
+      "has_link": false
+    },
+    {
+      "key": "400f603ce8f33d01",
+      "author": "Erloy",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/erloy",
+      "posted_relative": "for 28 min siden",
+      "text": "Virker velbegrunnet og strategisk langsiktig.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 45,
+      "has_link": false
+    },
+    {
+      "key": "4d5f883c3b2d5283",
+      "author": "h3nk1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/h3nk1",
+      "posted_relative": "for 2 t siden",
+      "text": "Reach REMOTE er en kandidat.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 28,
+      "has_link": false
+    },
+    {
+      "key": "f45a5df84522abd4",
+      "author": "Sliper",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sliper",
+      "posted_relative": "for 12 min siden",
+      "text": "Sitter folk long i denne?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 25,
+      "has_link": false
+    },
+    {
+      "key": "c46f3ed54946a0d8",
+      "author": "KSOVS",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ksovs",
+      "posted_relative": "for 12 min siden",
+      "text": "· Ja",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 4,
+      "has_link": false
     }
   ]
 }

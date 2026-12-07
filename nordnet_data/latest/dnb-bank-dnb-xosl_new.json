@@ -1,9 +1,41 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-07T01:40:10.581579+00:00",
+  "scraped_at": "2026-12-07T10:47:48.211159+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "c069b3fd8dbdacb0",
+      "author": "Prosperityx1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/prosperityx1",
+      "posted_relative": "for 2 t siden",
+      "text": "Mest sannsynlig siste uke med tilbakekjøp av egne aksjer for denne gang. 6 328 000 av 7 131 291 er kjøpt inn. Bortfall av kjøp av ca 180 000 aksjer pr dag vil nok merkes.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 170,
+      "has_link": false
+    },
+    {
+      "key": "bbe42a1ca6ff9fa5",
+      "author": "Wangerang",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/wangerang",
+      "posted_relative": "for 2 t siden · Endret",
+      "text": "Det er også et bortfall av tilgjengelige aksjer for kjøp og salg 😉 Men ja, forrige gang falt DnB litt tilbake.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 110,
+      "has_link": false
+    }
+  ]
 }

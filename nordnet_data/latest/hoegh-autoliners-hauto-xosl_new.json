@@ -1,9 +1,23 @@
 {
   "slug": "hoegh-autoliners-hauto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hoegh-autoliners-hauto-xosl",
-  "scraped_at": "2026-12-07T01:35:55.155208+00:00",
+  "scraped_at": "2026-12-07T10:43:14.122772+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "1f67844255ea52ca",
+      "author": "ABC Invest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/abc-invest",
+      "posted_relative": "for 1 t siden",
+      "text": "Har Hoegh og Wallenius, en for mye...",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 37,
+      "has_link": false
+    }
+  ]
 }

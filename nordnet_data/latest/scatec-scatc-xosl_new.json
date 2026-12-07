@@ -1,9 +1,53 @@
 {
   "slug": "scatec-scatc-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/scatec-scatc-xosl",
-  "scraped_at": "2026-12-07T01:37:23.907010+00:00",
+  "scraped_at": "2026-12-07T10:44:48.023507+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "666d749e1f2c546a",
+      "author": "trani",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trani",
+      "posted_relative": "for 6 t siden",
+      "text": "Tipper det blir en gylden salgsmulighet her nå…",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6
+      ],
+      "links": [],
+      "char_count": 47,
+      "has_link": false
+    },
+    {
+      "key": "26a7cf26f0723260",
+      "author": "VicAnt",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vicant",
+      "posted_relative": "for 3 t siden",
+      "text": "Du har jo solgt allerede sa du her om dagen. 😂",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 46,
+      "has_link": false
+    },
+    {
+      "key": "d19f6316ac19bf29",
+      "author": "draanvine",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/draanvine",
+      "posted_relative": "for 40 min siden",
+      "text": "Vi ser nok oppgang når q4 kommer",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 32,
+      "has_link": false
+    }
+  ]
 }

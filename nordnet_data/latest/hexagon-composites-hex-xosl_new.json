@@ -1,9 +1,38 @@
 {
   "slug": "hexagon-composites-hex-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hexagon-composites-hex-xosl",
-  "scraped_at": "2026-12-07T01:39:12.741158+00:00",
+  "scraped_at": "2026-12-07T10:46:47.206821+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "2468b8eec76c55b5",
+      "author": "Stuby666",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stuby666",
+      "posted_relative": "for 2 t siden",
+      "text": "Er det muligheter for at det skjer noe mer med denne fremover, eller er det forsatt sideleng som gjelder? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 125,
+      "has_link": false
+    },
+    {
+      "key": "490f9a0d51c05ef0",
+      "author": "Denerikkelangmendenertynn",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/denerikkelangmendenertynn",
+      "posted_relative": "for 2 t siden",
+      "text": "Blir de kjøpt opp?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 18,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,52 @@
 {
   "slug": "tomra-systems-tom-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/tomra-systems-tom-xosl",
-  "scraped_at": "2026-12-07T01:37:04.779194+00:00",
+  "scraped_at": "2026-12-07T10:44:27.534307+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "281f09a482c7f991",
+      "author": "Senthil",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/senthil",
+      "posted_relative": "for 1 t siden",
+      "text": "DNB Carnegie lowers Envipco to sell (buy), target price NOK 25 - Aksje 7% ned",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 77,
+      "has_link": false
+    },
+    {
+      "key": "b5deb7d59d703940",
+      "author": "kevintheG",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kevintheg",
+      "posted_relative": "for 2 t siden",
+      "text": "Kursmål 65 Bare å gjør det motsatte tenker jeg🚀🫡",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        6
+      ],
+      "links": [],
+      "char_count": 48,
+      "has_link": false
+    },
+    {
+      "key": "66c517db97773397",
+      "author": "MRMONOPOL",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrmonopol",
+      "posted_relative": "for 1 t siden",
+      "text": "· Alt inn!",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 10,
+      "has_link": false
+    }
+  ]
 }

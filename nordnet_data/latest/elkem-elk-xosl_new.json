@@ -1,9 +1,42 @@
 {
   "slug": "elkem-elk-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/elkem-elk-xosl",
-  "scraped_at": "2026-12-07T01:37:27.615590+00:00",
+  "scraped_at": "2026-12-07T10:44:52.393546+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "31641f018e82a295",
+      "author": "svettesvend",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/svettesvend",
+      "posted_relative": "for 2 t siden",
+      "text": "https://www.finansavisen.no/finans/2026/12/04/8400698/oskar-bakkevig-kristian-falnes-robert-naess-svend-egil-larsen-og-audun-wickstrand-iversen-om-milliongevinstene-aksjetabbene-og-de-nye-veddemalene. For det kommende børsåret har investeringsdirektøren en klar favoritt. – Aksjen å eie i 2027 er Elkem. Silisiumprisen er på vei opp, og det vil løfte inntjeningen betydelig neste år. Da prises selskapet til rundt 9 ganger inntjeningen. – Historisk har verdsettelsen vært en dårlig indikator for når man bør eie Elkem. Prisoppgang på silisium har vært en bedre indikator, og den ser vi nå.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [
+        "https://www.finansavisen.no/finans/2026/12/04/8400698/oskar-bakkevig-kristian-falnes-robert-naess-svend-egil-larsen-og-audun-wickstrand-iversen-om-milliongevinstene-aksjetabbene-og-de-nye-veddemalene."
+      ],
+      "char_count": 589,
+      "has_link": true
+    },
+    {
+      "key": "0556c3c488e480ba",
+      "author": "kariusogbaktus",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kariusogbaktus",
+      "posted_relative": "for 1 t siden",
+      "text": "EU: SKAL LANSERE PLAN FOR TOLL OG EKSPORTRESTRIKSJONER MOT KINA -BN Oslo (Infront TDN Direkt): EU vil foreslå å benytte en kombinasjon av tollsatser, kvoter, minstepriser og eksportrestriksjoner for å redusere avhengigheten av «høyrisiko» utenlandske leverandører når det gjelder kritiske varer og tjenester, særlig leverandører fra Kina, melder Bloomberg News mandag. Ifølge et utkast til EUs nye forslag om handelsforsvar, som Bloomberg har fått innsyn i, vurderer unionen også å innføre nye, enestående fullmakter, av enkelte omtalt som en «nødstopp», for å motvirke økonomisk innblanding og verne om kritiske industrier, skriver nyhetstjenesten. Tiltakspakken inngår i EU-kommisjonens forslag for diversifisering og beredskap i «DiversifyEU», som kommisjonen etter planen skal legge frem denne uken. Både planene og navnene på virkemidlene kan fortsatt bli endret før de formelt vedtas, påpekes det.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 903,
+      "has_link": false
+    }
+  ]
 }

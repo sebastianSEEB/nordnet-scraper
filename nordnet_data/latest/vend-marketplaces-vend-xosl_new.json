@@ -1,9 +1,41 @@
 {
   "slug": "vend-marketplaces-vend-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/vend-marketplaces-vend-xosl",
-  "scraped_at": "2026-12-07T01:36:49.164832+00:00",
+  "scraped_at": "2026-12-07T10:44:10.711772+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "e75e99245d25c903",
+      "author": "Leo95",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/leo95",
+      "posted_relative": null,
+      "text": "3. des. Dette kan kanskje være en interessant katalysator for reprising av markedsplasser på børs?: «Oslo (Infront TDN Direkt): Vinted er i samtaler om å hente inn egenkapital i en prosess som vil verdsette online markedsplattformen til 16 milliarder euro, melder Bloomberg News torsdag med henvisning til personer med kjennskap til saken».",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        9,
+        4
+      ],
+      "links": [],
+      "char_count": 340,
+      "has_link": false
+    },
+    {
+      "key": "097e2350b18ef6be",
+      "author": "tangodeltahotel",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tangodeltahotel",
+      "posted_relative": "for 2 t siden · Endret",
+      "text": "Frykten i ai sektoren er bra for aksjen pr nå",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 45,
+      "has_link": false
+    }
+  ]
 }

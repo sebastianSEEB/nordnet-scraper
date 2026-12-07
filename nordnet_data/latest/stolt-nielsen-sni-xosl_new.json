@@ -1,9 +1,38 @@
 {
   "slug": "stolt-nielsen-sni-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/stolt-nielsen-sni-xosl",
-  "scraped_at": "2026-12-07T01:35:24.825218+00:00",
+  "scraped_at": "2026-12-07T10:42:41.514130+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "c344263c25a3b507",
+      "author": "ABC Invest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/abc-invest",
+      "posted_relative": "for 22 t siden",
+      "text": "exdag 26 nov og utbetaling 3 des, ser ingen utbetaling(?) Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 77,
+      "has_link": false
+    },
+    {
+      "key": "d9ae3620e933e552",
+      "author": "ABC Invest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/abc-invest",
+      "posted_relative": "for 1 t siden",
+      "text": "ops, var inn og ut av denne på feil tidspunkt....",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 49,
+      "has_link": false
+    }
+  ]
 }

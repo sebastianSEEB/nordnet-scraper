@@ -1,22 +1,66 @@
 {
   "slug": "zaptec-zap-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/zaptec-zap-xosl",
-  "scraped_at": "2026-12-07T01:36:52.860330+00:00",
+  "scraped_at": "2026-12-07T10:44:15.059459+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "total_posts_on_page": 10,
+  "new_posts_count": 4,
   "posts": [
     {
-      "key": "d3d27ddc1874a121",
-      "author": "Cr1m5c1m",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cr1m5c1m",
-      "posted_relative": "for 5 t siden",
-      "text": "M. B Bø mm",
+      "key": "c54d3cb8793c6c10",
+      "author": "Sunnyhill",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sunnyhill",
+      "posted_relative": "for 1 t siden",
+      "text": "Folk kommer løpende etter de store som handler taktisk. Ila dagen eller uken kommer oppdaterte analyser så får vi se om ikke de og rykker nærmere 80kr…",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 10,
+      "char_count": 151,
+      "has_link": false
+    },
+    {
+      "key": "d66d299c751e7190",
+      "author": "Teehuh",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/teehuh",
+      "posted_relative": "for 1 t siden",
+      "text": "· Interessant morgenåpning! En stor handel rett ved åpning og ganske store svingninger etter det. Kan bli +3% eller -5% i dag",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 125,
+      "has_link": false
+    },
+    {
+      "key": "a617f7e1e6c89bcd",
+      "author": "J egs",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/j-egs",
+      "posted_relative": "for 1 t siden",
+      "text": "Vet du hvorfor den står i 0 på oversikten? Mener den skal vises nå med 1,49% i short",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 84,
+      "has_link": false
+    },
+    {
+      "key": "3a649f23fb92dfc7",
+      "author": "J egs",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/j-egs",
+      "posted_relative": "for 2 t siden",
+      "text": "Er shorten borte? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        3
+      ],
+      "links": [],
+      "char_count": 37,
       "has_link": false
     }
   ]

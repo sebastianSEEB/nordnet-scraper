@@ -1,9 +1,25 @@
 {
   "slug": "end-r-endur-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/end-r-endur-xosl",
-  "scraped_at": "2026-12-07T01:39:08.670796+00:00",
+  "scraped_at": "2026-12-07T10:46:42.889502+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "9db27107c490c112",
+      "author": "SH8",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sh8",
+      "posted_relative": "for 36 min siden",
+      "text": "· Min jævla legende",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 19,
+      "has_link": false
+    }
+  ]
 }

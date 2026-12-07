@@ -1,9 +1,25 @@
 {
   "slug": "tgs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/tgs-xosl",
-  "scraped_at": "2026-12-07T01:39:04.997151+00:00",
+  "scraped_at": "2026-12-07T10:46:38.575996+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "a84e686b97afc5f9",
+      "author": "Lottokupong",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lottokupong",
+      "posted_relative": "for 2 t siden",
+      "text": "· Ny kontrakt,,,, igjen 👌",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        9
+      ],
+      "links": [],
+      "char_count": 25,
+      "has_link": false
+    }
+  ]
 }

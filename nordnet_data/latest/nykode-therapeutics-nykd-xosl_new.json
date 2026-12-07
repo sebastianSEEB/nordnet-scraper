@@ -1,28 +1,43 @@
 {
   "slug": "nykode-therapeutics-nykd-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/nykode-therapeutics-nykd-xosl",
-  "scraped_at": "2026-12-07T01:40:02.209390+00:00",
+  "scraped_at": "2026-12-07T10:47:39.497246+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 1,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "32af99122d323b49",
+      "key": "fccec8720fdca6e3",
       "author": "omvo",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/omvo",
       "posted_relative": null,
-      "text": "2. des. · Endret · Nykode Therapeutics - oppdatering om skattesak https://newsweb.oslobors.no/message/688037 Oslo, Norge, 2. desember 2026 - Nykode Therapeutics ASA (OSE: NYKD), et biofarmasøytisk selskap i klinisk fase som er dedikert til oppdagelse og utvikling av kreftvaksiner, kunngjorde i dag at det har levert en anmodning til Skatteklagenemnda (norw: Skatteklagenemnda) om å be dem vurdere på nytt sin avgjørelse om skattebehandlingen av forskuddsbetalingene mottatt under VB10.NEO-lisensavtalen inngått i 2020. Avgjørelsen fra Skatteklagenemnda, som ble kunngjort 25. september 2026, var basert på informasjonen som var tilgjengelig for dem på det tidspunktet. Nykodes forespørsel støttes av ytterligere dokumentasjon, som etter Nykodes syn viser at VB10.NEO ble utviklet som en driftsmiddeleiendel, og dermed adresserer de nye spørsmålene som Skatteklagenemnda har reist.",
+      "text": "3. des. https://medwatch.no/nyheter/legemidler_biotek/article19891272.ece?utm_campaign=MedWatch&utm_content=2026-12-03&utm_medium=email&utm_source=medwatch_no",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        14,
-        2
+        5,
+        1
       ],
       "links": [
-        "https://newsweb.oslobors.no/message/688037"
+        "https://medwatch.no/nyheter/legemidler_biotek/article19891272.ece?utm_campaign=MedWatch&utm_content=2026-12-03&utm_medium=email&utm_source=medwatch_no"
       ],
-      "char_count": 881,
+      "char_count": 158,
       "has_link": true
+    },
+    {
+      "key": "4c694f916eab934e",
+      "author": "ornen3",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ornen3",
+      "posted_relative": null,
+      "text": "3. des. Krabber over 3 kr i dag .",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 33,
+      "has_link": false
     }
   ]
 }
