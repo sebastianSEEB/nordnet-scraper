@@ -1,9 +1,59 @@
 {
   "slug": "wilh0-wilhelmsen-holding-ser0-wwib-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/wilh0-wilhelmsen-holding-ser0-wwib-xosl",
-  "scraped_at": "2026-12-07T10:43:26.776706+00:00",
+  "scraped_at": "2026-12-07T20:12:13.738625+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "4ffeba11f77e8e64",
+      "author": "mpaets",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mpaets",
+      "posted_relative": "for 3 døgn siden",
+      "text": "https://www.finansavisen.no/shipping/2026/12/03/8400645/ser-betydelig-utbyttepotensial-i-wallenius-wilhelmsen Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        2
+      ],
+      "links": [
+        "https://www.finansavisen.no/shipping/2026/12/03/8400645/ser-betydelig-utbyttepotensial-i-wallenius-wilhelmsen"
+      ],
+      "char_count": 129,
+      "has_link": true
+    },
+    {
+      "key": "34e390ba6fbc7317",
+      "author": "Nomos45",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nomos45",
+      "posted_relative": null,
+      "text": "3. des. Vurderer sterkt å ta denne inn i porteføljen min! Har dere noen tanker?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [],
+      "char_count": 79,
+      "has_link": false
+    },
+    {
+      "key": "1d2282d02a07fcac",
+      "author": "overlay",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/overlay",
+      "posted_relative": "for 7 t siden",
+      "text": "Hvor tror du mye av dette utbyttet lander hen da?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 49,
+      "has_link": false
+    }
+  ]
 }

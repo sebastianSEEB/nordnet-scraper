@@ -1,57 +1,25 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-07T10:46:25.446615+00:00",
+  "scraped_at": "2026-12-07T20:15:05.046375+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 3,
+  "new_posts_count": 1,
   "posts": [
     {
-      "key": "37dd198af0d55c42",
-      "author": "Solbakk",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/solbakk",
+      "key": "f4d9bc4a6566f9c9",
+      "author": "4sloty",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/4sloty",
       "posted_relative": null,
-      "text": "3. des. Utvidelse i Georgia og nytt anlegg i Missouri hos Medline via Swisslog. Dette bringer dem opp på 22 anlegg med samlet ca 2200 roboter. https://www.prnewswire.com/news-releases/medline-and-swisslog-announce-two-additional-autostore-installations-302955768.html",
+      "text": "3. des. THL lockup 90 dager utløper i morgen. Blir det nytt blokksalg på Mandag? Vis 1 kommentar til",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        15
+        3,
+        7
       ],
-      "links": [
-        "https://www.prnewswire.com/news-releases/medline-and-swisslog-announce-two-additional-autostore-installations-302955768.html"
-      ],
-      "char_count": 267,
-      "has_link": true
-    },
-    {
-      "key": "a48f812dfbefcf3c",
-      "author": "Carbine29",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/carbine29",
-      "posted_relative": null,
-      "text": "3. des. Analyse fra EFN i Sverige fra i går: https://efn.se/martin-blomgren-autostore-ar-pa-banan-igen-kop",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        16,
-        1
-      ],
-      "links": [
-        "https://efn.se/martin-blomgren-autostore-ar-pa-banan-igen-kop"
-      ],
-      "char_count": 106,
-      "has_link": true
-    },
-    {
-      "key": "10228c50a5fbf81e",
-      "author": "OnklSkrue",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/onklskrue",
-      "posted_relative": null,
-      "text": "3. des. Herlig!",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
       "links": [],
-      "char_count": 15,
+      "char_count": 100,
       "has_link": false
     }
   ]

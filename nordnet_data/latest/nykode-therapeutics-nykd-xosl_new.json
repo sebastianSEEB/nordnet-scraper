@@ -1,42 +1,51 @@
 {
   "slug": "nykode-therapeutics-nykd-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/nykode-therapeutics-nykd-xosl",
-  "scraped_at": "2026-12-07T10:47:39.497246+00:00",
+  "scraped_at": "2026-12-07T20:16:13.218390+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 2,
+  "total_posts_on_page": 9,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "fccec8720fdca6e3",
-      "author": "omvo",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/omvo",
-      "posted_relative": null,
-      "text": "3. des. https://medwatch.no/nyheter/legemidler_biotek/article19891272.ece?utm_campaign=MedWatch&utm_content=2026-12-03&utm_medium=email&utm_source=medwatch_no",
+      "key": "18503b31713f716f",
+      "author": "Viking48",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/viking48",
+      "posted_relative": "for 7 t siden",
+      "text": "Hva skjer? er det Sandvik som selger seg ut  med 581.000 for kurs 2,88, han gikk nettopp ut av listen, hva nå enn det betyr…",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        5,
-        1
-      ],
-      "links": [
-        "https://medwatch.no/nyheter/legemidler_biotek/article19891272.ece?utm_campaign=MedWatch&utm_content=2026-12-03&utm_medium=email&utm_source=medwatch_no"
-      ],
-      "char_count": 158,
-      "has_link": true
-    },
-    {
-      "key": "4c694f916eab934e",
-      "author": "ornen3",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ornen3",
-      "posted_relative": null,
-      "text": "3. des. Krabber over 3 kr i dag .",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
+        1,
+        7
       ],
       "links": [],
-      "char_count": 33,
+      "char_count": 124,
+      "has_link": false
+    },
+    {
+      "key": "b9246c9b9cfa0940",
+      "author": "Aksjoman007",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aksjoman007",
+      "posted_relative": "for 4 t siden",
+      "text": "Nedsnitt før emisjon er litt skummelt.",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 38,
+      "has_link": false
+    },
+    {
+      "key": "8c00b5cae608d13c",
+      "author": "zenbird",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/zenbird",
+      "posted_relative": "for 1 t siden",
+      "text": "· desperat!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 11,
       "has_link": false
     }
   ]

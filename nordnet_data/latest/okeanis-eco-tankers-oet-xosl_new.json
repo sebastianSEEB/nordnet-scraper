@@ -1,56 +1,42 @@
 {
   "slug": "okeanis-eco-tankers-oet-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/okeanis-eco-tankers-oet-xosl",
-  "scraped_at": "2026-12-07T10:42:31.138735+00:00",
+  "scraped_at": "2026-12-07T20:11:22.648538+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 3,
+  "total_posts_on_page": 7,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "3145487b0e033042",
+      "key": "3fa47f7d86f821d3",
       "author": "ks1977",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
-      "posted_relative": "for 3 t siden",
-      "text": "Jeg har jo gnålet om verdensomspennende CO2e-avgift og dets potensiale tidligere, men IMO kom (som nevnt i tidligere post) ikke noen skritt videre for sitt Net Zero Framework. Vi skal dog ikke undervurdere EU i så måte; https://x.com/MarhelmData/status/2129628971251949836 Jeg har ikke funnet dekning for samme ordlyd som i den tweeten, men det ser ut som at det skjer en innstramming i 2030 og i 2035 (og enda mer senere) Snublet over denne kalkulatoren; https://bunkeristanbul.com/fueleu-calculator Tar vi den for god fisk (#salt) så er det snakk om 62£/tonn VLSFO ut 2029, 156£/tonn i 2030 og så 357£/tonn i 2035 Sier vi at et ECO-skip sparer 25 tonn bunkers pr døgn (fullastet) så snakker vi (med EURUSD 1,08) da om 1,7k/dag p.t, 4,2k/dag i 2030 og så 9,6k i 2035. Langt fra så revolusjonerende som det NZF-forslagene var, og ikke store nok til å skvise ut noen gamle skip (verken nå eller i 2030?), men gir i hvert fall en liten ekstra konkurransefortrinn for nyere tonnasje til/fra EU",
+      "posted_relative": "for 2 t siden",
+      "text": "170 tankskip (jeg antar at det er alle størrelser og både crude og product) deltar i shuttletrafikken gjennom Hormuzstredet, og ca 20% av disse har blitt truffet minst en gang (jeg har ikke hele artikkelen så ser ikke om det står noe om hvor mange skip har blitt satt ut av drift) https://www.tradewindsnews.com/tankers/one-in-five-of-strait-of-hormuz-shuttle-fleet-struck-at-least-once/2-1-2085242",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [
-        "https://bunkeristanbul.com/fueleu-calculator",
-        "https://x.com/MarhelmData/status/2129628971251949836"
+        "https://www.tradewindsnews.com/tankers/one-in-five-of-strait-of-hormuz-shuttle-fleet-struck-at-least-once/2-1-2085242"
       ],
-      "char_count": 990,
+      "char_count": 398,
       "has_link": true
     },
     {
-      "key": "525cc00eb0e037e6",
-      "author": "pryp",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pryp",
-      "posted_relative": "for 47 min siden",
-      "text": "Ex-date OSE: November 20, 2026, the date on which the Company's common shares will begin trading on the OSE without the entitlement to the Dividend. -\tEx-date NYSE: November 23, 2026, the date on which the Company's common shares will begin trading on the NYSE without the entitlement to the Dividend. Fra børsmeldingen ifm Q3 rapporten.",
+      "key": "fec680fe417eee84",
+      "author": "ks1977",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
+      "posted_relative": "for 5 t siden",
+      "text": "Her er en fersk video fra Breakwave Advisors hvor Braemar holder en presentasjon med påfølgende diskusjon med representanter fra Tankers International, Howe Robinson Partners, VS Maritime Intelligence og Vortexa https://youtu.be/kAx852FfJ98?si=liK5e_c2O_m1XxTo&t=3780",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         1
       ],
-      "links": [],
-      "char_count": 337,
-      "has_link": false
-    },
-    {
-      "key": "aa6e6b4fda2afaf1",
-      "author": "knez",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/knez",
-      "posted_relative": "for 1 t siden",
-      "text": "· Jeg kjøpte en porsjon Okeanis Eco Tankers-aksjer den 20., dvs. en handelsdag før X-dagen, som er 23. november. Jeg har dermed rett til dette kvartalsutbyttet, men har ikke fått det. Er dette også tilfelle for dere andre som eier Okeanis Eco Tankers-aksjer? Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
+      "links": [
+        "https://youtu.be/kAx852FfJ98?si=liK5e_c2O_m1XxTo&t=3780"
       ],
-      "links": [],
-      "char_count": 278,
-      "has_link": false
+      "char_count": 267,
+      "has_link": true
     }
   ]
 }

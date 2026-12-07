@@ -1,9 +1,52 @@
 {
   "slug": "arendals-fossekompani-afk-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/arendals-fossekompani-afk-xosl",
-  "scraped_at": "2026-12-07T10:48:42.143804+00:00",
+  "scraped_at": "2026-12-07T20:17:11.963241+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "1c4e26abb1c9ed74",
+      "author": "Fplkongen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fplkongen",
+      "posted_relative": null,
+      "text": "3. des. Det er allerede 3 store fisker. Must, Bergersen familien og Ullriksen. De gutta selger ikke. Monster solid selskap. Tenker Arendal kan bli en nyttårsrakett!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 164,
+      "has_link": false
+    },
+    {
+      "key": "edae6dc3d533b59e",
+      "author": "Batty",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/batty-2",
+      "posted_relative": "for 7 t siden",
+      "text": "Får vi  nå brudd 196  nivået og toppen av triangel, er det et kjøpsignal Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        2
+      ],
+      "links": [],
+      "char_count": 92,
+      "has_link": false
+    },
+    {
+      "key": "ee209835d797e995",
+      "author": "Batty",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/batty-2",
+      "posted_relative": "for 5 t siden",
+      "text": "Kommer bruddet på 196, skal vi vel godt opp på 200 tallet...",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 60,
+      "has_link": false
+    }
+  ]
 }
