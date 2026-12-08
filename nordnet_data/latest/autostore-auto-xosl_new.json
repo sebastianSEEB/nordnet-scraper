@@ -1,70 +1,41 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-08T11:31:35.017095+00:00",
+  "scraped_at": "2026-12-08T19:05:48.672197+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 4,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "14768ce822ab1cf2",
-      "author": "Solbakk",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/solbakk",
-      "posted_relative": "for 4 t siden",
-      "text": "Flott referanseprosjekt for Autostore hvor kunden selv (PUMA) oppgir kraftig forbedring i effektivitet. https://www.australianmanufacturing.com.au/maersk-introduces-automated-warehouse-system-for-puma-australia/",
+      "key": "d92afa13c9110c72",
+      "author": "GSol",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gsol",
+      "posted_relative": null,
+      "text": "4. des. Kardex har implementert AutoStores CarouselAI hos Bleckmann i Nederland. Dette er en konkret kommersiell implementering av AutoStores AI-baserte robotteknologi, ikke bare en produktpresentasjon. Kardex bekrefter i en egen pressemelding at løsningen er implementert ved Bleckmanns logistikksenter i Bergen op Zoom. Det interessante er at AutoStore i økende grad kan tilby automatisering utover selve lagringen. Dette kan på sikt øke inntektspotensialet per kunde og skape flere salgsmuligheter i den eksisterende kundebasen. Kilde: https://www.kardex.com/en/company/news/bleckmann-and-kardex-take-the-next-step-in-automated-fulfilment-with-carouselai?utm_source=chatgpt.com",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        14
+        27
       ],
       "links": [
-        "https://www.australianmanufacturing.com.au/maersk-introduces-automated-warehouse-system-for-puma-australia/"
+        "https://www.kardex.com/en/company/news/bleckmann-and-kardex-take-the-next-step-in-automated-fulfilment-with-carouselai?utm_source=chatgpt.com"
       ],
-      "char_count": 211,
+      "char_count": 680,
       "has_link": true
     },
     {
-      "key": "73f2bf37ad7c4b5e",
+      "key": "b464379aaa2d8362",
       "author": "TradInvest",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tradinvest",
-      "posted_relative": "for 1 t siden",
-      "text": "AKsjen trekker nedover på lavt volum. SIden jeg la hodet på blokken og mente at aksjen nå i beste fall kan være i trade på laveste 16 og salg høyeste 16, så tenker jeg ny trade nå er dags. Kjøper i dag, og ser hva som skjer når volum er tilbake. Fortsatt sannsynlig at aksjen kan gå bra de neste ukene.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        1
-      ],
-      "links": [],
-      "char_count": 302,
-      "has_link": false
-    },
-    {
-      "key": "63e2ec481ccd5523",
-      "author": "OnklSkrue",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/onklskrue",
-      "posted_relative": "for 24 min siden",
-      "text": "Aksjen går bra - den har steget 35% i år. Fortsetter den takten neste to år er kursen 30.",
+      "posted_relative": "for 3 t siden",
+      "text": "Blokksalg kan jo selvsagt komme, men samtidig skjedde det like rundt dagens sluttkurs sist gang, og utsikter er ikke akkurat forverret:)  Aksjen sluttet i dag på støtte, og resten av uken får vi heller sikte på totalt 5 % oppover igjen. Da følger aksjen kjent mønster.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         1
       ],
       "links": [],
-      "char_count": 89,
-      "has_link": false
-    },
-    {
-      "key": "5d356997346d8d35",
-      "author": "KMWD",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kmwd",
-      "posted_relative": null,
-      "text": "4. des. Er vel ikke før 10desember?",
-      "reply_count": 2,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 35,
+      "char_count": 268,
       "has_link": false
     }
   ]

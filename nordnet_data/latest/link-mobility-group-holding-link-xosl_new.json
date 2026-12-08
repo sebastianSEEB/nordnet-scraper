@@ -1,9 +1,39 @@
 {
   "slug": "link-mobility-group-holding-link-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/link-mobility-group-holding-link-xosl",
-  "scraped_at": "2026-12-08T11:29:16.266270+00:00",
+  "scraped_at": "2026-12-08T19:03:36.571812+00:00",
   "first_run": false,
   "total_posts_on_page": 11,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "8e22b4d65946c431",
+      "author": "Beyond-21",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/beyond-21",
+      "posted_relative": "for 3 t siden",
+      "text": "Thunder King tiden er denne nær",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 31,
+      "has_link": false
+    },
+    {
+      "key": "70bb28570591afae",
+      "author": "Mr.mister",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrmister-1",
+      "posted_relative": "for 6 t siden",
+      "text": "Potensiell nyttårsrakett..?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        3
+      ],
+      "links": [],
+      "char_count": 27,
+      "has_link": false
+    }
+  ]
 }

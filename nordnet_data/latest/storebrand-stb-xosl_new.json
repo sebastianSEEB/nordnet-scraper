@@ -1,9 +1,23 @@
 {
   "slug": "storebrand-stb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/storebrand-stb-xosl",
-  "scraped_at": "2026-12-08T11:33:34.592780+00:00",
+  "scraped_at": "2026-12-08T19:07:42.479492+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "5c65a8813e1954a0",
+      "author": "SeaPony66",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/seapony66",
+      "posted_relative": null,
+      "text": "4. des. Sjekk siste 5 og 10 år - solid maskin dette",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 51,
+      "has_link": false
+    }
+  ]
 }

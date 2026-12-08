@@ -1,9 +1,25 @@
 {
   "slug": "odfjell-drilling-odl-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/odfjell-drilling-odl-xosl",
-  "scraped_at": "2026-12-08T11:30:05.859223+00:00",
+  "scraped_at": "2026-12-08T19:04:24.003192+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "1d1d195f141c9d3a",
+      "author": "Predator Capital",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/predator-capital",
+      "posted_relative": null,
+      "text": "4. des. Hvis det var noen tvil - IKZ konto er løsningen. Du finner mer info om dette på Nordnet.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 96,
+      "has_link": false
+    }
+  ]
 }

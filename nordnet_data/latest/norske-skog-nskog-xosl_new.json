@@ -1,9 +1,25 @@
 {
   "slug": "norske-skog-nskog-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norske-skog-nskog-xosl",
-  "scraped_at": "2026-12-08T11:32:08.845358+00:00",
+  "scraped_at": "2026-12-08T19:06:20.376507+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "ec5bb77bac2b1e0c",
+      "author": "Cabinas",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cabinas",
+      "posted_relative": "for 5 t siden",
+      "text": "Det tikker litt oppover stort sett hver dag. Blir spennende å se om vi kan få litt ekstra i «januar-effekten».",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 110,
+      "has_link": false
+    }
+  ]
 }
