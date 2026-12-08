@@ -1,6 +1,6 @@
 {
  "started": "2026-10-30",
- "cash": 25427.705208,
+ "cash": 112.498384,
  "positions": [
   {
    "ticker": "BNOR.OL",
@@ -9,9 +9,9 @@
    "entry_px": 510.0,
    "shares": 24.314843,
    "cost": 12425.420575,
-   "held": 4,
+   "held": 5,
    "p": 1.0,
-   "last_px": 510.0
+   "last_px": 503.0
   },
   {
    "ticker": "YAR.OL",
@@ -20,9 +20,9 @@
    "entry_px": 385.700012,
    "shares": 32.150815,
    "cost": 12425.420575,
-   "held": 4,
+   "held": 5,
    "p": 0.989583,
-   "last_px": 392.5
+   "last_px": 391.399994
   },
   {
    "ticker": "RING.OL",
@@ -31,9 +31,9 @@
    "entry_px": 441.0,
    "shares": 28.119206,
    "cost": 12425.420575,
-   "held": 4,
+   "held": 5,
    "p": 0.979167,
-   "last_px": 446.5
+   "last_px": 444.5
   },
   {
    "ticker": "EPR.OL",
@@ -42,9 +42,9 @@
    "entry_px": 84.300003,
    "shares": 150.285916,
    "cost": 12694.492126,
-   "held": 1,
+   "held": 2,
    "p": 1.0,
-   "last_px": 85.0
+   "last_px": 85.099998
   },
   {
    "ticker": "PROT.OL",
@@ -53,9 +53,9 @@
    "entry_px": 501.5,
    "shares": 25.262419,
    "cost": 12694.492126,
-   "held": 1,
+   "held": 2,
    "p": 0.989691,
-   "last_px": 501.5
+   "last_px": 514.5
   },
   {
    "ticker": "PARB.OL",
@@ -64,25 +64,34 @@
    "entry_px": 47.849998,
    "shares": 264.767054,
    "cost": 12694.492126,
-   "held": 1,
+   "held": 2,
    "p": 0.969072,
-   "last_px": 48.400002
-  }
- ],
- "pending": [
+   "last_px": 48.150002
+  },
   {
    "ticker": "STB.OL",
    "signal_date": "2026-12-03",
-   "alloc": 12657.603412,
-   "p": 1.0
+   "entry_date": "2026-12-04",
+   "entry_px": 202.399994,
+   "shares": 62.412493,
+   "cost": 12657.603412,
+   "held": 1,
+   "p": 1.0,
+   "last_px": 206.199997
   },
   {
    "ticker": "AKSO.OL",
    "signal_date": "2026-12-03",
-   "alloc": 12657.603412,
-   "p": 0.969388
+   "entry_date": "2026-12-04",
+   "entry_px": 36.119999,
+   "shares": 349.731135,
+   "cost": 12657.603412,
+   "held": 1,
+   "p": 0.969388,
+   "last_px": 35.919998
   }
  ],
+ "pending": [],
  "closed": [
   {
    "ticker": "ENDUR.OL",
@@ -393,7 +402,11 @@
   {
    "date": "2026-12-03",
    "equity": 101260.8273
+  },
+  {
+   "date": "2026-12-04",
+   "equity": 101392.857707
   }
  ],
- "last_date": "2026-12-03"
+ "last_date": "2026-12-04"
 }

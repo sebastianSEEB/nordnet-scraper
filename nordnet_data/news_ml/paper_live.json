@@ -1,29 +1,7 @@
 {
  "started": "2026-10-28",
- "cash": 844.326045,
+ "cash": 25393.704977,
  "positions": [
-  {
-   "ticker": "VEND.OL",
-   "signal_date": "2026-11-20",
-   "entry_date": "2026-11-23",
-   "entry_px": 215.0,
-   "shares": 54.766169,
-   "cost": 11798.322947,
-   "held": 9,
-   "p": 0.562293,
-   "last_px": 223.600006
-  },
-  {
-   "ticker": "OKEA.OL",
-   "signal_date": "2026-11-20",
-   "entry_date": "2026-11-23",
-   "entry_px": 46.799999,
-   "shares": 251.59672,
-   "cost": 11798.322947,
-   "held": 9,
-   "p": 0.55526,
-   "last_px": 46.5
-  },
   {
    "ticker": "DNB.OL",
    "signal_date": "2026-11-23",
@@ -31,9 +9,9 @@
    "entry_px": 326.799988,
    "shares": 36.025669,
    "cost": 11796.781616,
-   "held": 8,
+   "held": 9,
    "p": 0.565894,
-   "last_px": 325.5
+   "last_px": 326.5
   },
   {
    "ticker": "AFG.OL",
@@ -42,7 +20,7 @@
    "entry_px": 199.0,
    "shares": 58.635929,
    "cost": 11691.93368,
-   "held": 6,
+   "held": 7,
    "p": 0.559942,
    "last_px": 211.0
   },
@@ -53,9 +31,9 @@
    "entry_px": 495.5,
    "shares": 23.549041,
    "cost": 11691.93368,
-   "held": 6,
+   "held": 7,
    "p": 0.559884,
-   "last_px": 510.0
+   "last_px": 503.0
   },
   {
    "ticker": "RING.OL",
@@ -64,9 +42,9 @@
    "entry_px": 441.0,
    "shares": 25.420887,
    "cost": 11233.07738,
-   "held": 4,
+   "held": 5,
    "p": 0.564676,
-   "last_px": 446.5
+   "last_px": 444.5
   },
   {
    "ticker": "NONG.OL",
@@ -75,9 +53,9 @@
    "entry_px": 180.399994,
    "shares": 66.899379,
    "cost": 12092.833226,
-   "held": 1,
+   "held": 2,
    "p": 0.623534,
-   "last_px": 178.399994
+   "last_px": 181.520004
   },
   {
    "ticker": "BRG.OL",
@@ -86,12 +64,25 @@
    "entry_px": 152.399994,
    "shares": 79.190604,
    "cost": 12092.833226,
-   "held": 1,
+   "held": 2,
    "p": 0.575669,
-   "last_px": 151.600006
+   "last_px": 152.399994
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "ticker": "SNTIA.OL",
+   "signal_date": "2026-12-04",
+   "alloc": 12110.655243,
+   "p": 0.586196
+  },
+  {
+   "ticker": "SPOL.OL",
+   "signal_date": "2026-12-04",
+   "alloc": 12110.655243,
+   "p": 0.568203
+  }
+ ],
  "closed": [
   {
    "ticker": "B2I.OL",
@@ -261,6 +252,32 @@
    "last_px": 38.099998,
    "exit_date": "2026-12-02",
    "ret": 0.081133
+  },
+  {
+   "ticker": "VEND.OL",
+   "signal_date": "2026-11-20",
+   "entry_date": "2026-11-23",
+   "entry_px": 215.0,
+   "shares": 54.766169,
+   "cost": 11798.322947,
+   "held": 10,
+   "p": 0.562293,
+   "last_px": 231.399994,
+   "exit_date": "2026-12-04",
+   "ret": 0.071978
+  },
+  {
+   "ticker": "OKEA.OL",
+   "signal_date": "2026-11-20",
+   "entry_date": "2026-11-23",
+   "entry_px": 46.799999,
+   "shares": 251.59672,
+   "cost": 11798.322947,
+   "held": 10,
+   "p": 0.55526,
+   "last_px": 47.400002,
+   "exit_date": "2026-12-04",
+   "ret": 0.008773
   }
  ],
  "equity": [
@@ -371,7 +388,11 @@
   {
    "date": "2026-12-03",
    "equity": 96188.407326
+  },
+  {
+   "date": "2026-12-04",
+   "equity": 96885.241947
   }
  ],
- "last_date": "2026-12-03"
+ "last_date": "2026-12-04"
 }
