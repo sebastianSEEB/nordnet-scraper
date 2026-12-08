@@ -1,9 +1,51 @@
 {
   "slug": "yara-international-yar-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/yara-international-yar-xosl",
-  "scraped_at": "2026-12-08T00:15:11.375386+00:00",
+  "scraped_at": "2026-12-08T11:33:26.081452+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "9acbb9e146e27465",
+      "author": "hengslet",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hengslet",
+      "posted_relative": "for 3 t siden",
+      "text": "Og hvilken vei går prisen på produktene til Yara ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 50,
+      "has_link": false
+    },
+    {
+      "key": "db03e22ed77d18e0",
+      "author": "Gullfisk_1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gullfisk_1",
+      "posted_relative": null,
+      "text": "4. des. Begynner å lukte en fin inngang her nå..",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 48,
+      "has_link": false
+    },
+    {
+      "key": "7a8cee92ebdcc8e3",
+      "author": "manijaxi",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/manijaxi",
+      "posted_relative": null,
+      "text": "4. des. · Hvorfor ? Gass er dyr...",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 34,
+      "has_link": false
+    }
+  ]
 }

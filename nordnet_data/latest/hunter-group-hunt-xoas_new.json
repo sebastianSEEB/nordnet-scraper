@@ -1,51 +1,84 @@
 {
   "slug": "hunter-group-hunt-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/hunter-group-hunt-xoas",
-  "scraped_at": "2026-12-08T00:14:32.034664+00:00",
+  "scraped_at": "2026-12-08T11:32:44.086515+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 3,
+  "new_posts_count": 5,
   "posts": [
     {
-      "key": "244f691ae538d929",
-      "author": "lv8pv",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lv8pv",
+      "key": "60a8629aa0ec55ca",
+      "author": "FuckYou Money",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fuckyou-money",
       "posted_relative": "for 3 t siden",
-      "text": "Nei svingete ut og venter på inngang rundt 20",
-      "reply_count": null,
+      "text": "Du må kjøp og selg, like ofte som du har lyst på partneren din.. Å sitt stille i båten genererer lite avkastning",
+      "reply_count": 3,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 45,
+      "char_count": 112,
       "has_link": false
     },
     {
-      "key": "5f22d953038e44e3",
-      "author": "Knekkis",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/knekkis",
-      "posted_relative": "for 12 t siden",
-      "text": "Er det mange usikre eiere av Hunter nå?",
+      "key": "02cf40d67e504c2e",
+      "author": "Superboy1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/superboy1",
+      "posted_relative": "for 3 t siden",
+      "text": "Hadde vært hyggelig med en løypemelding vedr utbytte, som er varslet skulle komme i desember",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        1,
-        5
+        1
       ],
       "links": [],
-      "char_count": 39,
+      "char_count": 92,
       "has_link": false
     },
     {
-      "key": "1fc8b80324946813",
-      "author": "Carrav",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/carrav",
-      "posted_relative": "for 2 t siden",
-      "text": "Nei",
+      "key": "1041e48884f0a008",
+      "author": "brorenB",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/brorenb",
+      "posted_relative": "for 7 t siden · Endret",
+      "text": "Er det vits og invistere smått i denne aksjen nå? (Nybegynner i markedet som lurer)",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        2,
+        12
+      ],
       "links": [],
-      "char_count": 3,
+      "char_count": 83,
+      "has_link": false
+    },
+    {
+      "key": "c90a777c101138f4",
+      "author": "Holder Kanskje",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/holder-kanskje",
+      "posted_relative": "for 2 t siden",
+      "text": "Jeg er like trygg på Hunter som jeg er på sjøisen i marsmåned.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4,
+        2
+      ],
+      "links": [],
+      "char_count": 62,
+      "has_link": false
+    },
+    {
+      "key": "f4a4d603299ee1cf",
+      "author": "Dummy69",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dummy69",
+      "posted_relative": "for 2 t siden",
+      "text": "Du er tungt inne for så dårlig tro?!",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 36,
       "has_link": false
     }
   ]

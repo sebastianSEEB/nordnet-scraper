@@ -1,9 +1,53 @@
 {
   "slug": "alng-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/alng-xoas",
-  "scraped_at": "2026-12-08T00:10:02.499787+00:00",
+  "scraped_at": "2026-12-08T11:27:57.844810+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "8c3cf07133869d37",
+      "author": "Sluket",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sluket",
+      "posted_relative": null,
+      "text": "4. des. JKM har falt ca. 3,5USD siste 7 dager. Nærmer oss samme pris som slutten av august, men med en nedadgående trend.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 121,
+      "has_link": false
+    },
+    {
+      "key": "fc52970afdbee7f6",
+      "author": "obifan",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/obifan",
+      "posted_relative": null,
+      "text": "4. des. Stille som graven her, og nesten ikke handel. er det noen som har noe info på andre plattformer?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        9
+      ],
+      "links": [],
+      "char_count": 104,
+      "has_link": false
+    },
+    {
+      "key": "44d3d5098af0d525",
+      "author": "acpeters",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/acpeters",
+      "posted_relative": null,
+      "text": "4. des. Begge båter går i skytteltrafikk på lave rater",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 54,
+      "has_link": false
+    }
+  ]
 }

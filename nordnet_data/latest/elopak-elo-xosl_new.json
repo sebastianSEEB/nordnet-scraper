@@ -1,9 +1,38 @@
 {
   "slug": "elopak-elo-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/elopak-elo-xosl",
-  "scraped_at": "2026-12-08T00:13:03.919433+00:00",
+  "scraped_at": "2026-12-08T11:31:10.188483+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "436afb1458a0e41b",
+      "author": "hengslet",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hengslet",
+      "posted_relative": null,
+      "text": "4. des. I dag blir det fokus på det trygge  Inntjening og sannhet ;) USAs president Donald Trump åpner nå for at egne partifeller kan etterforske teknologitoppen Jensen Huang og Nvidia, etter at han tidligere krevde at toppsjefen måtte beskyttes for enhver pris.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 262,
+      "has_link": false
+    },
+    {
+      "key": "e776353707b5d6fe",
+      "author": "saksbehandleren",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/saksbehandleren",
+      "posted_relative": null,
+      "text": "4. des. Tror ikke på nissen eller sammenhengen mellom Jensen Huang og kursutviklingen i Elopak.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 95,
+      "has_link": false
+    }
+  ]
 }

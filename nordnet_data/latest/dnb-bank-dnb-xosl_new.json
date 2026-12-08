@@ -1,9 +1,23 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-08T00:14:44.084342+00:00",
+  "scraped_at": "2026-12-08T11:32:57.003545+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "d44c8e77cc054611",
+      "author": "GreenShip",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/greenship",
+      "posted_relative": null,
+      "text": "4. des. trbj49 skrev \"Slikt skjer når de har store poster de vil bli kvitt\", hvis jeg forstår deg rett, så mener du at det er vanlig at aksjeanalytikere også er forvaltere av aksjefond, og at meglerhus også er selgere. Men KI/AI svarer på dette slik: \"Nei, det er ikke vanlig at samme person er både aksjeanalytiker (sell-side) og fondsforvalter samtidig....\"",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 359,
+      "has_link": false
+    }
+  ]
 }

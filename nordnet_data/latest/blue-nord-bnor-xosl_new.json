@@ -1,22 +1,37 @@
 {
   "slug": "blue-nord-bnor-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/blue-nord-bnor-xosl",
-  "scraped_at": "2026-12-08T00:11:04.510375+00:00",
+  "scraped_at": "2026-12-08T11:29:03.442801+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 1,
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "03171dad0f0651cf",
-      "author": "Bernard951",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bernard951",
-      "posted_relative": "for 3 t siden",
-      "text": "Ååå, såpass😜",
+      "key": "43b2ae145f88dd1d",
+      "author": "LSAS",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lsas",
+      "posted_relative": "for 1 t siden",
+      "text": "Er det rart at VÅR bruker så lang tid på dette eller er det en logisk forklaring?",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 12,
+      "char_count": 81,
+      "has_link": false
+    },
+    {
+      "key": "a5438c3c12ed69b7",
+      "author": "pennyinvest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pennyinvest",
+      "posted_relative": "for 2 t siden",
+      "text": "Lønner det seg å kjøpe nå?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 26,
       "has_link": false
     }
   ]

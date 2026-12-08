@@ -1,9 +1,83 @@
 {
   "slug": "nykode-therapeutics-nykd-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/nykode-therapeutics-nykd-xosl",
-  "scraped_at": "2026-12-08T00:14:36.214550+00:00",
+  "scraped_at": "2026-12-08T11:32:48.458982+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 5,
+  "posts": [
+    {
+      "key": "84dbebb28371cab3",
+      "author": "Viking48",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/viking48",
+      "posted_relative": "for 3 t siden",
+      "text": "3 Analytiker anbefalinger på 100% kjøp er bra, så lenge de 2 øverste grafene holder seg, den nederste på 5kr er allerede priset inn.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 132,
+      "has_link": false
+    },
+    {
+      "key": "6432cf940c3d85d3",
+      "author": "Viking48",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/viking48",
+      "posted_relative": "for 3 t siden",
+      "text": "Tenker vi får en rekyl i dag etter nedsalget i går, de legger vel ut aksjonærendringer så vi ser hvem «chicken out» i går…",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        2
+      ],
+      "links": [],
+      "char_count": 122,
+      "has_link": false
+    },
+    {
+      "key": "a6dbfed43d897930",
+      "author": "Aksjoman007",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aksjoman007",
+      "posted_relative": "for 2 t siden",
+      "text": "Selv etter produktet ligger for salg pleier dette å gå så dårlig at pengene fortsatt renner ut. Ikke mye oppside her.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 117,
+      "has_link": false
+    },
+    {
+      "key": "65827d723404609b",
+      "author": "Stretford End",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stretford-end",
+      "posted_relative": "for 5 t siden",
+      "text": "Er bare å laste opp når han selger. Han er kun en trader.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 57,
+      "has_link": false
+    },
+    {
+      "key": "743767b695205c3e",
+      "author": "Aksjoman007",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aksjoman007",
+      "posted_relative": "for 1 t siden",
+      "text": "Forskes det på andre ting enn emisjoner i oldkode?",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 50,
+      "has_link": false
+    }
+  ]
 }

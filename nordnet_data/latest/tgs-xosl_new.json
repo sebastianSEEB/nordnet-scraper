@@ -1,9 +1,25 @@
 {
   "slug": "tgs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/tgs-xosl",
-  "scraped_at": "2026-12-08T00:13:38.238964+00:00",
+  "scraped_at": "2026-12-08T11:31:47.813151+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "5aff25b131f36295",
+      "author": "Oppigjen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/oppigjen",
+      "posted_relative": null,
+      "text": "4. des. Ny kontrakt. Det melder TGS fredag. -Vi er svært fornøyde med å ha sikret oss denne kontrakten for 3D-seismikkinnsamling i Vest-Afrika fra en eksisterende kunde blant de internasjonale oljeselskapene (IOC). Dette betyr at flåten vår nå er fullbooket et godt stykke inn i 2027, sier konsernsjef Kristian Johansen i TGS.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        14
+      ],
+      "links": [],
+      "char_count": 326,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,23 @@
 {
   "slug": "nordic-semiconductor-nod-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/nordic-semiconductor-nod-xosl",
-  "scraped_at": "2026-12-08T00:11:08.660476+00:00",
+  "scraped_at": "2026-12-08T11:29:07.687660+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "c04f107a439ee2f5",
+      "author": "Michael_",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/michael-5",
+      "posted_relative": null,
+      "text": "4. des. Det er som man solgte NXP for få uker siden for morgan sa at lagrene var fulle. Jeg solgte. og etter det hadde roet seg steg aksjen med 20 dollar på en 1,5 uke.  Poenget er at brikker er det behov for. Uansett om det er large scale datacenter, edge computingg eller basicly alt annet.  FC TW ligger fra avg 208 til max 260 Tror den kommer tilbake på mandag igjen, akkurat slik NXP har gjort hver gang etter ett dipp",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 423,
+      "has_link": false
+    }
+  ]
 }

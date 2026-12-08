@@ -1,9 +1,67 @@
 {
   "slug": "dno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dno-xosl",
-  "scraped_at": "2026-12-08T00:13:22.772501+00:00",
+  "scraped_at": "2026-12-08T11:31:30.735541+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "80df4f833432bc7f",
+      "author": "tospann",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tospann",
+      "posted_relative": "for 2 t siden",
+      "text": "Ja, ser den. Men skulle olja krakke ned mot 60- 70 dollar, ja så hjelper det ikke med bra GAV og utbytte. Og da faller DNO det dobble av OSE Finnes ikke noen \"buffer\" i dagens DNO kurs mener jeg ..",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 197,
+      "has_link": false
+    },
+    {
+      "key": "32823e0e18ffbeeb",
+      "author": "tospann",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tospann",
+      "posted_relative": "for 20 t siden · Endret",
+      "text": "Hva galt har vi gjort, som endte opp loong i dette \"tullepapiret\" :-( ) Siste år har den steget 2% mer enn Oslo Børs Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 136,
+      "has_link": false
+    },
+    {
+      "key": "221918ac3a0a5a13",
+      "author": "Huskis56",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/huskis56",
+      "posted_relative": "for 3 t siden",
+      "text": "Fortsatt over ( offisielle ) 90 Dollar fatet. Nå er DNO kassen overfyldt. Hva skal vi gjøre med alle pengene?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        2
+      ],
+      "links": [],
+      "char_count": 109,
+      "has_link": false
+    },
+    {
+      "key": "ef128949aef24a71",
+      "author": "stian1992",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stian1992",
+      "posted_relative": "for 3 t siden",
+      "text": "Betale utestående skatt på nesten 1 milliard.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 45,
+      "has_link": false
+    }
+  ]
 }
