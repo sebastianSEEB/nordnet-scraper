@@ -1,2767 +1,634 @@
 {
   "frontline-fro-xosl": [
     {
-      "key": "a3e21a4b19e3e565",
-      "author": "pryp",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pryp",
-      "posted_relative": "for 1 t siden",
-      "text": "https://app.tankersinternational.com/ Lavere enn sist inngått. Landbridge tror jeg er Oman, og har isåfall sklidd under 300K",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [
-        "https://app.tankersinternational.com/"
-      ],
-      "char_count": 124,
-      "has_link": true
-    },
-    {
-      "key": "c7cdd9b40ce56eb4",
-      "author": "Båtsjefen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/batsjefen",
-      "posted_relative": "for 1 t siden · Endret",
-      "text": "Hva  arbitrasjerobotene gjør: Store meglerhus og algoritmer overvåker begge ordrebøkene og valutakursen (USD/NOK) i sanntid. Dersom kursen i New York stiger raskt, vil algoritmene umiddelbart kjøpe aksjer i Oslo (og selge i USA) inntil prisforskjellen er borte. • Effekten av 23-timers handel: Tidligere måtte Oslo Børs \"gjette\" verdien mellom kl. 09:00 og 10:00 (før amerikansk førhandel åpnet). Nå som amerikanske plattformer handles gjennom natten, finnes det en kontinuerlig USD-referansepris hele morgenen. Dermed vil arbitrasjeroboter holde Oslo-kursen tett låst til nattkursen i USA helt fra børsåpning kl. 09:00.  Mindre \"morgensjokk\" på Oslo Børs: Kursbevegelser som følge av nattlige hendelser i Midtøsten eller Asia vil i større grad allerede være priset inn i det amerikanske markedet før Oslo Børs åpner klokken 09:00.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        7
-      ],
-      "links": [],
-      "char_count": 831,
-      "has_link": false
-    },
-    {
-      "key": "de664751e5ab9dad",
-      "author": "Båtsjefen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/batsjefen",
-      "posted_relative": "for 3 t siden · Endret",
-      "text": "Land i sikte ⛵ Nå kan dere landkrabber 🦀 sitte å trade US aksjer til kl 02 i natt. Så 1 time vedlikehold. US børsen åpner igjen kl 03 for trading. Spent på omsetningsvekst og om det rælet hver dag kl 15.30 renner ut i sjøen? Bør bli mykere smitte over dammen - til her på berget ⛵⛵ Kapteinen sitter oppe i natt. Må følge på skuta vår. 🤩🔥Bikker den Usd 52 får vi en solid open på OSE. Droppen fra 479 til 472 var noe hærk 🙉",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3,
-        2
-      ],
-      "links": [],
-      "char_count": 422,
-      "has_link": false
-    },
-    {
-      "key": "4e2edcaf609c019c",
-      "author": "Båtsjefen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/batsjefen",
-      "posted_relative": "for 2 t siden · Endret",
-      "text": "@ØienEriksen Se på denne grønne trappa i US 💰⛵Der er nå børsen åpen med handel til kl 02 i natt. Så åpner de igjen kl 03. Kan vel ikke sove natt...🙏🍰💥🍿Usd 50,82 nå...",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [
-        5
-      ],
-      "links": [],
-      "char_count": 166,
-      "has_link": false
-    },
-    {
-      "key": "109fc3cb4e6db854",
-      "author": "Xlan",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/xlan",
-      "posted_relative": "for 1 min siden",
-      "text": "minus utbytte..om en skal sammenligne med ose..",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 47,
-      "has_link": false
-    },
-    {
-      "key": "03d88026fb49b274",
+      "key": "a71b84dbf578820c",
       "author": "ØienEriksen",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ieneriksen",
-      "posted_relative": "for 2 t siden",
-      "text": "Trur du 52 usd er mulig, Båtsjefen?🤞",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 36,
-      "has_link": false
-    },
-    {
-      "key": "cfe14b90e9cc9da0",
-      "author": "Sasha15",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sasha15",
-      "posted_relative": "for 5 min siden",
-      "text": "FRO kurs i USA akkurat nå ca 502 kr",
+      "posted_relative": "for 1 t siden",
+      "text": "Ren valutaspekulasjon fra min side følger; Siden hele Frontline-caset prises i USD – både skipsverdier (NAV), fraktrater, gjeld og utbytter – fungerer aksjen på Oslo Børs i praksis som en direkte valutaomregning av NYSE-kursen. Selv om mange diskuterer om tankmarkedet og FRO nærmer seg en topp, gjør den svake norske kronen at taket i NOK ligger betydelig høyere enn i oktober. Da FRO satte sin forrige topp på 59,75 USD, tilsvarte det rundt 566 NOK ved en implisitt dollarkurs på ca. 9,47. Med USD/NOK rundt 9,86 i dag gir valutaeffekten alene et løft på omtrent 23 kroner – som betyr at en ren tangering av den gamle dollar-toppen tilsvarer rundt 589 NOK på Oslo Børs uten at selskapet har blitt én dollar mer verdt. Regner vi med Q3-utbyttet på 2,38 USD (ca. 23,50 NOK) som nettopp ble fraskilt, trenger faktisk aksjen bare å nå 55,01 USD eks-utbytte (ca. 542,50 NOK) for å sette en ny utbyttejustert all-time high i norske kroner. Samtidig ligger det an til et voldsomt Q4-resultat og gigantutbytte i februar, med en cash breakeven på rundt 24 100 USD/dag (VLCC) og Q4-slutninger som har ligget på ekstreme nivåer over 560 000 USD/dag på store deler av spotflåten. Selv om aksjen skulle toppe ut rundt gamle USD-nivåer i løpet av vinteren, er ikke den gamle NOK-toppen på 566 kroner lenger et reelt tak. Skulle NYSE-kursen presse seg bare litt forbi oktober-toppen mot 62–65 USD på Q4-forventninger, snakker vi plutselig 610–640 NOK på Oslo Børs.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        2,
-        1
+        7
       ],
       "links": [],
-      "char_count": 35,
-      "has_link": false
-    }
-  ],
-  "okeanis-eco-tankers-oet-xosl": [
-    {
-      "key": "5e78995b912933e3",
-      "author": "Leffe junior",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/leffe-junior",
-      "posted_relative": "for 4 t siden · Endret",
-      "text": "· Vel, de vanlige dynamikkene prøver som vanlig å drive kursen ned kl 15:30….lurer på hvordan denne dynamikken vil utvikle seg - eller kanskje avvikle seg - når NYSE kan handles nesten døgnet rundt på hverdager. Jeg tenker det blir litt mer treigt for daytraderne - men det blir spennende å se.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 294,
+      "char_count": 1451,
       "has_link": false
     },
     {
-      "key": "1be0f3ceac07f54d",
-      "author": "knez",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/knez",
-      "posted_relative": "for 1 døgn siden",
-      "text": "· Jeg kjøpte en porsjon Okeanis Eco Tankers-aksjer den 20., dvs. en handelsdag før X-dagen, som er 23. november. Jeg har dermed rett til dette kvartalsutbyttet, men har ikke fått det. Er dette også tilfelle for dere andre som eier Okeanis Eco Tankers-aksjer?",
+      "key": "84728d930982746f",
+      "author": "Myr79",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/myr79",
+      "posted_relative": "for 14 min siden",
+      "text": "Artikkelen fra 8. desember 2026 har overskriften: «Suezmaxes blow the doors off in US despite broker party season» Det betyr i praksis at Suezmax-ratene har steget kraftig i USA, selv om det normalt er en periode med lavere markedsaktivitet rundt høytidene. Vi har tre viktige opplysninger: Suezmax-ratene har styrket seg i US Gulf. Meglerne har kommet tilbake på jobb etter helligdagene.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        5
+        2
       ],
       "links": [],
-      "char_count": 258,
+      "char_count": 388,
       "has_link": false
     },
     {
-      "key": "555de7e498de4470",
-      "author": "Dompapp",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dompapp",
-      "posted_relative": "for 6 t siden",
-      "text": "pr i dag hos Nordnet så står det at ex-dag var 20. Om det stod noe annet den gangen,vet jeg ikke. Men hvis du kjøpte den 20. så fikk du nok en kurs ca utbyttet lavere enn siste dag med utbytte, så keep smiling :)",
+      "key": "4b8976b06767e826",
+      "author": "Sistemann inn..",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sistemann-inn",
+      "posted_relative": "for 1 t siden",
+      "text": "Sluttkurs 509,17 det der..  (51,64 x 9,86) *Kilde dollarkurs E24. Men som «Inbestor» skriver under her: «Ex-dag i morra :)» Så ville solgt i åpningen om jeg hadde FRO for å trade.",
       "reply_count": 1,
       "is_reply": false,
       "engagement_numbers": [],
-      "links": [],
-      "char_count": 212,
-      "has_link": false
-    }
-  ],
-  "hafnia-hafni-xosl": [],
-  "stolt-nielsen-sni-xosl": [],
-  "bw-lpg-bwlpg-xosl": [],
-  "alng-xoas": [],
-  "klaveness-combination-carriers-kcc-xosl": [
-    {
-      "key": "15306661cd52483c",
-      "author": "christianVan",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/christianvan",
-      "posted_relative": null,
-      "text": "4. des.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 7,
-      "has_link": false
-    }
-  ],
-  "2020-bulkers-2020-xosl": [
-    {
-      "key": "ba9d07e0f356039e",
-      "author": "ks1977",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
-      "posted_relative": "for 1 t siden",
-      "text": "Du må for guds skyld ikke sitte rolig i denne båten da vi VET at kursen her kommer til å gå ned i 3-4 kroner så snart de 1200 millioner unoterte aksjene samles på samme ISIN som de 22 millioner aksjene som man kjøper her https://www.notc.no/eng/NOTC/the-NOTC-list Kursen skal 80% YTTERLIGERE ned i løpet av året (med mindre prospektet blir ytterligere forsinket og dommedag utsettes til nyåret), så da er det to valg; 1) Selge mens leken er god 2) Se om det kommer en rekyl som man kan komme seg ut på (jeg har ingen anelse på når rekylen kommer, hvor langt kursen har falt da, eller hvor høyt den går, men jeg ville ikke tatt sjansen på å vente)",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [
-        "https://www.notc.no/eng/NOTC/the-NOTC-list"
-      ],
-      "char_count": 646,
-      "has_link": true
-    },
-    {
-      "key": "afdca187b3980957",
-      "author": "ks1977",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
-      "posted_relative": "for 1 t siden",
-      "text": "Verdiløs er den ikke, men det er ca 80% ned fra fra 17,5kr og til 3-4kr :o https://www.notc.no/eng/NOTC/the-NOTC-list",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [
-        "https://www.notc.no/eng/NOTC/the-NOTC-list"
-      ],
-      "char_count": 117,
-      "has_link": true
-    },
-    {
-      "key": "901892427e8eddc9",
-      "author": "aframvi",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aframvi",
-      "posted_relative": "for 3 t siden",
-      "text": "Her blir det splittet aksje slik at fordelingen blir utgjevnet mellom aksjene. Når dem slår sammen aksjene. Hva det blir er vanskelig og tippe.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2,
-        4
-      ],
-      "links": [],
-      "char_count": 143,
-      "has_link": false
-    },
-    {
-      "key": "ed1043154d072d49",
-      "author": "offerdaln",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/offerdaln",
-      "posted_relative": "for 1 t siden",
-      "text": "· Ein verdilaus aksje. Folk som hauser denne opp sitter i saksa, ikke la dere lure 🥷🎅 Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        2
-      ],
-      "links": [],
-      "char_count": 105,
-      "has_link": false
-    },
-    {
-      "key": "d3ca0c5cf574c814",
-      "author": "solstien",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/solstien",
-      "posted_relative": "for 4 t siden",
-      "text": "Har noen trua? eller er det bare å selge før det er for sent? Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        5
-      ],
-      "links": [],
-      "char_count": 81,
-      "has_link": false
-    },
-    {
-      "key": "6d748af3aaa6aaeb",
-      "author": "Bitterpurre",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bitterpurre",
-      "posted_relative": "for 4 t siden",
-      "text": "Dem som tviler på 2020 vill si å være ny i gamet. Er bare å sitte rolig i båten",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3,
-        11
-      ],
-      "links": [],
-      "char_count": 79,
-      "has_link": false
-    },
-    {
-      "key": "2348426e9116be60",
-      "author": "stian1992",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stian1992",
-      "posted_relative": "for 2 t siden",
-      "text": "Selg ja. Kanskje den får en pump og dump til, men aksjen er jo verdiløs.",
-      "reply_count": 3,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 72,
-      "has_link": false
-    },
-    {
-      "key": "34ebae676a46106b",
-      "author": "bifftilmiddag",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bifftilmiddag",
-      "posted_relative": "for 4 t siden",
-      "text": "Ferdig for godt med 2020, over til 3030 nå! Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        5,
-        8
-      ],
-      "links": [],
-      "char_count": 63,
-      "has_link": false
-    },
-    {
-      "key": "8bedbfe348b7e418",
-      "author": "ks1977",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
-      "posted_relative": "for 1 t siden",
-      "text": "Dette er FORTSATT feil",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 22,
-      "has_link": false
-    },
-    {
-      "key": "efe4db5d936ef491",
-      "author": "Lars Karlsson",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lars-karlsson",
-      "posted_relative": "for 4 t siden",
-      "text": "Nei.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 4,
-      "has_link": false
-    }
-  ],
-  "himalaya-shipping-hshp-xosl": [
-    {
-      "key": "d1c4ad751c1e352d",
-      "author": "alph",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alph",
-      "posted_relative": "for 5 t siden",
-      "text": "· 8 Dec  BCI 44,729 +561 MTD 42,944 YTD 34,167 2026 FFA 43,000 2027 FFA 32,000 $HSHP",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        6
-      ],
-      "links": [],
-      "char_count": 84,
-      "has_link": false
-    },
-    {
-      "key": "6fedd26d092d1bb0",
-      "author": "Sverre_stang",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sverre_stang",
-      "posted_relative": "for 4 t siden",
-      "text": "Noen som kan gi meg en forklaring på hva Goldman holder på med?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 63,
-      "has_link": false
-    },
-    {
-      "key": "a86e0389f1eaee0a",
-      "author": "Greenbay_",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/greenbay-1",
-      "posted_relative": "for 3 t siden",
-      "text": "Nå fredag? Er ikke det litt tidlig?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 35,
-      "has_link": false
-    },
-    {
-      "key": "6fad3900e29eb31a",
-      "author": "Mr Brolin",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mr-brolin",
-      "posted_relative": "for 1 t siden",
-      "text": "· Er også nysgjerrig",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 20,
-      "has_link": false
-    }
-  ],
-  "jinhui-shipping-transportation-jin-xosl": [],
-  "mpc-container-ships-mpcc-xosl": [
-    {
-      "key": "de6218dc5791d9ba",
-      "author": "New contex",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/new-contex",
-      "posted_relative": "for 1 t siden · Endret",
-      "text": "Da er jeg ferdig med gåturen og har inntatt en bedre middag. Så da tar vi en full oppdatering av New Contex indeksen for feeeder klassen av containerskip. Og overskriften får bli. Nwe Contex indeksen hopper videre oppover og setter sin 65. ÅRSREKORD . Indeksen økte fra 1701 poeng opp til 1705 poeng=4poeng. Dette gir en stigningstakt siden forrige oppdatering på 4 poeng÷5dager=0,8 poeng pr dag. Da er årets 2026 sin oppgang fra 1485 poeng og opp til dagens 1705 poeng = 220 poeng eller 14,81%. Dette gir en stigningstakt for 2026 på 220 poeng÷ 342 dager=0,64 poeng pr dag. Da har indeksen øket fra 536 poeng den 3-1-2024 og opp til dagens 1705 poeng=1169 poeng eller 218,1%. 15 klasser viste oppgang  1 klasse viste nedgang. Så det kan se ut som at flere hyggelige oppdateringer kommer imot oss.. Det er ennå noen få oppdateringer igjen i 2026 ,men vi kan allerede idag fastslå at 2026 sin rateutvikling bare kan benevnes som EVENTYRLIG. Håper alle forstår hvilke flotte forhandlingskort ledelsen i MPCC har når kontrakter skal forlenges eller nye inngåes. Jeg skal en gang sette opp et oppsett i romjula hvordan ratene var den 3-1-2024  når vi var nede i \"dødens dal\". Og utviklingen som har vært i 2024 ,2025 og 2026..... Det er nesten så man ikke tror det man ser. Ha en flott kveld alle som en. Hilsen en som har plukket 4 bæreposer fulle med plast og drit ut av norsk natur på gåturen jeg hadde idag  Tror veldig få skjønner hvor mye plast det ligger i naturen ,det er groteske mengder. Men hvis alle starter å plukke litt?,så skal vi nok få det siste ordet er min tanke .. Og jeg gir meg aldri, på den jobben..",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        11
-      ],
-      "links": [],
-      "char_count": 1618,
-      "has_link": false
-    },
-    {
-      "key": "501c713d9d0a1977",
-      "author": "New contex",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/new-contex",
-      "posted_relative": "for 5 t siden",
-      "text": "Ja folkens , er ute på en gå/trim/rydde tur. Så dette blir bare den korte versjonen. Da er New Contex indeksen oppdatert,og overskriften får bli  New Contex indeksen fortsetter himmelferden og spretter videre oppover. Indeksen økte fra 1701 poeng opp til 1705 poeng=4 poeng og setter sin 65.ÅRSREKORD. Full oppdatering kommer I ettermiddag/kveldingen. Ha en strålende dag alle som en",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        26
-      ],
-      "links": [],
-      "char_count": 383,
-      "has_link": false
-    }
-  ],
-  "hoegh-autoliners-hauto-xosl": [
-    {
-      "key": "f8b1c0bbc845fe06",
-      "author": "BlueEagle",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/blueeagle",
-      "posted_relative": "for 1 t siden",
-      "text": "HAUTO viser stadig sterkere tekniske signaler etter dagens oppgang til 168,30 kr. Aksjen har brutt gjennom tidligere motstand rundt 166–167 kr og nærmer seg nå 200-dagers glidende snitt rundt 169–170 kr. RSI og MACD peker positivt, og momentumet er i ferd med å styrkes. Et etablert brudd over 170 kr, helst med økende volum, vil være et viktig bullish signal. Neste tekniske kursmål blir da 175–180 kr. Støtten ligger nå rundt 166–168 kr, med 160–164 kr som neste viktige støttesone. Det tekniske bildet er klart bedre, brytes 170 kr imorgen, blir veien opp enklere.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 567,
-      "has_link": false
-    }
-  ],
-  "wallenius-wilhelmsen-wawi-xosl": [],
-  "wilh0-wilhelmsen-holding-ser0-wwi-xosl": [],
-  "wilh0-wilhelmsen-holding-ser0-wwib-xosl": [],
-  "solstad-offshore-soff-xosl": [
-    {
-      "key": "d24c1eb2c6080319",
-      "author": "Inbestor",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/inbestor",
-      "posted_relative": null,
-      "text": "4. des. hva tenker du kring denne saken og hvor den saken får betydning for SOFF",
-      "reply_count": 2,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 80,
-      "has_link": false
-    }
-  ],
-  "havila-shipping-havi-xosl": [],
-  "ads-maritime-holding-ads-merk": [],
-  "western-bulk-chartering-west-merk": [],
-  "cmb0tech-nv-cmbto-xosl": [
-    {
-      "key": "1c187392a55cd7bd",
-      "author": "ks1977",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
-      "posted_relative": "for 1 t siden",
-      "text": "Ex dag på OSE i dag (oppgang), ex dag på NYSE i morgen (who knows - USA liker jo å ha annenhver selg-alt-shipping og kjøp-alt-shipping)",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 135,
-      "has_link": false
-    },
-    {
-      "key": "a6ecadd69d70817c",
-      "author": "Sky is the limit",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
-      "posted_relative": "for 4 t siden",
-      "text": "I FA idag;  Capesizeskipene tjener nå 48.200 dollar dagen. Alle de fire tørrbulksegmentene er opp det siste døgnet.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [],
-      "char_count": 115,
-      "has_link": false
-    },
-    {
-      "key": "4d21664909d51c8b",
-      "author": "Capiche",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/capiche",
-      "posted_relative": "for 4 t siden",
-      "text": "Selge før ex-dag? Denne faller vel som en stein som den pleier, mye mer enn utbytte.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 84,
-      "has_link": false
-    }
-  ],
-  "capital-tankers-corp-capt-merk": [
-    {
-      "key": "670dd07f460d0814",
-      "author": "pryp",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pryp",
-      "posted_relative": null,
-      "text": "4. des. Tankers  VLCC:  flat Suezmax:  down ~4% Suezmax frakter nøyaktig halvparten av en VLCC og historisk har de ikke tradet mye over VLCC. Som de nå har gjort en stund.. Dette understøtter at Suez kanskje går ned og VLCC ikke opp. Ingen fasit.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        6
-      ],
-      "links": [],
-      "char_count": 246,
-      "has_link": false
-    },
-    {
-      "key": "d5fc6ad6199126f1",
-      "author": "Olavlad",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/olavlad",
-      "posted_relative": null,
-      "text": "4. des. · Endret Suez vei opp, men lite skjer med VLCC",
-      "reply_count": 2,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 54,
-      "has_link": false
-    }
-  ],
-  "blue-nord-bnor-xosl": [
-    {
-      "key": "1b0f797f7abde078",
-      "author": "@BBBTRH",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bbbtrh",
-      "posted_relative": null,
-      "text": "Med mindre du kjøper Bluenord via andre handelsplattformer enn Nordnet, så har du sist kjøpt deg opp i aksjen til kurs 485 NOK. Det er jo tross alt mer komfortabelt enn oppkjøp på nåværende kursnivå, hvis oljeprisen skulle kollapse etter årsskiftet (noe jeg for øvrig ikke forventer :)",
-      "reply_count": 2,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 285,
-      "has_link": false
-    },
-    {
-      "key": "f8b8bd1327912c3d",
-      "author": "pennyinvest",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pennyinvest",
-      "posted_relative": "for 9 t siden",
-      "text": "Lønner det seg å kjøpe nå? Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        4
-      ],
-      "links": [],
-      "char_count": 46,
-      "has_link": false
-    },
-    {
-      "key": "dc9ed1cabd4793cb",
-      "author": "Mensch",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mensch",
-      "posted_relative": "for 5 t siden",
-      "text": "·",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 1,
-      "has_link": false
-    }
-  ],
-  "nordic-semiconductor-nod-xosl": [
-    {
-      "key": "bae7313d08ac6bad",
-      "author": "jawSsS",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jawsss",
-      "posted_relative": null,
-      "text": "4. des. https://www.finansavisen.no/teknologi/2026/12/04/8400900/prishopp-pa-nordic-brikker-over-natten-hoyere-enn-ventet dette lover gått for en oppgang mot 200kr?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2,
-        1
-      ],
-      "links": [
-        "https://www.finansavisen.no/teknologi/2026/12/04/8400900/prishopp-pa-nordic-brikker-over-natten-hoyere-enn-ventet"
-      ],
-      "char_count": 164,
-      "has_link": true
-    },
-    {
-      "key": "1421939deb1bf8c4",
-      "author": "chel88",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/chel88",
-      "posted_relative": null,
-      "text": "4. des. · Endret https://www.finansavisen.no/teknologi/2026/12/04/8400900/prishopp-pa-nordic-brikker-over-natten-hoyere-enn-ventet 🚀 Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2,
-        2
-      ],
-      "links": [
-        "https://www.finansavisen.no/teknologi/2026/12/04/8400900/prishopp-pa-nordic-brikker-over-natten-hoyere-enn-ventet"
-      ],
-      "char_count": 152,
-      "has_link": true
-    },
-    {
-      "key": "efd1a96aa48d5603",
-      "author": "GLC",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/glc",
-      "posted_relative": null,
-      "text": "4. des. Det er akkurat det samme jeg skrev om for noen dager siden. Prisene fra fabrikken har økt som NOD i liket med alle andre har satt opp.  Det øker omsetning ja, men ikke margin. NOD er ikke et spill på knapphet som hos andre semi  og minne produsenter.  Dessuten er dette distributører som selger relativt små volum. 1000 enheter som er prispunktet som oppgis er neppe den prisen de største kundene betaler.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 413,
-      "has_link": false
-    },
-    {
-      "key": "6a381dd79dabf8c4",
-      "author": "Sky is the limit",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
-      "posted_relative": null,
-      "text": "4. des. Den siste måneden har NOD gått 0.22% i minus. Nyttårsrakett mon tro ?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 77,
-      "has_link": false
-    },
-    {
-      "key": "c15e9ad05d0434d6",
-      "author": "Sky is the limit",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
-      "posted_relative": null,
-      "text": "4. des. Der bikket den pokker meg 180-tallet. Mer fart før jul mon tro ?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        4
-      ],
-      "links": [],
-      "char_count": 72,
-      "has_link": false
-    },
-    {
-      "key": "df01af48228e293f",
-      "author": "Henry226",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/henry226",
-      "posted_relative": null,
-      "text": "4. des. Lyst å dele tekst?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [],
-      "char_count": 26,
-      "has_link": false
-    }
-  ],
-  "norwegian-air-shuttle-nas-xosl": [
-    {
-      "key": "e5c85361b3a059dd",
-      "author": "Nil1985",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nil1985",
-      "posted_relative": "for 7 t siden",
-      "text": "Norwegian er for tiden en sterk part i flybransjen. Stødig styring! I aksjemarkedet finnes det alltid risiko for at noe uventet skjer. Viktig å sitte Long time i aksjemarkedet om man satser på aksjer. Min erfaring😀💰",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 215,
-      "has_link": false
-    },
-    {
-      "key": "8cc7cb84179cf162",
-      "author": "mastermariner",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mastermariner",
-      "posted_relative": null,
-      "text": "4. des. Tror NAS vil få en meget bra måned med økt trafikk i Desember, alle hjem til Jul. Tallene får vi ut på nyåret, pris estimat på aksjene tipper jeg 14,50 Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        9,
-        4
-      ],
       "links": [],
       "char_count": 179,
       "has_link": false
     },
     {
-      "key": "3ba0ff41a8f90869",
-      "author": "renzor",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/renzor",
-      "posted_relative": null,
-      "text": "4. des. Alle skulle ikke hjem til jul i fjor mener du? Du skriver det som om dette skulle være unikt for Desember i år.",
-      "reply_count": 2,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 119,
-      "has_link": false
-    },
-    {
-      "key": "92654148b3d46a14",
-      "author": "Mr Brolin",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mr-brolin",
-      "posted_relative": "for 11 t siden",
-      "text": "· Ser litt på denne, hva tror dere som har fulgt med her en stund om framtiden? Er det et bra tidspunkt å gå inn nå",
-      "reply_count": null,
+      "key": "64702a0531bd82e3",
+      "author": "Trade500",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trade500",
+      "posted_relative": "for 14 min siden · Endret",
+      "text": "Her mangler det vel en liten, men viktig detalj – utbyttet på 2,38 USD må trekkes fra NYSE-kursen før omregning til NOK.  Kanskje greit med en ankerdram før vi smeller ut alt?",
+      "reply_count": 1,
       "is_reply": false,
       "engagement_numbers": [
-        3
+        1
       ],
       "links": [],
-      "char_count": 115,
-      "has_link": false
-    },
-    {
-      "key": "6be9c9c9676cfd9d",
-      "author": "M.Embretsen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/membretsen",
-      "posted_relative": null,
-      "text": "4. des. · Fortsett opp 200 %, så er man på +-0 igjen...",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        7,
-        6
-      ],
-      "links": [],
-      "char_count": 55,
-      "has_link": false
-    }
-  ],
-  "link-mobility-group-holding-link-xosl": [
-    {
-      "key": "8e22b4d65946c431",
-      "author": "Beyond-21",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/beyond-21",
-      "posted_relative": "for 3 t siden",
-      "text": "Thunder King tiden er denne nær",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 31,
-      "has_link": false
-    },
-    {
-      "key": "70bb28570591afae",
-      "author": "Mr.mister",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrmister-1",
-      "posted_relative": "for 6 t siden",
-      "text": "Potensiell nyttårsrakett..?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        5,
-        3
-      ],
-      "links": [],
-      "char_count": 27,
-      "has_link": false
-    }
-  ],
-  "vend-marketplaces-vend-xosl": [],
-  "zaptec-zap-xosl": [],
-  "kitron-kit-xosl": [
-    {
-      "key": "9d5d5acacdad510d",
-      "author": "Tuna fish",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tuna-fish",
-      "posted_relative": "for 5 t siden",
-      "text": "· Interessant https://edition.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [
-        "https://edition.cnn.com/2026/12/07/politics/trump-ukraine-aid-shutdown-congress"
-      ],
-      "char_count": 93,
-      "has_link": true
-    },
-    {
-      "key": "3d96a6f01119b324",
-      "author": "gribbern",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gribbern",
-      "posted_relative": "for 1 t siden",
-      "text": "Ja det kan fort være mulighet for det , usikkerhet knyttet til nye store kontrakter er noe aksjemarkedet liker dårlig, men vi  for se hva som skjer de neste ukene .",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 164,
-      "has_link": false
-    },
-    {
-      "key": "62564aabcf5beb24",
-      "author": "kal--el",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kal-el-2",
-      "posted_relative": "for 5 t siden",
-      "text": "Burde ha ventet til imorgen og kjøpt..men men..Man kan ikke treffe hver gang. i løpet av uken er den godt over 90 kr",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        6,
-        8
-      ],
-      "links": [],
-      "char_count": 116,
-      "has_link": false
-    },
-    {
-      "key": "3555ed06486af5de",
-      "author": "gribbern",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gribbern",
-      "posted_relative": "for 2 t siden",
-      "text": "Enorm omsettning på fallende kurs er alldri et godt tegn, Selv ikke for en spåmann🤣 Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2,
-        2
-      ],
-      "links": [],
-      "char_count": 103,
-      "has_link": false
-    },
-    {
-      "key": "48c7ceb180c369fd",
-      "author": "Gullfisk_1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gullfisk_1",
-      "posted_relative": "for 3 t siden",
-      "text": "Med økning i short, så bidro nok Blackrock til å pushe ned dagens topp Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3,
-        2
-      ],
-      "links": [],
-      "char_count": 90,
-      "has_link": false
-    },
-    {
-      "key": "8ae7941456f03289",
-      "author": "gribbern",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gribbern",
-      "posted_relative": "for 1 t siden",
-      "text": "De er nok fortsatt noe usikker på når de får noen nye store avtaler i box her.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 78,
-      "has_link": false
-    },
-    {
-      "key": "9b766c88a8729d20",
-      "author": "gribbern",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gribbern",
-      "posted_relative": "for 3 t siden",
-      "text": "Neida , venter til over jul nå så får vi bare se hvor den havner 😊",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 66,
-      "has_link": false
-    },
-    {
-      "key": "8120a39f1fd4e62f",
-      "author": "tyte",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tyte",
-      "posted_relative": "for 5 t siden",
-      "text": "Flere som fyller på i dag?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3,
-        8
-      ],
-      "links": [],
-      "char_count": 26,
-      "has_link": false
-    },
-    {
-      "key": "b823e60c635c9774",
-      "author": "Torsjan",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/torsjan",
-      "posted_relative": "for 4 t siden",
-      "text": "· Ja",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 4,
-      "has_link": false
-    }
-  ],
-  "panoro-energy-pen-xosl": [
-    {
-      "key": "9170ed94b62dc362",
-      "author": "Finansfranz",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/finansfranz",
-      "posted_relative": "for 1 t siden",
-      "text": "https://www.finansavisen.no/energi/2026/12/08/8401706/sektorrapport-fra-sb1-dette-er-favorittene SB1 med oppdatert kursmål på Panoro på 49 kroner i sektorrapport for desember.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [
-        "https://www.finansavisen.no/energi/2026/12/08/8401706/sektorrapport-fra-sb1-dette-er-favorittene"
-      ],
       "char_count": 175,
-      "has_link": true
-    },
-    {
-      "key": "28ab6c9db3a4260d",
-      "author": "ks1977",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
-      "posted_relative": "for 7 t siden",
-      "text": "Jeg tror kursen reagerer sterkt på Q4-rapporten, eller mer presist; utbyttet de erklærer da  Utbyttepolitikken er inntil \"50 per cent of free cash flow to equity\" for foregående regnskapsår Lånene har regler som begrenser hvor mye selskapet kan betale i utbytte, og det er andre som har påpekt at dersom man leser dette strengt (les: at långiverne vil ri paragrafer/definisjoner) så vil selskapets utbyttekapasitet i starten av 2027 være begrenset. Dette skyldes utkjøpet av Kosmos og hvordan man beregner strengt tatt beregner FCFE. Dersom långiverne rir paragrafer, eller at selskapet ikke ønsker å kontakte de for å lempe litt på kravene, så kan kursen reagere kraftig ned i skuffelse (eller misforståelse om at selskapet ikke genererer mye FCF) Selskapets kontantstrøm i 2026 er redusert pga utkjøpet, og 2027 er jo sterkt forbedret som følge av utkjøpet, så dersom långiverne er villig til å se litt \"mellom fingrene\" med tanke på ordlyden så skal ikke selskapet har noe problem med å øke utbyttene. Dersom de gjør det så kan kursen reagere sterkt opp siden markedet da må ta inn over seg hvor underpriset selskapet faktisk er (i følge meg da lol)",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 1152,
       "has_link": false
     },
     {
-      "key": "4a17b2e40c50e86f",
-      "author": "bigstein",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bigstein",
-      "posted_relative": "for 7 t siden",
-      "text": "· Jeg minner om - vi åpnet 29,20 i går // Brent har ikke flyttet seg mye siden. Short prøver å dra prisen ned - men ingen likviditet på lavere nivåer.  Vi har hatt 90/100 dollar siden mars i snitt - med higher for longer som det beste scenarioet for Panoro. Vi er i det nå. Overskuddsnarrativet er helt villt - vi balanserer fortsatt så vidt med kraftig SPR-tømming. Ikke kjøp dette - det hele er et narrativ for å holde høyt gjeldsbelastede AI-veddemål flytende, og et forsøk på å holde rentene i sjakk.  Q4 er det beste noensinne (rett meg hvis jeg tar feil) kvartal for Panoro - vi kan potensielt ha nær 300 mill. i omsetning i dette kvartalet alene, og halvere gjelden.  Jeg skjønner at olje er politisk - for tiden, og folk bekymrer seg for lavere oljepriser enn spot, noe som er rettferdig - men Panoro på 28,50 priser inn under 70 dollar cal 27, som er en rabatt på 20 % mot ICE Brent-kurven. Vis 1 kommentar til",
+      "key": "6db2a6fd22254827",
+      "author": "Myr79",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/myr79",
+      "posted_relative": "for 1 t siden",
+      "text": "49,16 USD × 9,897 = 486,54 NOK Frontline teoretiske kurs etter utbyttejustering blir altså ca. 486,50 kroner Det blir stigning i morgen 📈",
       "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        1
+      ],
+      "links": [],
+      "char_count": 137,
+      "has_link": false
+    },
+    {
+      "key": "69559f9f16480580",
+      "author": "Apex001",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/apex001",
+      "posted_relative": "for 3 t siden",
+      "text": "Mulig bullish åpning når OSE åpner i morgen. USD 51 på NYSE har vi ikke sett siden oktober.",
+      "reply_count": 1,
       "is_reply": false,
       "engagement_numbers": [
         4,
-        3
-      ],
-      "links": [],
-      "char_count": 919,
-      "has_link": false
-    },
-    {
-      "key": "ec08722a65feb49a",
-      "author": "Marius83",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/marius83",
-      "posted_relative": "for 3 t siden",
-      "text": "Om kursen holder seg på dette nivået bør de pause utbytte og kjøpe tilbake aksjer for hver krone.",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 97,
-      "has_link": false
-    }
-  ],
-  "tomra-systems-tom-xosl": [
-    {
-      "key": "c17c5d75ff81a620",
-      "author": "Baretap12",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/baretap12",
-      "posted_relative": "for 4 t siden · Endret",
-      "text": "Var det 40kr kursmål short aktøren hadde? https://www.finansavisen.no/industri/2026/11/19/8396962/hedgefond-til-angrep-shortet-tomra-aksjer-for-nesten-200-mill.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [
-        "https://www.finansavisen.no/industri/2026/11/19/8396962/hedgefond-til-angrep-shortet-tomra-aksjer-for-nesten-200-mill."
-      ],
-      "char_count": 160,
-      "has_link": true
-    },
-    {
-      "key": "e328441369485679",
-      "author": "Glasskår",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/glasskar",
-      "posted_relative": "for 1 t siden",
-      "text": "TOMRA handles nå på kursnivåer vi må tilbake til 2018 for å finne, til tross for at vi snakker om et selskap som fortsatt tjener penger og har en solid posisjon i markedet. Det er ingen tvil om at den grønne bølgen har mistet noe av momentet, og at politiske strømninger, blant annet fremveksten av ytre høyre i flere europeiske land, har skapt usikkerhet rundt det grønne skiftet. Men det er viktig å skille mellom politiske svingninger og langsiktige regulatoriske krav. EUs nye emballasje- og pantedirektiv skal før eller siden implementeres, og behovet for effektive pantesystemer forsvinner ikke selv om den politiske vinden blåser i en annen retning akkurat nå. Spørsmålet er derfor om markedet har blitt for pessimistisk på TOMRAs langsiktige muligheter?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 761,
-      "has_link": false
-    },
-    {
-      "key": "da0009d87d934644",
-      "author": "Morris72",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/morris72",
-      "posted_relative": "for 7 t siden",
-      "text": "Vansklig å spå fremtiden, men en mørkeblå vind over Europa. Partier som ikke er så opptatt av miljø får en større og større påvirkning. Det kan slå inn på markede som Tomra opererer . Men ingen som vet. Bare noen tanker. Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 240,
-      "has_link": false
-    },
-    {
-      "key": "7fe51d6f91d05531",
-      "author": "Trading 123",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trading-123",
-      "posted_relative": "for 36 min siden",
-      "text": "Noen som har noen tanker om kurs og aksjen framover som har litt peiling? Ingen overraskelser som kan komme?  Alle andre aksjer kommer med mer info, føler Tomra er slappe og lar kursen falle eller er det bare meg?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 213,
-      "has_link": false
-    },
-    {
-      "key": "eb2e44ee4fd3606e",
-      "author": "Riu",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/riu",
-      "posted_relative": "for 2 t siden",
-      "text": "Kommer ikke EU land til å følge EU reglen om at de må ha pantesystemer innen 1. januar 2029? Eller kommer de bare til å utsette det?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 132,
-      "has_link": false
-    },
-    {
-      "key": "46e483e383f12f26",
-      "author": "THEDUMBO",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/thedumbo",
-      "posted_relative": "for 4 t siden",
-      "text": "Nå er vi på godt 7-års low på kursen, folk får tolke som de vil men kursen har nok bunnet ut",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        5,
-        7
-      ],
-      "links": [],
-      "char_count": 92,
-      "has_link": false
-    },
-    {
-      "key": "ff0fa7c99a667cc1",
-      "author": "Beginnerslucky",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/beginnerslucky",
-      "posted_relative": "for 3 t siden",
-      "text": "Samme her. Har du for foreløpig tanke om kurs for når du tar et kjøp?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 69,
-      "has_link": false
-    }
-  ],
-  "dof-group-dofg-xosl": [
-    {
-      "key": "e0452d8fa2b75d62",
-      "author": "Branthebroken",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/branthebroken",
-      "posted_relative": "for 2 t siden",
-      "text": "https://www.finansavisen.no/energi/2026/12/08/8401850/dof-sikret-milliardkontrakter-en-aksje-man-skal-eie-sier-en-analytiker Sikret milliardkontrakter: – En aksje man skal eie DOF Group har sikret seg tre milliardkontrakter i Brasil, og har aldri hatt større ordrebok. Kontraktene løfter ordreboken til et rekordhøyt nivå på nærmere 8 milliarder dollar, sier DOF-sjef Mons Aase i en kommentar. Tirsdag meldte både DOF og Paratus Energy at de har sikret seg nye lange kontrakter med Petrobras i Brasil for rørleggingsfartøyer. Ny rekord DOF oppgir ikke verdien av kontraktene, men opplyser at det etter en rekke kontraktstildelinger den seneste tiden nå har en ordrereserve på 7,9 milliarder dollar.  Det er det høyeste i rederiets historie. Til sammenligning var ordreboken på 6,6 milliarder dollar ved utgangen av tredje kvartal, og 7 milliarder dollar da kvartalsrapporten ble lagt frem 12. november. Av den totale ordreboken er rundt 1,7 milliarder dollar knyttet til arbeid som skal utføres i 2027, mens 1,5 milliarder er for 2028. Skal eie DOF-aksjen steg drøyt 2 prosent til 146 kroner tirsdag ettermiddag. Dermed er aksjen opp rundt 18 prosent på to uker. «Aksjekursen har gått mye den seneste tiden, men med en kombinasjon av rekordhøy ordrebok, fortsatt godt potensial for ordreinngangen og 10,9 prosent utbytteavkastning, forstår vi hvorfor,» skriver analytiker Jørgen Andreas Lande i Danske Bank Markets i en oppdatering. «Når vi går inn i 2027 mener vi DOF fortsatt er en aksje å eie.»",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        15
-      ],
-      "links": [
-        "https://www.finansavisen.no/energi/2026/12/08/8401850/dof-sikret-milliardkontrakter-en-aksje-man-skal-eie-sier-en-analytiker"
-      ],
-      "char_count": 1497,
-      "has_link": true
-    },
-    {
-      "key": "baa6255b799e36ba",
-      "author": "Spider 1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/spider-1",
-      "posted_relative": "for 6 t siden",
-      "text": "https://newsweb.oslobors.no/message/688373 Ny kontrakt.  Tror utbytter er sikret fremover med den backlog som er og den sterke posisjonen DOFG har.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        8
-      ],
-      "links": [
-        "https://newsweb.oslobors.no/message/688373"
-      ],
-      "char_count": 147,
-      "has_link": true
-    },
-    {
-      "key": "837b925964bc412b",
-      "author": "ShippingFond",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/shippingfond",
-      "posted_relative": "for 7 t siden",
-      "text": "· DOF Group ASA - Nye langsiktige PLSV-kontrakter med Petrobras og oppdatering av ordrereserve Close i dag kl. 12:57 ∙ Oslo Børs PLSV-kontrakter med Petrobras i Brasil DOF Group ASA (\"DOF\") er glade for å kunngjøre tildelingen av nye langsiktige kontrakter med Petrobras for rørleggerfartøyene (PLSVs) Skandi Buzios, Skandi Olinda og Skandi Recife, som en del av den siste anbudsprosessen gjennomført av Petrobras. Kontraktene har en fast varighet på fire år og forventes å starte i januar 2028, etter at de nåværende kontraktene utløper. Som et resultat vil fartøyene forbli i kontinuerlig drift for Petrobras til tidlig i 2032. Skandi Buzios er et PLSV med en rørleggerkapasitet på 650 tonn, mens Skandi Olinda og Skandi Recife hver har en rørleggerkapasitet på 300 tonn. Skandi Olinda og Skandi Recife ble begge bygget i Brasil og seiler under brasiliansk flagg, noe som forsterker DOFs langsiktige engasjement for den brasilianske olje- og gassindustrien til havs og lokale maritime kapasiteter. Skandi Buzios eies av TECHDOF AS, mens Skandi Olinda og Skandi Recife eies av DOFCON. Begge selskapene er joint ventures mellom DOF (50 %) og TechnipFMC (50 %). Oppdatering av ordrereserve Etter flere nylige kontraktkunngjøringer gir DOF en oppdatert oversikt over ordrereserven i det vedlagte dokumentet. Oversikten viser fast ordrereserve per utgangen av Q3-26 inklusive tilføyelser etter balansedagen. Den totale ordrereserven er på USD 7,9 mrd., med omtrent USD 1,7 mrd. og USD 1,5 mrd. for utførelse i henholdsvis 2027 og 2028. Mons Aase, konsernsjef i DOF Group ASA, kommenterte: \"Jeg er stolt over våre siste kontraktkunngjøringer, som bringer ordrereserven vår til et all-time-high på nær USD 8 mrd. Dette gir DOF en enestående inntjeningssynlighet i årene som kommer.\" Kontaktinformasjon: Eirik Vardøy, Investor Relations DOF Group ASA Telefon: +47 94 83 64 64",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        16,
-        1
-      ],
-      "links": [],
-      "char_count": 1869,
-      "has_link": false
-    },
-    {
-      "key": "8d0c7934421f2bca",
-      "author": "Kontormannen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kontormannen",
-      "posted_relative": "for 6 t siden",
-      "text": "Hvor bærekraftig er utbytte nå for dere som kan selskapet ut og inn? Vil det være stabilt de neste årene? Vil det øke eller falle?  🚢🚢🚢",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3,
-        4
-      ],
-      "links": [],
-      "char_count": 135,
-      "has_link": false
-    },
-    {
-      "key": "ad0725f4d2f70d48",
-      "author": "baleros",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/baleros",
-      "posted_relative": "for 4 t siden",
-      "text": "mye skal til for at denne typen cycliske aksjer handles til PE lik 10. Men det er ikke umulig slik markedene utvikler seg.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 122,
-      "has_link": false
-    },
-    {
-      "key": "29d3f62d715d226b",
-      "author": "Pengesluk 2.0",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pengesluk-20",
-      "posted_relative": "for 6 t siden",
-      "text": "🚢🚢 Tut tut!  For et selskap. Det leveres og leveres.  Spørs om ikke Neskens begynner å få rett med kurs 200kr som target.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        16,
-        1
-      ],
-      "links": [],
-      "char_count": 121,
-      "has_link": false
-    },
-    {
-      "key": "aa2a33f330b98ff1",
-      "author": "Fisker94",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fisker94",
-      "posted_relative": "for 7 t siden",
-      "text": "Det er så vakkert 😍 stein for stein, ratehopp i nordsjøen og så kommer det ei kontrakt og💪",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
         6
       ],
       "links": [],
-      "char_count": 90,
+      "char_count": 91,
       "has_link": false
     },
     {
-      "key": "129bce461575d427",
-      "author": "neeskens",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/neeskens",
-      "posted_relative": "for 6 t siden",
-      "text": "Oi. Bygger enda lengre ordrebok. Hva med å øke P/E så den reflekterer dette!!",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 77,
-      "has_link": false
-    }
-  ],
-  "protector-forsikring-prot-xosl": [
-    {
-      "key": "b40869831585edbf",
-      "author": "tickneat",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tickneat",
-      "posted_relative": null,
-      "text": "4. des. · Jeg sa til meg selv ''jeg kjøper når den er under 400,- '' men den varte ikke lenge under målet mitt, så ventet jeg, ventet og ventet...  for de som kjøpte, gratulerer, og hold godt fast på den, den skal høyere...",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        6
-      ],
-      "links": [],
-      "char_count": 223,
-      "has_link": false
-    },
-    {
-      "key": "56a11cdde45cecc3",
-      "author": "Snasken",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/snasken",
-      "posted_relative": null,
-      "text": "4. des. · Endret · Er det et brudd opp av fallende topper vi ser for tiden? Ser friskt ut, og vi har insidesalg, litt bjøllesaukjøp her, men volum har vore fallande denne veka.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 176,
-      "has_link": false
-    },
-    {
-      "key": "2bd933ca927207f1",
-      "author": "RudderGain",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ruddergain",
-      "posted_relative": "for 3 t siden",
-      "text": "Greie innsidekjøp for tiden. Nye 132.500 aksjer kjøpt…!",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        6
-      ],
-      "links": [],
-      "char_count": 55,
-      "has_link": false
-    }
-  ],
-  "leroy-seafood-group-lsg-xosl": [
-    {
-      "key": "c1f8464e7012b4c8",
-      "author": "Indubioproreo",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/indubioproreo",
-      "posted_relative": null,
-      "text": "4. des. Det ser positivt ut i laks fremover. God biologi, økende priser, oppkjøp av Sjøtroll og mulig El Ninjo effekt. Kan bli bra dette",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 136,
-      "has_link": false
-    },
-    {
-      "key": "47c6a49846c0ec0b",
-      "author": "hålkeføre",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/halkefre",
-      "posted_relative": null,
-      "text": "4. des. Lakseprisen klatrer til sitt høyeste nivå siden forsommeren i følge ilaks.no",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 84,
-      "has_link": false
-    },
-    {
-      "key": "7c4b7775b343cb1a",
-      "author": "trani",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trani",
-      "posted_relative": null,
-      "text": "4. des. Denne ser meget eksplosivt ut nå! Mulig kjøpe flere før helgen?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 71,
-      "has_link": false
-    },
-    {
-      "key": "a4f0f0e49b47cc53",
-      "author": "jpm.norge",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jpmnorge",
-      "posted_relative": "for 4 t siden",
-      "text": "Av ren nysgjerrighet, hva annse som stor post?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 46,
-      "has_link": false
-    },
-    {
-      "key": "6fb799c21fb5972c",
-      "author": "vetikke4",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vetikke4",
-      "posted_relative": "for 5 t siden",
-      "text": "Føler denne eksploderer snart",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 29,
-      "has_link": false
-    },
-    {
-      "key": "2897269268017527",
-      "author": "Allstein",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/allstein",
-      "posted_relative": "for 4 t siden",
-      "text": "· 20 %",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 6,
-      "has_link": false
-    }
-  ],
-  "norbit-norbt-xosl": [
-    {
-      "key": "0fb9a5975aa70e5f",
-      "author": "Inbestor",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/inbestor",
-      "posted_relative": null,
-      "text": "4. des. NORBIT ligger mellom støtten ved cirka 160 kroner og motstanden ved cirka 230 kroner og jeg håper det kommer et brudd på den høyeste av disse snart.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        1
-      ],
-      "links": [],
-      "char_count": 156,
-      "has_link": false
-    },
-    {
-      "key": "7a1371e579f5a9bc",
-      "author": "Onkel Skrue 100",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/onkel-skrue-100",
-      "posted_relative": null,
-      "text": "4. des. Det er også motstand på kr 184,-  I tillegg ligger motstanden på kr 184 tett oppimot øvre linje på sekundær kanal.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 122,
-      "has_link": false
-    },
-    {
-      "key": "736d923141413a0d",
-      "author": "Inbestor",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/inbestor",
-      "posted_relative": "for 5 t siden",
-      "text": "NORBIT rapporterer sterke resultater for tredje kvartal 2026 står det, men kursen viser ikke 📈",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 94,
-      "has_link": false
-    },
-    {
-      "key": "f3a6bbb7706ebf87",
-      "author": "Labbetuss360",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/labbetuss360",
-      "posted_relative": "for 5 t siden",
-      "text": "Er opp 12% siden Q3 rapport ;)",
-      "reply_count": 2,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 30,
-      "has_link": false
-    }
-  ],
-  "scatec-scatc-xosl": [
-    {
-      "key": "eeabfc5f9e2f710c",
-      "author": "trani",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trani",
-      "posted_relative": "for 4 t siden",
-      "text": "Det stemmer, jeg har solgt absolutt alt! Og når jeg bruker «vi», er det fordi jeg fortsatt regner meg som en del av samme synkende skip som dere. Man trenger da ikke sitte med aksjer for å følge med på moroa fra sidelinjen… 😉",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 225,
-      "has_link": false
-    }
-  ],
-  "elkem-elk-xosl": [
-    {
-      "key": "4b86ca3591efcb24",
-      "author": "Sky is the limit",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
-      "posted_relative": null,
-      "text": "4. des. Noen som vet om ELK er blant årets nyttårsraketter ?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 60,
-      "has_link": false
-    }
-  ],
-  "odfjell-drilling-odl-xosl": [
-    {
-      "key": "1d1d195f141c9d3a",
-      "author": "Predator Capital",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/predator-capital",
-      "posted_relative": null,
-      "text": "4. des. Hvis det var noen tvil - IKZ konto er løsningen. Du finner mer info om dette på Nordnet.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [],
-      "char_count": 96,
-      "has_link": false
-    }
-  ],
-  "constellation-oil-services-holding-cosh-xosl": [
-    {
-      "key": "800958007bfbffdf",
-      "author": "dreamtimm",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dreamtimm",
-      "posted_relative": "for 1 t siden",
-      "text": "Orker ikke mer. Nok en utbetaling rett inn på kontoen uten at jeg ba om det. 13 % i direkteavkastning og tilbakekjøp på toppen, skikkelig dritt ass. Selger alt og kjøper Novo i stedet",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 183,
-      "has_link": false
-    },
-    {
-      "key": "d022fe59a6474729",
-      "author": "Olavlad",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/olavlad",
-      "posted_relative": null,
-      "text": "4. des. Der gikk det nettopp 800.000 aksjer 👀 Høy omsetning siste to ukene. Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4,
-        2
-      ],
-      "links": [],
-      "char_count": 95,
-      "has_link": false
-    },
-    {
-      "key": "01a20115b8a06d81",
-      "author": "Brage A.",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/brage-a",
-      "posted_relative": null,
-      "text": "4. des. Noen kjøper nå",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 22,
-      "has_link": false
-    }
-  ],
-  "aker-solutions-akso-xosl": [],
-  "b2-impact-b2i-xosl": [
-    {
-      "key": "2eb5ccbb75161386",
-      "author": "Thip",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/thip",
-      "posted_relative": null,
-      "text": "4. des. Vært fint å få den over 25 til helga",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        6
-      ],
-      "links": [],
-      "char_count": 44,
-      "has_link": false
-    }
-  ],
-  "bakkafrost-bakka-xosl": [
-    {
-      "key": "af5305502fbd8a33",
-      "author": "PointBay",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pointbay",
-      "posted_relative": null,
-      "text": "4. des. Pareto: Vi beholder Bakkafrost i desemberporteføljen som vårt toppvalg innen sjømat, og mener desember er måneden for å kjøpe aksjen. Sentimentet har trolig aldri vært svakere etter to større kvartalsskuffelser, med aksjen ned 18 prosent hittil i år og forventningene til snuoperasjonen i Skottland nullstilt. De siste konsensusestimatene innhentet av selskapet viser et resultat for oppdrettsvirksomheten i Skottland på DKK -81 mill. i 2027e. Med Bakkafrost godt under historiske P/E-snitt mener vi at markedet tillegger investeringen i Skottland betydelig negativ verdi. Skottland er ikke lenger en udetonert bombe, men snarere opsjonalitet. For det andre selger Bakkafrost tollfritt til USA, mot 12,5 prosent toll for Norge og Chile, og er ikke omfattet av den pågående undersøkelsen som kan medføre ytterligere tollrisiko. I tillegg står Bakkafrost utenfor EUs prisfiksingssak, som kan få en utvikling når som helst, og aksjen fremstår dermed som relativt mindre risikabel inn mot jul. Som om ikke det var nok, har Bakkafrost ingen eksponering mot Chile, noe som kan vise seg verdifullt inn i høyrisikosesongen for algeoppblomstring i Chile. Fôrlageret gjør også at selskapet er bedre sikret enn konkurrentene godt inn i 2027. EV/kg (NTM) har falt til et seksårslavpunkt på NOK 254, 35 prosent under eget seksårssnitt, og aksjen handles 29 prosent under eget tiårssnitt målt på 24 måneders fremoverskuende P/E (10,1x mot 14,2x). Det er den største rabatten blant sammenlignbare selskaper, og aksjen prises nå mer på linje med Lerøy Seafood Group, til tross for de beste organiske vekstutsiktene i sektoren. Lave forventninger, potensial for høyere slaktevolumer enn ventet i Q4, mindre regulatorisk risiko på kort sikt og en verdsettelsesbuffer gjør Bakkafrost til en attraktiv eksponering inn mot jul. – Men hvorfor akkurat Bakkafrost i desember? For det første ser vi oppside til volumene. Biomassen på Færøyene var opp 5 prosent Y/Y ved utgangen av oktober, mens selskapets guiding tilsier lavere færøyske slaktevolumer Y/Y i Q4’26 og flate volumer i 2027e. Med fortsatt gode vekstforhold og høyere smoltutsett vil Bakkafrost enten slå guidingen i år eller gå inn i 2027 med enda høyere biomasse Y/Y, og dermed være posisjonert for å slå den flate volumguidingen for 2027. Dette bør bli tydelig i biomassetallene fremover, sier aksjeanalytiker Henrik Longva Knutsen.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        12,
-        1
-      ],
-      "links": [],
-      "char_count": 2381,
-      "has_link": false
-    },
-    {
-      "key": "54f7d851ff070fbb",
-      "author": "Indubioproreo",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/indubioproreo",
-      "posted_relative": "for 20 min siden",
-      "text": "Dy vet jeg ikke hva betyr. Slik jeg forstår det, er Bakka utenfor EØS og dermed utenfor fritaksmodellen. Det vil da vanlig beskatning dvs 37,8 (mulig feil i desimal) skatt på gevinst og utbytte.  Sosialistene seirer over alt, men Erna Solberg har også mye ansvar for den høye beskatningen. Men hun er jo også skap sosialist",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 323,
-      "has_link": false
-    },
-    {
-      "key": "3758113e6bd1aba4",
-      "author": "Optimus prime 7",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/optimus-prime-7",
-      "posted_relative": "for 1 t siden",
-      "text": "Var dette det endlige bunnpunktet ? Eller kan vi forvente ennå mer tapsavsetinger for Skottland ( om det er mer og sette av)",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 124,
-      "has_link": false
-    },
-    {
-      "key": "77f155191b377c64",
-      "author": "Joahol",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/joahol",
-      "posted_relative": "for 3 t siden",
-      "text": "Og der ble det børsmeldt av direktøren for Bakkafrost Skottland går av",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3,
-        1
-      ],
-      "links": [],
-      "char_count": 70,
-      "has_link": false
-    },
-    {
-      "key": "8d3de06a064c6429",
-      "author": "Indubioproreo",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/indubioproreo",
-      "posted_relative": null,
-      "text": "4. des. Noen som har tilgang på Pareto sin analyse?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 51,
-      "has_link": false
-    }
-  ],
-  "norconsult-norco-xosl": [
-    {
-      "key": "a30be9af7d4580ad",
-      "author": "nieto",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nieto",
-      "posted_relative": "for 1 t siden",
-      "text": "Kanskje Infodirektøren som nylig sendte kursen i dass med å selge 140 000 aksjer kunne sørge for litt spalteplass for dette også i finanspressen?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 145,
-      "has_link": false
-    }
-  ],
-  "paratus-energy-services-plsv-xosl": [
-    {
-      "key": "481001fc56a0af4d",
-      "author": "ks1977",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
-      "posted_relative": "for 1 t siden",
-      "text": "Det var vel egentlig ikke noen nyhet? Det er jo fint at det nå ble spikret i stein, men var det noen reell sannsynlighet for at det ikke ble noe av? Ellers enig i at kontrakten er et forvarsel på at Paratus fort kan få de samme (eller bedre) gode rater som før, men igjen; dette var jo ikke noe nytt av i dag",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 308,
-      "has_link": false
-    },
-    {
-      "key": "037d0cb6c6232d14",
-      "author": "Utbyttejeger",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/utbyttejeger",
-      "posted_relative": "for 3 t siden · Endret",
-      "text": "Latterlig beskjeden reaksjon så langt - kontrakten gir jo et solid forvarsel på ratene flåten vil oppnå få kvartaler frem i tid..vi snakker potensielt om merkbart økt utbyttekapasitet…opp fra et allerede top notch Ose nivå 📈👌. Forventer oppjusterte kursmål her nå.",
+      "key": "b51531bb19ee8081",
+      "author": "Båtsjefen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/batsjefen",
+      "posted_relative": "for 17 min siden",
+      "text": "Innlegget er slettet. Vis 1 kommentar til",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         2,
-        3
-      ],
-      "links": [],
-      "char_count": 264,
-      "has_link": false
-    },
-    {
-      "key": "84f1e5edb88f4627",
-      "author": "Utbyttejeger",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/utbyttejeger",
-      "posted_relative": "for 7 t siden",
-      "text": "Tar nok litt tid før vi hører noe ift salg - sikkert ikke før på nyåret. Håper på to mulige utfall; Intet salg eller Paratus som kjøper 😊. Selv om de får 70-75,- pr aksje foretrekker jeg helt klart å være med videre og hamstre stadig heftigere utbytter 👌",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [],
-      "char_count": 254,
-      "has_link": false
-    },
-    {
-      "key": "ec53c81f4143b56e",
-      "author": "Utbyttejeger",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/utbyttejeger",
-      "posted_relative": "for 11 t siden · Endret",
-      "text": "Dette blir bare bedre og bedre folkens 💰📈 . Bare å glede seg til neste år hvor det skal reforhandles nye flerårige kontrakter på resten av flåten 🚀. Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        15,
-        3
-      ],
-      "links": [],
-      "char_count": 168,
-      "has_link": false
-    }
-  ],
-  "napatech-napa-xosl": [
-    {
-      "key": "50bd536957910352",
-      "author": "Trekkern",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trekkern",
-      "posted_relative": "for 6 t siden",
-      "text": "https://www.finansavisen.no/teknologi/2026/12/08/8401722/ai-frykt-sender-aksjer-til-himmels Ikke om Napatech, men kanskje en del av forklaringen.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2,
-        1
-      ],
-      "links": [
-        "https://www.finansavisen.no/teknologi/2026/12/08/8401722/ai-frykt-sender-aksjer-til-himmels"
-      ],
-      "char_count": 145,
-      "has_link": true
-    },
-    {
-      "key": "bc12b5d9ab2e0c19",
-      "author": "Polarstjernen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/polarstjernen",
-      "posted_relative": "for 3 t siden",
-      "text": "Har strengt tatt aldri helt skjønt logikken med å håpe på nedgang for å kjøpe mer. Hvis man først er inne i Napatech (og mener den skal veldig mye opp) er det vel best å kjøpe mer på nåværende verdier og håpe på oppgang💡…  men det  ligger selvfølgelig en viss trøst i å kunne snitte ned😀",
-      "reply_count": 2,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 287,
-      "has_link": false
-    },
-    {
-      "key": "ff5b6d4377ff6bfd",
-      "author": "alex70",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alex70",
-      "posted_relative": "for 5 t siden",
-      "text": "Napatech sine produkter er etterspurt forbindelse med  sikkerhetsrisiko knyttet til AI-agenter, blant annet etter at OpenAI-agenter kom seg ut av sikkerhetsbegrensningene under testing. Jeg tenker selskapet vil merke det snart med bestilinger av store ordrer fra de utsatte selskapene.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [],
-      "char_count": 285,
-      "has_link": false
-    },
-    {
-      "key": "f4dbf03acc99a837",
-      "author": "Sapper71",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sapper71",
-      "posted_relative": "for 9 t siden",
-      "text": "Krysser fingrene for en nedgang til før det kommer nye ordre. Da skal det kjøpes mer 😄",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        8
-      ],
-      "links": [],
-      "char_count": 86,
-      "has_link": false
-    }
-  ],
-  "cadeler-cadlr-xosl": [],
-  "sed-energy-holdings-enh-xosl": [
-    {
-      "key": "c3301b6da1242e38",
-      "author": "Volatilen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/volatilen",
-      "posted_relative": "for 3 t siden",
-      "text": "Jeg flyttet mesteparten over til Ventura i dag",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 46,
-      "has_link": false
-    }
-  ],
-  "europris-epr-xosl": [],
-  "sparebank-1-ostlandet-spol-xosl": [],
-  "austevoll-seafood-auss-xosl": [],
-  "sparebank-1-smn-ming-xosl": [],
-  "bouvet-bouv-xosl": [],
-  "veidekke-vei-xosl": [],
-  "elopak-elo-xosl": [
-    {
-      "key": "bc1b871ca73c2e1f",
-      "author": "svettesvend",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/svettesvend",
-      "posted_relative": "for 3 t siden",
-      "text": "https://www.finansavisen.no/finans/2026/12/08/8401459/traderens-fem-julekuler-det-er-brod-og-sirkus-sier-lars-brandeggen",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [
-        "https://www.finansavisen.no/finans/2026/12/08/8401459/traderens-fem-julekuler-det-er-brod-og-sirkus-sier-lars-brandeggen"
-      ],
-      "char_count": 120,
-      "has_link": true
-    },
-    {
-      "key": "304858692b41cc23",
-      "author": "Henry226",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/henry226",
-      "posted_relative": null,
-      "text": "4. des. · Endret Elopak er en av de mellomstore aksjene på Oslo Børs. Verdien av selskapet er cirka 10 milliarder kroner og aksjen omsettes i gjennomsnitt for rundt 8 millioner kroner per dag. Aksjer i denne kategorien har statistisk overprestert mot markedet fra slutten av november, gjennom desember og litt ut i januar. Elopak har gått sidelengs helt siden slutten av mars i år. Nå har imidlertid aksjen steget bra på kort sikt, brutt motstanden ved 36,00-36,50 kroner og utløst kjøpssignal fra en rektangelformasjon. Statistisk har aksjer etter slike kjøpssignaler fortsatt opp med en stigningstakt på 19,8 prosent annualisert ifølge Investtechs forskning. Totalt fem innsidere, inkludert CEO og styreleder, har kjøpt aksjer i Elopak siden mai i år. Det siste kjøpet var 11. november, og aksjen skårer 86 poeng på Investtechs innsideanalyse. Fond forvaltet av Investtech eier aksjer i selskapet.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
         4
-      ],
-      "links": [],
-      "char_count": 899,
-      "has_link": false
-    },
-    {
-      "key": "698bc52b7273142d",
-      "author": "nieto",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nieto",
-      "posted_relative": "for 5 t siden",
-      "text": "Ja, legger særlig merke til hvordan den igår og idag har stanget i 38,55-38,65  og setter stadig høyere bunner når den faller tilbake. Snart utsolgt under 38,60 og da kan vi fort befinne oss i området 39-40 :-)",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 210,
-      "has_link": false
-    },
-    {
-      "key": "c2385e02db6e0af4",
-      "author": "Rabatt Raggarn",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rabatt-raggarn",
-      "posted_relative": null,
-      "text": "4. des. · Kartong som erstatter plast, med ekspansjon i USA og India og europeiske regler som blåser i riktig retning. En emballasje jeg gjerne pakker ut. Nordmennene kan mer enn vintersport, olje og laks",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        5
-      ],
-      "links": [],
-      "char_count": 204,
-      "has_link": false
-    },
-    {
-      "key": "b97734f24ab1f32a",
-      "author": "saksbehandleren",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/saksbehandleren",
-      "posted_relative": "for 5 t siden",
-      "text": "Foreløpig formtopp etter raset i mars. Trenden tilsier en fin årsavslutning. Lykke til videre til alle aksjonærer.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        7
-      ],
-      "links": [],
-      "char_count": 114,
-      "has_link": false
-    }
-  ],
-  "moreld-morld-xosl": [
-    {
-      "key": "4296dc6f87e9594e",
-      "author": "Nordic Profit",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nordic-profit",
-      "posted_relative": "for 5 t siden",
-      "text": "· Neste år vil jeg mene vi nærmer oss kurs 40NOKK. Fint overskudd. Kjempe omsetning. Massevis av backlog. Det vil bli mer etterspørsel etter olje og gas pga. lagrene rundt omkring er i ferd med å bli tomme. Vindenergi er fremtiden hvis man tenker på grønn energi og det er her Moreld er en god aksje fordi de har utstyret til å sette dem opp. Danmark vil sette opp mange flere vindmøller. Sannsynligvis vil andre europeiske land også ha vindmøller for å følge det grønne skiftet. Men olje vil fremdeles være en vinner på mange områder.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        8,
-        2
-      ],
-      "links": [],
-      "char_count": 535,
-      "has_link": false
-    },
-    {
-      "key": "b114229d07fc14f8",
-      "author": "Reder",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/reder",
-      "posted_relative": "for 6 t siden",
-      "text": "SR MARKETS FAVORITTER FOR 2027 I Finansavisen kan man i ettermiddag lese at Moreld er en av meglerhusets fem favoritter for 2027.  De har en kjøpsanbefaling og kursmål på kr 33. Det fremstår kanskje litt lavt, men dersom vi får rundt kr 2,5-3 kr i utbytte i 2027 og kursen står i 33 kr om et år, vil jeg være godt tilfreds. Men, dersom de får den store kontrakten som vi har ventet lenge på, så vil det nok komme flere nye kursmål",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [
-        7,
-        4
-      ],
-      "links": [],
-      "char_count": 430,
-      "has_link": false
-    },
-    {
-      "key": "079c0c0f02f8b5af",
-      "author": "Knfo",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/knfo",
-      "posted_relative": "for 4 t siden",
-      "text": "Blant kandidatene SB1 Markets-analytikerne er positive til på Oslo Børs, trekkes først Moreld frem. Kursmålet er satt til 33 kroner, omtrent 2,5 kroner over tirsdagens kurs. Det fremheves at den forventede kontantrømmen vil forbedres videre og at dette sammen med sunn balanse støtter høyere utbytte i tiden fremover.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [],
-      "char_count": 317,
-      "has_link": false
-    },
-    {
-      "key": "891b0ea28325ac05",
-      "author": "realize_1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/realize_1",
-      "posted_relative": "for 3 t siden",
-      "text": "Moreld Ocean Wind ble solgt i 2024 til Archer. Så kapasitet til å sette opp selv vindturbinene  er vel ikke tilstede lenger.  Om du tenker på utsleping, havbunnsmontering og tilkobling av kabler og anker så har de ennå den kapasiteten.",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 235,
-      "has_link": false
-    },
-    {
-      "key": "c725df332e5a749c",
-      "author": "VITO44",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vito44",
-      "posted_relative": "for 1 t siden",
-      "text": "Det ble et voldsomt kjør ved 13-14.30-tiden i dag.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 50,
-      "has_link": false
-    }
-  ],
-  "grieg-seafood-gsf-xosl": [
-    {
-      "key": "b7170139be720245",
-      "author": "Jadevadeja",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jadevadeja",
-      "posted_relative": null,
-      "text": "4. des. Krona har sveket seg 7,2% ila November, det erpositivt for eksportbedriftene, men dårlig for Norske forbrukere.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 119,
-      "has_link": false
-    },
-    {
-      "key": "53775ade35d0fb3e",
-      "author": "vinterlandskap",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vinterlandskap",
-      "posted_relative": null,
-      "text": "4. des. · Endret Det jobbes hardt for å holde denne under 22. Ikke vanskelig på så lite volum",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        8
-      ],
-      "links": [],
-      "char_count": 93,
-      "has_link": false
-    }
-  ],
-  "pexip-holding-pexip-xosl": [
-    {
-      "key": "6205907cbf71fa59",
-      "author": "HFalck",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hfalck",
-      "posted_relative": "for 4 t siden",
-      "text": "Vondt å legge denne fra meg på 71… ouch jaija inn igjen",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 55,
-      "has_link": false
-    },
-    {
-      "key": "c53f06cf23776473",
-      "author": "Inbestor",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/inbestor",
-      "posted_relative": "for 6 t siden",
-      "text": "nå er det fart på Pexen",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 23,
-      "has_link": false
-    }
-  ],
-  "medistim-medi-xosl": [],
-  "dno-xosl": [],
-  "autostore-auto-xosl": [
-    {
-      "key": "d92afa13c9110c72",
-      "author": "GSol",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gsol",
-      "posted_relative": null,
-      "text": "4. des. Kardex har implementert AutoStores CarouselAI hos Bleckmann i Nederland. Dette er en konkret kommersiell implementering av AutoStores AI-baserte robotteknologi, ikke bare en produktpresentasjon. Kardex bekrefter i en egen pressemelding at løsningen er implementert ved Bleckmanns logistikksenter i Bergen op Zoom. Det interessante er at AutoStore i økende grad kan tilby automatisering utover selve lagringen. Dette kan på sikt øke inntektspotensialet per kunde og skape flere salgsmuligheter i den eksisterende kundebasen. Kilde: https://www.kardex.com/en/company/news/bleckmann-and-kardex-take-the-next-step-in-automated-fulfilment-with-carouselai?utm_source=chatgpt.com",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        27
-      ],
-      "links": [
-        "https://www.kardex.com/en/company/news/bleckmann-and-kardex-take-the-next-step-in-automated-fulfilment-with-carouselai?utm_source=chatgpt.com"
-      ],
-      "char_count": 680,
-      "has_link": true
-    },
-    {
-      "key": "b464379aaa2d8362",
-      "author": "TradInvest",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tradinvest",
-      "posted_relative": "for 3 t siden",
-      "text": "Blokksalg kan jo selvsagt komme, men samtidig skjedde det like rundt dagens sluttkurs sist gang, og utsikter er ikke akkurat forverret:)  Aksjen sluttet i dag på støtte, og resten av uken får vi heller sikte på totalt 5 % oppover igjen. Da følger aksjen kjent mønster.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 268,
-      "has_link": false
-    }
-  ],
-  "sal-mar-salm-xosl": [
-    {
-      "key": "5a8cf454e6cbe630",
-      "author": "Kalle1234",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kalle1234",
-      "posted_relative": null,
-      "text": "4. des. https://ilaks.no/lakseprisen-klatrer-til-sitt-hoyeste-niva-siden-forsommeren/ Prisene sniker seg videre opp og kronekursen hjelper også til.  V Kan bli meget bra fremover nå!💪",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3,
-        1
-      ],
-      "links": [
-        "https://ilaks.no/lakseprisen-klatrer-til-sitt-hoyeste-niva-siden-forsommeren/"
-      ],
-      "char_count": 183,
-      "has_link": true
-    },
-    {
-      "key": "9d37233fdce11d48",
-      "author": "Tiger-Boy",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tiger-boy",
-      "posted_relative": null,
-      "text": "4. des. Fra Intrafish... Eksportørene er ikke så optimistiske, men julen kommer nok i år også;)                                                                                                        Tror på høye priser Et par oppdrettere som Intrafish har snakket med, er – naturlig nok – mer optimistiske. Flere tror på et prishopp kommende uke. – Det skjedde et prishopp på samme tid i fjor, så vi er optimister. Vi håper på priser over 85 kroner i 3–6 kilosklassen – om markedet vil ha det, sier en oppdretter i nord. I andre enden av skalaen er også en annen oppdretter. – Jeg tror vi ender på 75–78 for 3–6 kilosklassen neste uke, sier han. Da blir tabellen for neste ukes seende slik ut. Intrafish understreker at siden våre kilder melder om enormt sprikende, forventede priser, så blir det veldig usikkert å «spå» lakseprisene for kommende uke.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 851,
-      "has_link": false
-    },
-    {
-      "key": "977e1fa7f9a4cfda",
-      "author": "Sky is the limit",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
-      "posted_relative": null,
-      "text": "4. des. Hvis kiloprisen kommer opp til ca. kr. 80/kg i neste uke, så tenker jeg Salmar går opp til pluss/minus 585. Uke 50 er vanligvis en topp mnd rent kursmessig ila året. Let´s see my friend. God helg dere. Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        2
-      ],
-      "links": [],
-      "char_count": 229,
-      "has_link": false
-    },
-    {
-      "key": "b859a6939cfd1a03",
-      "author": "Tiger-Boy",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tiger-boy",
-      "posted_relative": "for 1 t siden",
-      "text": "Ryktes om laksepriser på > 85 nå så det bidrar nok til et lite løft…",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 68,
-      "has_link": false
-    },
-    {
-      "key": "ac968616b5a1db8c",
-      "author": "Sky is the limit",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
-      "posted_relative": "for 6 t siden",
-      "text": "Ser ikke bort fra at 590-tallet bikkes før ukeslutt.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        6
-      ],
-      "links": [],
-      "char_count": 52,
-      "has_link": false
-    },
-    {
-      "key": "1a14f3a6519e78f7",
-      "author": "henrikocelia",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/henrikocelia",
-      "posted_relative": "for 4 t siden",
-      "text": "det er over 85 kr nå",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 20,
-      "has_link": false
-    }
-  ],
-  "kongsberg-maritime-kmar-xosl": [
-    {
-      "key": "bb0cb1ed73683bca",
-      "author": "AliceInWonderland",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aliceinwonderland",
-      "posted_relative": "for 6 t siden",
-      "text": "Ser ut som obligasjonslånene til sammen er 6,5mrd.?  Og AI sier dette: Ved 6,5 mrd. NOK i gjeld (full utnyttelse av rammen) blir årlig rentekostnad er ca. 350,7 MNOK. Dette reduserer resultatgraden før skatt med 1,03 prosentpoeng etter 22 % skatt, målt mot dagens omsetning. Driftsresultatet dekker fortsatt rentene over 10 ganger (rentedekningsgrad på 10,1x), og i tillegg vil oppkjøpene som lånene finansierer (Berg Propulsion og Steerprop) tilføre nye driftsinntekter og overskudd.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3,
-        4
-      ],
-      "links": [],
-      "char_count": 484,
-      "has_link": false
-    },
-    {
-      "key": "5b7598674269a629",
-      "author": "Solidum",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/solidum",
-      "posted_relative": null,
-      "text": "4. des. Tre ulike lån på totalt 2,5 mrd kr utstedt i august. Har selskapet sagt hva pengene skal brukes til? ISIN NO0013759696 (1,6 mrd) ISIN NO0013759670 (400mill) ISIN NO0013759654 (500mill)",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2,
-        5
-      ],
-      "links": [],
-      "char_count": 192,
-      "has_link": false
-    },
-    {
-      "key": "383a7891adff7755",
-      "author": "Forvalter.M",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/forvalterm",
-      "posted_relative": null,
-      "text": "4. des. Tenker at investorene forventer inntektsstrøm i samsvar med  utgifter sånn enkelt forklart. Ikke som Nvidia og de andre MAG7 som har utgifter langt over forventet inntekt.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [],
-      "char_count": 179,
-      "has_link": false
-    },
-    {
-      "key": "0aa4a829e18ed3e6",
-      "author": "AliceInWonderland",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aliceinwonderland",
-      "posted_relative": "for 1 t siden",
-      "text": "I følge AI er rentekostnaden på den totalen rammen er 136mill i året, noe som er 1,03 prosent av dagens omsetning.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 114,
-      "has_link": false
-    },
-    {
-      "key": "4f7058749d277828",
-      "author": "Forvalter.M",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/forvalterm",
-      "posted_relative": "for 3 t siden",
-      "text": "· Love ju long time 😊",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 21,
-      "has_link": false
-    }
-  ],
-  "tgs-xosl": [
-    {
-      "key": "528a333660cb675a",
-      "author": "keyb9",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/keyb9",
-      "posted_relative": "for 6 t siden",
-      "text": "Dere som ikke har solgt siste måned gratulerer og det blir en spennende tid fremover. 60% avkastning i år gjør jo opp for en tre års venting, hvis det går an å tenke slik? 20% årlig avkastning og utbytte opp på der. Jeg har per i dag ikke tenkt å selge, når aksjen nærmer seg 190-200 kan det være jeg er på vei ut, men det kommer an på fremtidig inntjening. Det er jo nå snart det blir gøy med alle kontrakter som er tegnet og stadig nye. Neste år minst 20% avkastning og kurs 170-200? Sist var der var i 2023, og det er nå det blir spennende, vi har jo en bedre tid med stadig økt fokus på leting? Dette blir litt spekulasjoner, men jeg eide aksjen i 2023 og har fulgt den siden juli 2020. Alltid vært en trygg aksje, kjøpet av PGS gjorde mange aksjonærer nervøse, men kan det ha vært en genistrek sett frem i tid? De neste 2-3 årene? Gjør en egen vurdering. Deler litt refleksjon med dere her inne og håper det ikke gjør noe. Fint å noen ganger se tilbake på aksjer som har fått mye bank, men samtidig hatt mye positivt frem i tid. Starten av året startet vi på 90 kroner, tenk det. Og jeg erklærer TGS vinner og Autostore på ett års sikt.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 1141,
-      "has_link": false
-    },
-    {
-      "key": "cde9ff8db35d4140",
-      "author": "@OnklSkrue",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/onklskrue",
-      "posted_relative": null,
-      "text": "- Men uansett Autostore er også en veldig god aksje. Jeg holder begge.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        10,
-        2
-      ],
-      "links": [],
-      "char_count": 70,
-      "has_link": false
-    },
-    {
-      "key": "bc4f36436eec531c",
-      "author": "OnklSkrue",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/onklskrue",
-      "posted_relative": "for 1 t siden",
-      "text": "Gratulerer til deg og dere🤩",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 27,
-      "has_link": false
-    }
-  ],
-  "end-r-endur-xosl": [
-    {
-      "key": "45351b09ffe1233f",
-      "author": "Kalle1234",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kalle1234",
-      "posted_relative": null,
-      "text": "4. des. Det kommer små drypp hele tiden her💪 For et selskap!",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        7
-      ],
-      "links": [],
-      "char_count": 60,
-      "has_link": false
-    },
-    {
-      "key": "3c18060e4f1b7f5e",
-      "author": "Tom_Peng_Pung",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tom_peng_pung",
-      "posted_relative": null,
-      "text": "4. des. Alltid greit med et vinneranbud før helgen 🥳",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        5,
-        3
-      ],
-      "links": [],
-      "char_count": 52,
-      "has_link": false
-    }
-  ],
-  "hexagon-composites-hex-xosl": [
-    {
-      "key": "280cabed099f523d",
-      "author": "Knurreinvest",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/knurreinvest",
-      "posted_relative": "for 59 min siden",
-      "text": "Flakk fylte jo og nylig på med nesten 2,7 mill aksjer. Det er et greit signal om at noe er i gjære. Spennende å se hvordan den utvikler seg frem mot jul.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 153,
-      "has_link": false
-    },
-    {
-      "key": "09a8bcfbed52f0b6",
-      "author": "ælgoksen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lgoksen",
-      "posted_relative": "for 4 t siden · Endret",
-      "text": "Bra trykk nå. Blir ikke overrasket om det kommer en mer direkte melding i løpet av noen dager. Time will show :) Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        13,
-        2
-      ],
-      "links": [],
-      "char_count": 132,
-      "has_link": false
-    },
-    {
-      "key": "ef9357db36277957",
-      "author": "ælgoksen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lgoksen",
-      "posted_relative": "for 4 t siden",
-      "text": "godt poeng, hadde ikke vært short her i 2027 for å si det sånn. Mine beregninger tilser omsetning på ca 5 milliarder og 702 på bunn",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 131,
-      "has_link": false
-    },
-    {
-      "key": "2653d45db902c438",
-      "author": "gahle",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gahle",
-      "posted_relative": "for 8 t siden",
-      "text": "Tror det kan være smart å ta noen lodd i HEX nå",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        6,
-        3
-      ],
-      "links": [],
-      "char_count": 47,
-      "has_link": false
-    },
-    {
-      "key": "75d98c662c5a8987",
-      "author": "ben6",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ben6",
-      "posted_relative": "for 6 t siden",
-      "text": "Fordi bunnen er passert og neste stasjon er 14.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 47,
-      "has_link": false
-    },
-    {
-      "key": "fdee3575378ff164",
-      "author": "Ibrahim0000",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ibrahim0000",
-      "posted_relative": "for 3 t siden",
-      "text": "· Hvorfor stiger den, noen nyheter?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        3
-      ],
-      "links": [],
-      "char_count": 35,
-      "has_link": false
-    }
-  ],
-  "okea-xosl": [
-    {
-      "key": "36ca98fda580d0cb",
-      "author": "PriiceX",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/priicex",
-      "posted_relative": null,
-      "text": "4. des. Her skjer det ting. Igår kom meldingen om at Bestla var igang,, og i dag melding om utkjøp av Limes posisjoner i Brage og Bestla. Ventet allerede etter gårsdagens nyheter at det skulle bli bevegelse i kursmål, og sammen med dagens nyheter velger Pareto å høyne sitt kursmål med 20 prosent.  Nye vil nok følge på. Dette blir en spennende adventskalender fremover🎁",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        6
-      ],
-      "links": [],
-      "char_count": 370,
-      "has_link": false
-    },
-    {
-      "key": "84868701f4880912",
-      "author": "PriiceX",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/priicex",
-      "posted_relative": null,
-      "text": "4. des. Var nok noen daytradere som ville ut før helgen. De beveger nok prisen i motsatt retning igjen når de kommer inn på mandag. God helg🥳",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 141,
-      "has_link": false
-    },
-    {
-      "key": "13267a71324359bb",
-      "author": "tesk",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tesk",
-      "posted_relative": null,
-      "text": "4. des. jada, endelig er det fler som skjønner det ...... :) Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        7,
-        4
-      ],
-      "links": [],
-      "char_count": 80,
-      "has_link": false
-    },
-    {
-      "key": "789178646ee0e57d",
-      "author": "Haraldisius",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/haraldisius",
-      "posted_relative": null,
-      "text": "4. des. Ja nå snakker vi, deilig at jeg fylte solid på i går!",
-      "reply_count": 2,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 61,
-      "has_link": false
-    }
-  ],
-  "sats-xosl": [],
-  "norske-skog-nskog-xosl": [
-    {
-      "key": "ec5bb77bac2b1e0c",
-      "author": "Cabinas",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cabinas",
-      "posted_relative": "for 5 t siden",
-      "text": "Det tikker litt oppover stort sett hver dag. Blir spennende å se om vi kan få litt ekstra i «januar-effekten».",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 110,
-      "has_link": false
-    }
-  ],
-  "sparebank-1-nord-norge-nong-xosl": [],
-  "sparebanken-norge-sbnor-xosl": [],
-  "bw-energy-limited-bwe-xosl": [
-    {
-      "key": "2f082f5941b332a0",
-      "author": "kosen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kosen",
-      "posted_relative": null,
-      "text": "4. des. Den spanske stjerneforvalteren Francisco García Paramés fortsetter å kjøpe BW Energy-aksjer etter kursfallet i høst. Nå eier fondene hans over 10 prosent av oljeselskapet.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 179,
-      "has_link": false
-    }
-  ],
-  "atea-xosl": [],
-  "kid-xosl": [],
-  "akastor-akast-xosl": [
-    {
-      "key": "226ef3f16ccb068b",
-      "author": "uklar",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/uklar",
-      "posted_relative": "for 3 t siden",
-      "text": "Sb1 markets : Spår sterkt år for oljeservice – trekker frem flere aksjer I en ny rapport fra SB1 Markets får flere selskaper komme inn i varmen, Sist kommer oljeserviceselskapet Akastor med kursmål på 14 kroner. Aksjen faller over én prosent tirsdag, men har steget over 33 prosent i år.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        5
-      ],
-      "links": [],
-      "char_count": 287,
-      "has_link": false
-    }
-  ],
-  "borregaard-brg-xosl": [],
-  "software-one-holding-ag-swon-xosl": [],
-  "hunter-group-hunt-xoas": [
-    {
-      "key": "3acc5e434d40eab2",
-      "author": "ks1977",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
-      "posted_relative": "for 1 t siden",
-      "text": "Slik ståa er akkurat nå så tenker jeg at Hunt er på/rundt fair value, men selv om jeg reduserer litt nå så tenker jeg å holde den som en av de store i portefølgen min for det (med mindre kursen tar helt av) Den store usikkerheten nå er hvordan saken mot Mercuria går (eller på kortere sikt (på nyåret?) hvordan saken mellom Mercuria og Baltic Exchange går). Etter hva jeg kan se så priser markedet verken ikke fullt tap eller full seier, så når vi omsider får en avklaring der så kan kursen gå et par kroner opp eller ned På veldig kort tid så vil (evt) utbytte kunne drive kursen (uten god grunn), igjen opp eller ned (avhengig av om de gir utbytte som signalisert og om det er mer eller mindre enn hva markedet ser for seg) Og så spørs det hva selskapet finner på av andre sprell; Jacktel som første byggestein, hva blir neste? (og ikke minst NÅR - tidlig eller sent neste år?)",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 879,
-      "has_link": false
-    },
-    {
-      "key": "3dad7e3b38f5a0dd",
-      "author": "westviking",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/westviking",
-      "posted_relative": "for 3 t siden",
-      "text": "Vurderer å hoppe av oljetoget og seile videre med Hunter. Hvordan ser dere tallnerds for dere utviklingen her? Er dette spekulative nivåer, eller har fremtidig oppside fundamental støtte? Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        3
-      ],
-      "links": [],
-      "char_count": 207,
-      "has_link": false
-    },
-    {
-      "key": "988e711c697891f7",
-      "author": "BerntOlav",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/berntolav",
-      "posted_relative": "for 2 t siden",
-      "text": "Kommer vel tall i morgen, 2 siste månedene har de kommet den 9, spennende å se mercuria sin betaling",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 100,
-      "has_link": false
-    },
-    {
-      "key": "e8331847b9c09185",
-      "author": "Kaspereast",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kaspereast",
-      "posted_relative": "for 3 t siden",
-      "text": "Kjøpte palantir på 8 dollar solgte på 22 dollar, hvis noen spør var det fordi det var uetisk å eie😂",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 99,
-      "has_link": false
-    },
-    {
-      "key": "c69cdca3fbeb226e",
-      "author": "@Stockfocker",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stockfocker",
-      "posted_relative": null,
-      "text": "Sier det bare EN gang. Kjøp denne nå og dere vil se samme fremgang som Palantir...💵💸",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3,
-        12
-      ],
-      "links": [],
-      "char_count": 84,
-      "has_link": false
-    },
-    {
-      "key": "948f48f146f69cf1",
-      "author": "Oyvvol",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/oyvvol",
-      "posted_relative": "for 3 t siden",
-      "text": "Noen som vet noe som vi vanlig dødelige ikke vet 🤔🚀",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        5,
-        4
-      ],
-      "links": [],
-      "char_count": 51,
-      "has_link": false
-    },
-    {
-      "key": "d5c11339d59ca7c1",
-      "author": "lassetasse",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lassetasse",
-      "posted_relative": "for 5 t siden",
-      "text": "For en fantastisk aksje å være en del av.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        14
       ],
       "links": [],
       "char_count": 41,
       "has_link": false
     },
     {
-      "key": "6c3a366697a49c0f",
-      "author": "ØienEriksen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ieneriksen",
-      "posted_relative": "for 4 t siden",
-      "text": "Nå så..📈👀",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        5
-      ],
-      "links": [],
-      "char_count": 9,
-      "has_link": false
-    },
-    {
-      "key": "2b2bee223affc1a5",
-      "author": "MrGreeniplus",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrgreeniplus",
-      "posted_relative": "for 4 t siden",
-      "text": "·",
+      "key": "dafad25c978b5b14",
+      "author": "Båtsjefen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/batsjefen",
+      "posted_relative": "for 17 min siden",
+      "text": "Dagen blir grønn og på skjønn på OSE.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 1,
+      "char_count": 37,
       "has_link": false
     }
   ],
-  "nykode-therapeutics-nykd-xosl": [
+  "okeanis-eco-tankers-oet-xosl": [],
+  "hafnia-hafni-xosl": [
     {
-      "key": "be47e0b6deb40cd6",
-      "author": "Oilbum",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/oilbum",
+      "key": "6fe9b049fe8894f0",
+      "author": "Scolopax Ole og Kaj 26- 101",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/scolopax-ole-og-kaj-26-101",
       "posted_relative": null,
-      "text": "4. des. Det kan se ut som at det er Atle Sandvik Pedersen som fortsetter sitt nedsalg, om en leser siste dagers finanspresse så kan det være at dette ikke er frivillig. Mønsteret med et lite volum hver time minner om meglerhusenes prosedyre for tvunget salg.",
+      "text": "4. des. · Den følger desemberlinjen, MM. La oss se hvor den lander. God jul til alle.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        1,
-        1
+        2
       ],
       "links": [],
-      "char_count": 258,
+      "char_count": 85,
+      "has_link": false
+    }
+  ],
+  "stolt-nielsen-sni-xosl": [],
+  "bw-lpg-bwlpg-xosl": [],
+  "alng-xoas": [],
+  "klaveness-combination-carriers-kcc-xosl": [],
+  "2020-bulkers-2020-xosl": [
+    {
+      "key": "994252719b176aac",
+      "author": "Hagemannen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hagemannen",
+      "posted_relative": "for 2 t siden",
+      "text": "største idiotene i 2020 Bulkers De største idiotene i aksjespillet «2020 Bulkers» er ikke de jeg lenge trodde. Roar Valderhaug Roar Valderhaug Børskommentator 2020 -27,87 Blackrocks toppsjef Larry Fink har garantert ikke hørt om 2020 Bulkers, men noen et godt stykke ned i forvaltergigantens organisasjon har kastet penger på sjøen på vegne av fondskundene. Blackrocks toppsjef Larry Fink har garantert ikke hørt om 2020 Bulkers, men noen et godt stykke ned i forvaltergigantens organisasjon har kastet penger på sjøen på vegne av fondskundene. Foto: MICHAEL M. SANTIAGO / AFP / NTB Vis mer Roar Valderhaug Publisert i dag kl. 13:46  Dette er en kommentar Kommentaren gir uttrykk for skribentens holdning. De siste par månedene har det vært skrevet ganske så mange artikler og kommentarer i norsk presse om aksjespillet rundt shippingselskapet 2020 Bulkers.  Aksjekursen hopper lett opp 40 prosent dagen etter et fall på 25 prosent og faller så igjen.  Alle vet at dagens 22,9 millioner 2020 Bulkers-aksjer notert på Oslo Børs etter hvert skal slås sammen med 1,2 milliarder 2020 Bulkers-aksjer som, inntil et noteringsprospekt er endelig godkjent, foreløpig kun handles i det unoterte markedet.  Mens aksjekursen til de 1,2 milliarder unoterte 2020 Bulkers-aksjene, som vi får tro gjenspeiler selskapets verdier, handles nå til 3,3 kroner aksjen, har de børsnoterte aksjene vært handlet helt opp i 47 kroner pr. aksje.   Alle vet også at når aksjesammenslåingen skjer, vil kursen på de få børsnoterte aksjene falle ned til kursen for de unoterte aksjene.  Det mange av oss ikke har forstått, er hvorfor handelen i de noterte aksjene likevel har kunnet fortsette å ligge så mye høyere i aksjekurs, nå som det er kort tid til sammenslåingen av de to aksjelinjene.  Jeg selv trodde lenge at dette var et rent «even bigger fool»-spill, der en gruppe retailinvestorer bare spilte mot hverandre, og der sistemann ville tape 80–90 prosent av innsatsen sin i spillet.  Men i slutten av november steg den daglige omsetningen kraftig. Det ble klart at her hadde proffer kastet seg med i aksjespillet. Uten at undertegnede forsto hvorfor.   Svaret kom først rett etter månedsskiftet november–desember. Da ble det veldig synlig at indeksleverandøren MSCI hadde gjort en kjempetabbe, som igjen hadde ført til en kjempetabbe fra store forvaltere av indeksfond.  MSCI tok, med virkning fra november, 2020 Bulkers inn i flere av sine indekser. MSCI regnet da med alle de til sammen 1,23 milliardene aksjer, både de børsnoterte og de som foreløpig ikke er børsnoterte.  Deretter beregnet de en såkalt fri flyt-faktor på 37,5 prosent. Det tilsvarer ca. 460 millioner indeksjusterte aksjer, mens bare 22,9 millioner var børsnoterte.  MSCI regnet altså med over 20 ganger flere investerbare aksjer enn det som faktisk var notert på Oslo Børs.  På spørsmål fra undertegnede skriver indeksleverandøren MSCI at de ikke vil endre beregningen for å unngå at indeksfondene må reversere sine handler.   Les også LIVESENDING ON […avkuttet, sannsynlig parsingfeil]",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 3036,
       "has_link": false
     },
     {
-      "key": "7903dc07a953b5c8",
-      "author": "Viking48",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/viking48",
-      "posted_relative": "for 11 t siden",
-      "text": "Tenker vi får en rekyl i dag etter nedsalget i går, de legger vel ut aksjonærendringer så vi ser hvem «chicken out» i går… Vis 1 kommentar til",
+      "key": "1b37c97a72469d27",
+      "author": "Mendez92",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mendez92",
+      "posted_relative": "for 14 min siden · Endret",
+      "text": "Det er helt utrolig at det kommer stadig nye folk i forumet her med innlegg som \"Skal vi opp igjen?\" \"Er 45 kr en god inngang?\" \"22 kr en god inngang?\" \"Er 17,44 kr en god inngang?\" Hvis dere ikke skjønner hvorfor prisene føk opp, og hvorfor det er garantert du kan tape 98% av pengene dine om du kjøpte på 45 kr, hvorfor er dere her?? All informasjonen finnes på nettet. Hvorfor ikke bare spørre en chatbot om en oppsummering?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 427,
+      "has_link": false
+    },
+    {
+      "key": "d0c0a0597a056426",
+      "author": "Fiveoh",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fiveoh",
+      "posted_relative": "for 2 t siden",
+      "text": "Æ e nu ganske ny i dette styret her. Kjøpte 2020 for moro skyld tidligere i år var vel på 6.70kr da, og etter at krusen kræsjet og kom tilbake igjen solgt jeg på 38. Ble en fantastisk artig profit. Men lurer på og kjøpe igjen snart. Men vil det kollapse helt igjen? Før det kanskje bygger seg opp igjen? Eller er det løpet kjørt?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 329,
+      "has_link": false
+    },
+    {
+      "key": "e3cc911375b45482",
+      "author": "Mendez92",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mendez92",
+      "posted_relative": "for 30 min siden",
+      "text": "Hvis du behøver å spørre, og tror at noen kurs over 3,3 er en god inngang, så bør du helst styre unne aksjer. Du kommer til å lide tap",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 134,
+      "has_link": false
+    },
+    {
+      "key": "0660ab6cc54c1562",
+      "author": "Mendez92",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mendez92",
+      "posted_relative": "for 15 min siden",
+      "text": "At Oslo Børs lar stakkars idi*ter sette fyr på sparepengene sine her er skammelig",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 81,
+      "has_link": false
+    }
+  ],
+  "himalaya-shipping-hshp-xosl": [
+    {
+      "key": "db45c7f67bf959b5",
+      "author": "Sverre_stang",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sverre_stang",
+      "posted_relative": "for 8 t siden",
+      "text": "Noen som kan gi meg en forklaring på hva Goldman holder på med? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 83,
+      "has_link": false
+    },
+    {
+      "key": "9530ff9bc9f94cd7",
+      "author": "JJ007",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jj007",
+      "posted_relative": "for 2 t siden",
+      "text": "Hva skjer her???",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 16,
+      "has_link": false
+    }
+  ],
+  "jinhui-shipping-transportation-jin-xosl": [],
+  "mpc-container-ships-mpcc-xosl": [],
+  "hoegh-autoliners-hauto-xosl": [],
+  "wallenius-wilhelmsen-wawi-xosl": [],
+  "wilh0-wilhelmsen-holding-ser0-wwi-xosl": [],
+  "wilh0-wilhelmsen-holding-ser0-wwib-xosl": [],
+  "solstad-offshore-soff-xosl": [],
+  "havila-shipping-havi-xosl": [],
+  "ads-maritime-holding-ads-merk": [],
+  "western-bulk-chartering-west-merk": [],
+  "cmb0tech-nv-cmbto-xosl": [
+    {
+      "key": "d5659298e5fbfe41",
+      "author": "olavmaeland",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/olavmaeland",
+      "posted_relative": "for 12 min siden",
+      "text": "Er jeg alt for sent ute til å bli med nå?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 41,
+      "has_link": false
+    }
+  ],
+  "capital-tankers-corp-capt-merk": [],
+  "blue-nord-bnor-xosl": [],
+  "nordic-semiconductor-nod-xosl": [
+    {
+      "key": "36c55dad12d7f461",
+      "author": "RoKri",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rokri",
+      "posted_relative": null,
+      "text": "4. des. Tror at de som ligger short kanskje må kjøpe tilbake når kursen stiger. Men det kan godt hende at de er standhaftige og venter fortsatt nedgang.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 152,
+      "has_link": false
+    }
+  ],
+  "norwegian-air-shuttle-nas-xosl": [],
+  "link-mobility-group-holding-link-xosl": [
+    {
+      "key": "3c10dacf9eba4d8b",
+      "author": "Sistemann inn..",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sistemann-inn",
+      "posted_relative": null,
+      "text": "4. des. · Endret Kanskje selge litt i Link da - og kaste det inn i krypto. For å bli rik. 😬 Nå - efter det voldsomme fallet i Bitcoin - vil noen satse på at verdiløs «valuta» uten substans vender tilbake til tidligere høyder. Velger å bli sittende med aksjer i gode aksjeselskaper. Som faktisk tjener penger.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        1
+      ],
+      "links": [],
+      "char_count": 308,
+      "has_link": false
+    }
+  ],
+  "vend-marketplaces-vend-xosl": [],
+  "zaptec-zap-xosl": [],
+  "kitron-kit-xosl": [],
+  "panoro-energy-pen-xosl": [
+    {
+      "key": "c1cf81ebe5a9d784",
+      "author": "Henning83",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/henning83",
+      "posted_relative": "for 24 min siden",
+      "text": "Panoro kan i 2027 bare betale ut i utbytte eller kjøpe tilbake aksjer for maks 50% av FCFE for 2025 eller 2026. Inkluderes oppkjøp i formelen (som investment) så blir FCFE i 2026 null med begge oppkjøpene.  Da blir det maks likt utbytte som i 2026, 215 milllioner kroner.  De kan ikke betale tilbake gjeld før tidligst desember 2027, til ca 105 av pari.  Med mindre de får endret på noe, så blir Panoro sittende med mye cash gjennom 2027.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 438,
+      "has_link": false
+    }
+  ],
+  "tomra-systems-tom-xosl": [
+    {
+      "key": "28ef8747da29baba",
+      "author": "Aksjelusa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aksjelusa",
+      "posted_relative": "for 1 t siden",
+      "text": "Hadde det vært opp til meg, hadde Tove fått fyken. Svak kommunikasjon og mål som ikke innfris, bør få konsekvenser. Likevel tror jeg 2027 kan bli et vendepunkt. Q3 viste 20 % omsetningsvekst og 55 % økning i justert EBITA. Med nye kontrakter og bedre lønnsomhet mener jeg 110–120 kr er realistisk i løpet av 2027. Har fortsatt tro på Tomra, men ikke dagens ledelse.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 365,
+      "has_link": false
+    }
+  ],
+  "dof-group-dofg-xosl": [],
+  "protector-forsikring-prot-xosl": [],
+  "leroy-seafood-group-lsg-xosl": [],
+  "norbit-norbt-xosl": [],
+  "scatec-scatc-xosl": [
+    {
+      "key": "506ceb42326be3cb",
+      "author": "Porteføljebyggeren",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/portefljebyggeren",
+      "posted_relative": "for 2 t siden",
+      "text": "God og informativ forklaring, Jorgy 🙂 Det er viktig å skille mellom prosjektgjeld (non recourse) og selskapsgjeld når man vurderer den finansielle risikoen i Scatec. Prosjektgjelden har begrenset direkte risiko for morselskapet, men lønnsomheten og kontantstrømmen fra prosjektene er fortsatt avgjørende 🙂 Etter min mening er derfor utviklingen i selskapsgjelden, rentekostnadene og kontantstrømmen til morselskapet langt viktigere å følge enn den samlede gjelden isolert sett 🙂",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 478,
+      "has_link": false
+    }
+  ],
+  "elkem-elk-xosl": [
+    {
+      "key": "a2aff03bf4c5fe56",
+      "author": "Johnny123",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/johnny123",
+      "posted_relative": null,
+      "text": "4. des. 44 innen juli garantert 👍",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 33,
+      "has_link": false
+    }
+  ],
+  "odfjell-drilling-odl-xosl": [],
+  "constellation-oil-services-holding-cosh-xosl": [],
+  "aker-solutions-akso-xosl": [],
+  "b2-impact-b2i-xosl": [],
+  "bakkafrost-bakka-xosl": [],
+  "norconsult-norco-xosl": [],
+  "paratus-energy-services-plsv-xosl": [
+    {
+      "key": "61bac58c35f250e3",
+      "author": "Jaff92",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jaff92",
+      "posted_relative": "for 3 t siden",
+      "text": "Syns egentlig reaksjonen på begge nyhetene om kontrakt (Jade og «Neptune») har vært beskjeden. Er markedet usikker om framtida til selskapet mtp ryktene? Venter man på kontraktforlengelse for Jade før det «tar av»? Syns det til tider er litt vanskelig å forstå markedets reaksjon i denne aksjen.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 295,
+      "has_link": false
+    }
+  ],
+  "napatech-napa-xosl": [],
+  "cadeler-cadlr-xosl": [],
+  "sed-energy-holdings-enh-xosl": [],
+  "europris-epr-xosl": [],
+  "sparebank-1-ostlandet-spol-xosl": [],
+  "austevoll-seafood-auss-xosl": [],
+  "sparebank-1-smn-ming-xosl": [],
+  "bouvet-bouv-xosl": [],
+  "veidekke-vei-xosl": [],
+  "elopak-elo-xosl": [],
+  "moreld-morld-xosl": [
+    {
+      "key": "bcfc02a02d6e34a5",
+      "author": "VITO44",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vito44",
+      "posted_relative": "for 2 t siden",
+      "text": "DN for i morgen: Spår sterkt år for oljeservice - trekker frem flere aksjer. Bl.a. står det: Blant kandidatene SB1 Markets-analytikerne er positive til på Oslo Børs, trekkes først Moreld frem. Ganske hyggelige ting for oss i Morild!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        1
+      ],
+      "links": [],
+      "char_count": 232,
+      "has_link": false
+    },
+    {
+      "key": "9087360db47da523",
+      "author": "svisj",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/svisj",
+      "posted_relative": "for 2 t siden",
+      "text": "Vi er rett og slett i ferd med å bryte ut av den stigende trenden på oppsiden. Og det skjer på tungt volum. Kan tyde på at himmelferden skal fortsette. På ett eller annet tidspunkt må det jo snu, men jeg tør ikke hoppe av denne.",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 228,
+      "has_link": false
+    },
+    {
+      "key": "350ff4796b4dc4e2",
+      "author": "Reder",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/reder",
+      "posted_relative": "for 1 t siden",
+      "text": "Dette er vel de samme nyhetene som lå ute før i dag?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 52,
+      "has_link": false
+    }
+  ],
+  "grieg-seafood-gsf-xosl": [],
+  "pexip-holding-pexip-xosl": [],
+  "medistim-medi-xosl": [
+    {
+      "key": "a28c4fd4dc05693b",
+      "author": "Sankz89",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sankz89",
+      "posted_relative": null,
+      "text": "4. des. https://www.dn.no/marked/oyvin-broymer/finans/fra-fem-millioner-til-fem-milliarder-her-er-investorens-fem-prinsipper/2-1-2029069",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [
+        "https://www.dn.no/marked/oyvin-broymer/finans/fra-fem-millioner-til-fem-milliarder-her-er-investorens-fem-prinsipper/2-1-2029069"
+      ],
+      "char_count": 136,
+      "has_link": true
+    }
+  ],
+  "dno-xosl": [],
+  "autostore-auto-xosl": [],
+  "sal-mar-salm-xosl": [],
+  "kongsberg-maritime-kmar-xosl": [
+    {
+      "key": "2c1f28444133f767",
+      "author": "AliceInWonderland",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aliceinwonderland",
+      "posted_relative": null,
+      "text": "4. des. · Endret https://www.facebook.com/share/p/1Dp1dfkZVN/?mibextid=wwXIfr Litt heder og ære for KMARs CEO Lisa Edvardsen Haugan",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        14,
+        1
+      ],
+      "links": [
+        "https://www.facebook.com/share/p/1Dp1dfkZVN/?mibextid=wwXIfr"
+      ],
+      "char_count": 131,
+      "has_link": true
+    }
+  ],
+  "tgs-xosl": [],
+  "end-r-endur-xosl": [
+    {
+      "key": "c82075a913246cd3",
+      "author": "VåtPlanke",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vatplanke",
+      "posted_relative": null,
+      "text": "4. des. burde man kjøpe seg inn her eller er det for sent? Takk for tips",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         2,
-        4
-      ],
-      "links": [],
-      "char_count": 142,
-      "has_link": false
-    },
-    {
-      "key": "5358ddbab753632d",
-      "author": "ornen3",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ornen3",
-      "posted_relative": null,
-      "text": "4. des. Blir stigning,  over helgen kommer denne til og røre på seg.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        8
-      ],
-      "links": [],
-      "char_count": 68,
-      "has_link": false
-    },
-    {
-      "key": "47c3d7ad08849170",
-      "author": "ornen3",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ornen3",
-      "posted_relative": "for 3 t siden",
-      "text": "Ja ble en rekyl, dem pleier og slå godt bakover.",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 48,
-      "has_link": false
-    }
-  ],
-  "circio-holding-crna-xosl": [
-    {
-      "key": "f5d0ae5b6d70a00d",
-      "author": "Hulten",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hulten",
-      "posted_relative": "for 6 t siden",
-      "text": "Interessant å se Circio og GenAssist bli trukket frem av CEO i SerGene BioSciences i en internasjonal gjennomgang av strategiske avtaler innen in vivo celle- og genterapi i 2026. Selv om samarbeidene befinner seg på svært forskjellige stadier, er det positivt å se at circVec får økt oppmerksomhet også utenfor det norske investormiljøet. Kilde: https://www.linkedin.com/posts/spiros-servos-a62b00376_biotech-pharmabd-genetherapy-share-7535763259518398464---yV/?utm_source=share&utm_medium=member_android&rcm=ACoAAGGSC24B2EXoI8xUZIcaQ9SFwUPmSQJHIyU",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        66,
-        9
-      ],
-      "links": [
-        "https://www.linkedin.com/posts/spiros-servos-a62b00376_biotech-pharmabd-genetherapy-share-7535763259518398464---yV/?utm_source=share&utm_medium=member_android&rcm=ACoAAGGSC24B2EXoI8xUZIcaQ9SFwUPmSQJHIyU"
-      ],
-      "char_count": 548,
-      "has_link": true
-    },
-    {
-      "key": "3f5cacb96f2c9d01",
-      "author": "CGN7",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cgn7",
-      "posted_relative": "for 5 t siden",
-      "text": "· Han er nokså vill han SPIROS SERVOS… AI Hvem er Spiros Servos, og hvorfor er hans omtale interessant? Jeg har undersøkt hans profesjonelle bakgrunn litt nærmere. Han arbeider med strategisk rådgivning innen bioteknologi- og legemiddelindustrien. På sine profesjonelle profiler fremhever han blant annet erfaring med: Kommersiell verdsettelse av bioteknologiselskapers forskningsprogrammer. Lisensavtaler og strategiske partnerskap. Celle- og genterapi. Verdsettelse av mer enn 30 strategiske partnerskap. Det siste er hans egen opplysning. ￼ Det gjør hans omtale mer interessant, fordi han nettopp befatter seg med den kommersielle siden av bioteknologindustrien. Jeg har imidlertid ikke funnet dokumentasjon på at han rågir Circio, GenAssist eller deres unevnte Big Pharma-partner.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 784,
-      "has_link": false
-    },
-    {
-      "key": "cbc0001d54fcaefb",
-      "author": "ahb1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ahb1",
-      "posted_relative": "for 53 min siden",
-      "text": "Har en hypotese neste år april mot Sommeren so er den tilbake til 15 begyne å bli en pattern her asså Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 121,
-      "has_link": false
-    },
-    {
-      "key": "0075eb0981c691fb",
-      "author": "Alfur",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alfur",
-      "posted_relative": "for 26 min siden",
-      "text": "Ivers mener vi har en form for en lisensavtale lenge før sommeren noe jeg også tror på, da bør 15 være passert.",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 111,
-      "has_link": false
-    },
-    {
-      "key": "33d9f8dfe549218d",
-      "author": "Retiro",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/retiro",
-      "posted_relative": "for 1 t siden · Endret",
-      "text": "Citadel er snart ute igjen. Shorten ble redusert i går til 0,58%…",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
         6
       ],
       "links": [],
-      "char_count": 65,
+      "char_count": 72,
       "has_link": false
-    },
+    }
+  ],
+  "hexagon-composites-hex-xosl": [
     {
-      "key": "728d534b1e60488b",
-      "author": "egpml",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/egpml",
+      "key": "348526b6a56d747b",
+      "author": "LtWee",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ltwee",
       "posted_relative": "for 3 t siden",
-      "text": "2 røde dager, fint med en annen farge i morgen.👍",
+      "text": "Er kjøp eller tilbakelevering?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 30,
+      "has_link": false
+    }
+  ],
+  "okea-xosl": [
+    {
+      "key": "75601a58b16bcc1e",
+      "author": "Tiger-Boy",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tiger-boy",
+      "posted_relative": "for 45 min siden",
+      "text": "Sp1M med oppdateringer på sektoren. Tar opp OKEA og BWE fra hold til kjøp.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        7,
-        4
+        1
       ],
       "links": [],
-      "char_count": 48,
+      "char_count": 74,
+      "has_link": false
+    }
+  ],
+  "sats-xosl": [],
+  "norske-skog-nskog-xosl": [],
+  "sparebank-1-nord-norge-nong-xosl": [],
+  "sparebanken-norge-sbnor-xosl": [],
+  "bw-energy-limited-bwe-xosl": [
+    {
+      "key": "c2ed540451c86c59",
+      "author": "Tiger-Boy",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tiger-boy",
+      "posted_relative": "for 32 min siden",
+      "text": "Sp1M tar opp kursmålet til BWE til 65 og fra hold til kjøp.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 59,
+      "has_link": false
+    }
+  ],
+  "atea-xosl": [],
+  "kid-xosl": [],
+  "akastor-akast-xosl": [],
+  "borregaard-brg-xosl": [],
+  "software-one-holding-ag-swon-xosl": [],
+  "hunter-group-hunt-xoas": [
+    {
+      "key": "94bc3f90b98204e1",
+      "author": "Marbella1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/marbella1",
+      "posted_relative": "for 2 t siden",
+      "text": "Ledelsen har godt ut gang på gang og sagt de har en vanntett sak mot Mercuria .  Jeg hadde ikke vært aksjonær i Hunter hvis jeg ikke hadde stolt på ledelse/ styre",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 162,
+      "has_link": false
+    }
+  ],
+  "nykode-therapeutics-nykd-xosl": [],
+  "circio-holding-crna-xosl": [
+    {
+      "key": "0f7459aa3e3eb09a",
+      "author": "Ramun",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ramun",
+      "posted_relative": "for 1 t siden",
+      "text": "Jeg tror nok at mye spennende kan skje første halvår i 2027. Og veldig mye vil uansett endre seg i løpet av H2 2027. Hvorfor? Fordi forsøk på primater vil gi en form for bekreftelse den ene eller annen vei. Erik sier at dataene tilsier at det er lite som som tilsier at dette ikke skal virke i mennesker.   Så ja, dette kan være spennende. Angrer så jøvlig på mye hvordan jeg har handlet i denne aksjen. Har tapt mye på det jeg trodde var smart trading. Men er allikevel såpass heldig at jeg er i pluss. Jeg tror dette er ett godt case bikke bare for lommeboka, men kanskje enda viktigere for menneskene som trenger behandlingen",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 628,
       "has_link": false
     },
     {
-      "key": "cc6e3ef0e6b3e3e9",
-      "author": "Retiro",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/retiro",
-      "posted_relative": "for 1 t siden · Endret",
-      "text": "Shorten redusert til 0,58%…",
+      "key": "3892af6678564869",
+      "author": "ahb1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ahb1",
+      "posted_relative": "for 4 t siden",
+      "text": "Har en hypotese neste år april mot Sommeren so er den tilbake til 15 begyne å bli en pattern her asså",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        5
+      ],
+      "links": [],
+      "char_count": 101,
+      "has_link": false
+    },
+    {
+      "key": "4d3d6da1e37c41e3",
+      "author": "supersonicjohan",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/supersonicjohan",
+      "posted_relative": "for 2 t siden",
+      "text": "· Fint, som vanlig, Hulten.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
@@ -2773,375 +640,92 @@
   "dnb-bank-dnb-xosl": [],
   "kongsberg-gruppen-kog-xosl": [
     {
-      "key": "1e27601e33071acd",
-      "author": "Solidum",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/solidum",
-      "posted_relative": "for 4 t siden",
-      "text": "Kan noen dele innholdet i plussaken? Knuser konkurrentene: – Over all forventning https://www.dn.no/bors/kongsberggruppen/aksjer/aksjemarkedet/knuser-konkurrentene-over-all-forventning/2-1-2084909",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [
-        "https://www.dn.no/bors/kongsberggruppen/aksjer/aksjemarkedet/knuser-konkurrentene-over-all-forventning/2-1-2084909"
-      ],
-      "char_count": 196,
-      "has_link": true
-    },
-    {
-      "key": "481546300095c973",
+      "key": "e870ddca7afa298b",
       "author": "Jupixx",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jupixx",
-      "posted_relative": "for 7 t siden",
-      "text": "· Betydelig forsvarsindustriavtale for Patria og Kongsberg! Finske Patria har mottatt en bestilling fra Tyskland verdt 500 millioner euro på 248 nye Patria 6x6 pansrede kjøretøy. Med denne avtalen stiger Tysklands totale bestillinger til 876 kjøretøy. Patria eies av den finske staten (50,1 %) og norske Kongsberg Defence & Aerospace (49,9 %). I tillegg eier Patria 50 % av forsvarsindustriselskapet Nammo. Patria 6x6-kjøretøy er allerede bestilt internasjonalt i nesten 2 000 eksemplarer. Avtalen styrker den nordiske forsvarsteknologiens voksende betydning for europeisk sikkerhet og forsvarsindustri. 🔗 Les den opprinnelige nyheten: Iltalehti 8.12.2026",
+      "posted_relative": "for 11 t siden",
+      "text": "· Betydelig forsvarsindustriavtale for Patria og Kongsberg! Finske Patria har mottatt en bestilling fra Tyskland verdt 500 millioner euro på 248 nye Patria 6x6 pansrede kjøretøy. Med denne avtalen stiger Tysklands totale bestillinger til 876 kjøretøy. Patria eies av den finske staten (50,1 %) og norske Kongsberg Defence & Aerospace (49,9 %). I tillegg eier Patria 50 % av forsvarsindustriselskapet Nammo. Patria 6x6-kjøretøy er allerede bestilt internasjonalt i nesten 2 000 eksemplarer. Avtalen styrker den nordiske forsvarsteknologiens voksende betydning for europeisk sikkerhet og forsvarsindustri. 🔗 Les den opprinnelige nyheten: Iltalehti 8.12.2026 Vis 1 kommentar til",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        20,
-        1
-      ],
-      "links": [],
-      "char_count": 655,
-      "has_link": false
-    },
-    {
-      "key": "9be8503d71503801",
-      "author": "Robert 71",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/robert-71",
-      "posted_relative": "for 5 t siden",
-      "text": "Bestillinger ramler inn rart at ikke kursen går opp på gode nyheter. Aksjen har ligget flatt i dag/nedgang",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        9,
-        1
-      ],
-      "links": [],
-      "char_count": 106,
-      "has_link": false
-    },
-    {
-      "key": "0cda4399e1402b91",
-      "author": "19Hilu",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/19hilu",
-      "posted_relative": "for 6 t siden",
-      "text": "· Flott Patria🇫🇮",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
+        22,
         2
       ],
       "links": [],
-      "char_count": 16,
+      "char_count": 675,
       "has_link": false
     },
     {
-      "key": "98379dbf77a922e9",
-      "author": "Mira20",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mira20",
-      "posted_relative": "for 4 t siden",
-      "text": "Helt normalt.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 13,
-      "has_link": false
-    }
-  ],
-  "aker-bp-akrbp-xosl": [
-    {
-      "key": "6a3643409350cad5",
-      "author": "safe_heaven",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/safe_heaven",
-      "posted_relative": null,
-      "text": "4. des. · Endret KGH økte shorten i november for AkerBP og Vår energi, de må ha god tro på nedgang, ellers er det jo sprik i kursmål fra nesten 460 til 235. Oljepris jokeren, kan det være en OHS en ser der, med halslinje rundt 96, evt brudd opp der kan signalisere 107 dollar, men først må bunn i høyre skulder holde rundt her ved ca 90",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 336,
-      "has_link": false
-    },
-    {
-      "key": "3b0297ded07932bb",
-      "author": "snoke",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/snoke",
-      "posted_relative": "for 4 t siden",
-      "text": "SB1M er ute med en større rapport på oljesektorene og gjentar kjøp for Aker BP med kursmål NOK 380 (tidligere 395).",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 115,
-      "has_link": false
-    }
-  ],
-  "telenor-tel-xosl": [
-    {
-      "key": "fb9ebe29f162f821",
-      "author": "Hr Dust",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hr-dust",
-      "posted_relative": null,
-      "text": "4. des. Trygg plass og putte penger. TEL består.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 48,
-      "has_link": false
-    }
-  ],
-  "norsk-hydro-nhy-xosl": [
-    {
-      "key": "aea5a9843b0e49e1",
-      "author": "Gatornor",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gatornor",
+      "key": "46fa1b52ef11f1cd",
+      "author": "Porteføljebyggeren",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/portefljebyggeren",
       "posted_relative": "for 3 t siden",
-      "text": "Jeg tror mange undervurderer betydningen av det som nå skjer i EU. Dem ønsker å bli mindre avhengig av Kina å samtidig styrke sin egen industri. Allerede i morgen 9 desember skal EU behandle et nytt forslag rundt Made in Europe, hvor det blandt annet foreslås krav om europeisk produsert aluminium med lave CO2 utslipp i visse offentlige innkjøp. Her mener jeg Hydro sitter i en veldig god posisjon. Vi har ren vannkraft å produserer aluminium med langt lavere utslipp enn mange av konkurrentene i Asia. Samtidig vill karbonavgiften på importert aluminium kunne gjøre asiatisk aluminium mindre konkuransedyktig. Om Norge blir fullt inkludert i disse avtalene, tror jeg Hydro kan bli en av vinnerne fremover. Jeg syntes det er litt rart at det ikke snakkes mere om dette. Det er ikke bare aluminiumsprisen vi burde følge med på, men også de politiske beslutningene som kan endre konkuransesituasjonen i Europa. Selv har jeg kjøpt meg inn i Hydro i dag.",
+      "text": "Flott nyhet for både Patria og Kongsberg Gruppen 🙂Med Kongsbergs eierandel på 49,9 % i Patria vil slike kontrakter kunne bidra positivt til konsernets fremtidige resultatandel. Tysklands økende bestillinger understreker også den nordiske forsvarsindustriens sterke konkurranseposisjon i Europa. Lovende for den langsiktige veksten. Takk for delingen, Jupixx 🙂",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 359,
+      "has_link": false
+    },
+    {
+      "key": "8bb65364d38ee419",
+      "author": "Robert 71",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/robert-71",
+      "posted_relative": "for 9 t siden",
+      "text": "Bestillinger ramler inn rart at ikke kursen går opp på gode nyheter. Aksjen har ligget flatt i dag/nedgang Vis 1 kommentar til",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        5,
+        10,
+        2
+      ],
+      "links": [],
+      "char_count": 126,
+      "has_link": false
+    },
+    {
+      "key": "c4dd4a752272d11f",
+      "author": "Ramshackle Man",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ramshackle-man",
+      "posted_relative": "for 1 t siden",
+      "text": "· Vel, den har steget nesten 15% på en måned...",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
         1
       ],
       "links": [],
-      "char_count": 951,
-      "has_link": false
-    },
-    {
-      "key": "4699f5b446c6ed29",
-      "author": "oilrex",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/oilrex",
-      "posted_relative": null,
-      "text": "4. des. Foreløpig skal den ned og hente fart. Ser vi 55, så kan den plutselig ta avgårde- antakelig da fordi en eller annen geopolitisk affære sender den på \"månetur\" fordi aluprisene begynner å stige igjen. prisen er synkende, men tilgjengeligheten er fortsatt for lav til at den er stabil.... se særlig etter svarte svaner.... en ting man aldri skulle gjettet påvirker. da skjer \"move'et\" før de fleste oppfatter hva som skjer. Men - jeg avventer",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 448,
-      "has_link": false
-    },
-    {
-      "key": "4b72616d664b5577",
-      "author": "aaakno",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aaakno",
-      "posted_relative": "for 1 t siden",
-      "text": "Re Gatornor :  Takk for veldig bra info Gatornor. 👍👌 Dette var jeg ikke klar over. Særdeles nyttig å vite",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 105,
-      "has_link": false
-    },
-    {
-      "key": "f1ca8df66e40742f",
-      "author": "Cronic",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cronic",
-      "posted_relative": "for 4 t siden",
-      "text": "Gikk jaggu ned  over 1 kr i dag! Krakket kommer vel før jul🤨🤣",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 61,
+      "char_count": 47,
       "has_link": false
     }
   ],
-  "gjensidige-forsikring-gjf-xosl": [
-    {
-      "key": "e2b3c10fb7391d90",
-      "author": "gtrx09p",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gtrx09p",
-      "posted_relative": null,
-      "text": "4. des. Gjens vet nok å utnytte det",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 35,
-      "has_link": false
-    }
-  ],
+  "aker-bp-akrbp-xosl": [],
+  "telenor-tel-xosl": [],
+  "norsk-hydro-nhy-xosl": [],
+  "gjensidige-forsikring-gjf-xosl": [],
   "var-energi-var-xosl": [
     {
-      "key": "ca0bd29a7046a3fc",
-      "author": "nopetter",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nopetter",
-      "posted_relative": "for 1 t siden · Endret",
-      "text": "WOW sier jeg bare vi snakker om 2 år fram i tid According to a Bloomberg tally of forecasts from researchers including Energy Aspects Ltd. and Rystad Energy, China could add 175 million to 215 million barrels of storage capacity. Data intelligence firm Vortexa sees a potentially larger buildout, of as much as 400 million barrels through 2029. The expansion, which includes commercial and strategic storage, will build on a network estimated to hold about 1.2 billion barrels in above-ground tanks even after drawdowns to cope with the impact of the US-Iran war, according to Energy Aspects. Assuming that China aims to fill about 80% of its capacity, existing tank farms already have room for as much as 600 million barrels of additional crude, the consultancy estimates. #oott bloomberg.com/news/articles/…",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 809,
-      "has_link": false
-    },
-    {
-      "key": "b4272c3492e889c7",
-      "author": "El-toro",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/el-toro-2",
-      "posted_relative": "for 1 t siden",
-      "text": "Verdien av Vår energi  nå etter oppkjøp av Conoco Phlipps selv etter emisjonen  er litt omdiskutert av meglerhusene. Verdien mot Aker bp totalt blir også litt mer interessant når de produserer pr nå  omtrent likt med fat tett på 400k og begge øker en del videre etter enten det er integrert oppkjøp eller utbygging av pågående prosjekter. Sammenligning videre mot hva de har i \"banken \"av reserver i olje/gass , gjeld, driftskostnader, lavest break even i snitt er et et større regnestykke ,men allikevel av Nordnet er Vår verdien pr nå 12,3mrd usd, omsetning 7,97mrd usd, imot Aker bps verdi 20,2mrd usd, omsetning 10,7mrd usd. Det skiller ivertfall rimelig mye mellom dem i verdi imot hva det skiller i omsetning interessant nok alene.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 737,
-      "has_link": false
-    },
-    {
-      "key": "c28b2c7f842ff4a2",
-      "author": "nopetter",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nopetter",
-      "posted_relative": "for 6 t siden",
-      "text": "OPEC sine produksjonstall for november måned OPEC’s crude oil production fell by 0.6 million barrels per day (mb/d) in November to 23.2 mb/d, according to a Bloomberg survey. Broad-based reductions, led by Saudi Arabia’s 650 kb/d cut, were partly offset by increases in Equatorial Guinea, Nigeria and Iraq. All members subject to production quotas continued to pump well below their agreed targets. Year to date, the largest production declines have been recorded in Iran (-1.35 mb/d), Saudi Arabia (-0.8 mb/d) and Kuwait (-0.5 mb/d), while Venezuela (+0.25 mb/d), Iraq (+0.2 mb/d) and Nigeria (+0.06 mb/d) have increased output.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 629,
-      "has_link": false
-    },
-    {
-      "key": "c4f8474392aad7d6",
-      "author": "matsnil",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/matsnil",
-      "posted_relative": "for 5 t siden",
-      "text": "· Finansmarkeder kan prise inn knapphet på sekunder. Den fysiske økonomien tar år å svare. Fed kan gjøre kapital dyrere over natten, men den kan ikke bygge en kobbergruppe, et oljeraffineri eller et kraftverk.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        6
-      ],
-      "links": [],
-      "char_count": 209,
-      "has_link": false
-    },
-    {
-      "key": "db1df30cdb450354",
-      "author": "matsnil",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/matsnil",
-      "posted_relative": "for 13 min siden",
-      "text": "· Olje er ikke død, bare ikke-omsettelig.",
+      "key": "8be77e3ffa85b186",
+      "author": "MaxRaven",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/maxraven",
+      "posted_relative": "for 57 min siden · Endret",
+      "text": "I EIA sin ferske månedsrapport publisert 8. desember 2026 anslår det amerikanske energidepartementet (U.S. Energy Information Administration) at gjennomsnittsprisen på Brent-olje vil falle til 85 dollar per fat i 2027. Nå skal jeg utfordre en hel etat med over 200 ansatte- Glem det! Med manipulering og det evige gnålet om fred fra media og Trump så blir det ikke å skje..  Det finnes ingen planer for fred, men dessverre mer krig. Derfor investerer jeg i hydrokarboner..",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 41,
+      "char_count": 472,
       "has_link": false
     }
   ],
-  "yara-international-yar-xosl": [
-    {
-      "key": "21f27f876636126d",
-      "author": "A20",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/a20",
-      "posted_relative": "for 6 t siden",
-      "text": "Yara faller mer nå etter at Nordea og Kephler nedgraderer og går fra Kjøp til Hold. Gass er fremdeles kostbar.",
-      "reply_count": 2,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 110,
-      "has_link": false
-    },
-    {
-      "key": "7b4e821f53dc2c57",
-      "author": "upanddown67",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/upanddown67",
-      "posted_relative": "for 1 døgn siden · Endret",
-      "text": "EU gass  pris faller nesten 6% idag og har falt totalt over 25% de siste ukene :) Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        4
-      ],
-      "links": [],
-      "char_count": 101,
-      "has_link": false
-    }
-  ],
-  "orkla-ork-xosl": [
-    {
-      "key": "d3277322096e9e1a",
-      "author": "Andréass",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/andreass-2",
-      "posted_relative": null,
-      "text": "4. des. · Regner med et generøst utbytte neste år",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4,
-        6
-      ],
-      "links": [],
-      "char_count": 49,
-      "has_link": false
-    }
-  ],
-  "storebrand-stb-xosl": [
-    {
-      "key": "5c65a8813e1954a0",
-      "author": "SeaPony66",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/seapony66",
-      "posted_relative": null,
-      "text": "4. des. Sjekk siste 5 og 10 år - solid maskin dette",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 51,
-      "has_link": false
-    }
-  ],
+  "yara-international-yar-xosl": [],
+  "orkla-ork-xosl": [],
+  "storebrand-stb-xosl": [],
   "af-gruppen-afg-xosl": [],
   "solstad-maritime-soma-xosl": [],
   "bonheur-bonhr-xosl": [],
-  "arendals-fossekompani-afk-xosl": [
-    {
-      "key": "64b7e1ad8c3fdc2d",
-      "author": "Batty",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/batty-2",
-      "posted_relative": "for 1 døgn siden",
-      "text": "Får vi  nå brudd 196  nivået og toppen av triangel, er det et kjøpsignal",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2,
-        3
-      ],
-      "links": [],
-      "char_count": 72,
-      "has_link": false
-    },
-    {
-      "key": "d128d34d82a0b1d2",
-      "author": "Batty",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/batty-2",
-      "posted_relative": "for 4 t siden",
-      "text": "snart på 200 tallet ...",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 23,
-      "has_link": false
-    }
-  ],
+  "arendals-fossekompani-afk-xosl": [],
   "sentia-sntia-xosl": [],
   "sparebank-1-ringerike-hadeland-ring-xosl": [],
   "sparebanken-more-morg-xosl": [],
@@ -3149,91 +733,15 @@
   "elmera-group-elmra-xosl": [],
   "akva-group-akva-xosl": [],
   "sparebank-1-helgeland-helg-xosl": [],
-  "pareto-bank-parb-xosl": [
-    {
-      "key": "ed58d8ed90caa20c",
-      "author": "Etikk-og-Moral",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/etikk-og-moral",
-      "posted_relative": "for 3 t siden",
-      "text": "Jeg har undersøkt litt, og funnet at dette selskapet passer inn i min liste som vektlegger gevinst, etikk og moral.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 115,
-      "has_link": false
-    }
-  ],
+  "pareto-bank-parb-xosl": [],
   "cloudberry-clean-energy-cloud-xosl": [],
-  "smartoptics-group-smop-xosl": [
-    {
-      "key": "0517841d0482bd77",
-      "author": "Nomos45",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nomos45",
-      "posted_relative": null,
-      "text": "4. des. Åpner på ATH på mandag!",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 31,
-      "has_link": false
-    }
-  ],
-  "axactor-acr-xosl": [
-    {
-      "key": "3ce08a8e6a00077b",
-      "author": "trani",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trani",
-      "posted_relative": "for 4 t siden",
-      "text": "Tar noen lodd her også! Denne begynner å se mistenkelig eksplosiv ut. Lukter både jule-rekyl og en aldri så liten nyttårsrakett! 🚀 Kanskje markedet endelig har tenkt å dele ut noen julegaver? Tør vi være så freidige å tippe 5 kroner ved årsskiftet? Helt umulig er det vel ikke … 😉",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 280,
-      "has_link": false
-    }
-  ],
+  "smartoptics-group-smop-xosl": [],
+  "axactor-acr-xosl": [],
   "multiconsult-multi-xosl": [],
-  "general-oceans-geno-xosl": [
-    {
-      "key": "2e2ab2e4f7cc27b2",
-      "author": "CapitalLogic",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/capitallogic",
-      "posted_relative": "for 1 t siden",
-      "text": "På dagens kurs prises det inn at Q3-marginene forblir på samme nivå fremover. Dette skjer samtidig som forsvar og robotics vokser og kassabeholdningen er solid. Ser risk/reward her som gunstig. Q4- ordreinngang avgjører",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 219,
-      "has_link": false
-    }
-  ],
+  "general-oceans-geno-xosl": [],
   "abg-sundal-collier-holding-abg-xosl": [],
   "rogaland-sparebank-rogs-xosl": [],
-  "selvaag-bolig-sbo-xosl": [
-    {
-      "key": "0fbc8d0fe34d48e9",
-      "author": "Snasken",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/snasken",
-      "posted_relative": null,
-      "text": "4. des. · Stor etterspørsel og lite tilbud i dag, ser jeg. Er det desember-rushet som setter inn no? Det skjer jo årlig, nesten uten unntak.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 140,
-      "has_link": false
-    }
-  ],
+  "selvaag-bolig-sbo-xosl": [],
   "polaris-media-pol-xosl": [],
   "envipco-holding-envip-xosl": [],
   "bevest-bint-xosl": [],
@@ -3242,280 +750,137 @@
   "zalaris-zal-xosl": [],
   "thor-medical-trmed-xosl": [
     {
-      "key": "de01c63b7cd21b83",
-      "author": "GeitPåBadeland",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/geitpabadeland",
-      "posted_relative": "for 3 t siden",
-      "text": "Bare en ripe i lakken om man tenker på caset, og første røde flagg om man ser på håndteringen fra ledelsen😅",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 107,
-      "has_link": false
-    },
-    {
-      "key": "9349cb6d09bf8694",
-      "author": "Korona",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/korona",
-      "posted_relative": "for 5 t siden",
-      "text": "Synes denne kurs returen til ett sted under 3 kr er slitsom.. og tyst fra selskapet",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2,
-        2
-      ],
-      "links": [],
-      "char_count": 83,
-      "has_link": false
-    },
-    {
-      "key": "4a016918da32d838",
-      "author": "peterak",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/peterak",
-      "posted_relative": "for 6 t siden",
-      "text": "EU mener Fensfeltet er på listen over 19 viktigste områder for Rare Earths. Effekt?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        6
-      ],
-      "links": [],
-      "char_count": 83,
-      "has_link": false
-    },
-    {
-      "key": "e0bff584afab688d",
-      "author": "Hugoil",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hugoil",
-      "posted_relative": "for 4 t siden",
-      "text": "Med ordrereserve på 350mnok og break even i 2028, så kan vi se 10,-  neste år.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [],
-      "char_count": 78,
-      "has_link": false
-    },
-    {
-      "key": "030d75cd6254d819",
-      "author": "Hugoil",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hugoil",
-      "posted_relative": "for 4 t siden",
-      "text": "Må nesten spørre Støre om dette.",
-      "reply_count": 3,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 32,
-      "has_link": false
-    },
-    {
-      "key": "49b1e7accb8aa71a",
-      "author": "Hugoil",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hugoil",
-      "posted_relative": "for 4 t siden",
-      "text": "· lang covid",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 12,
-      "has_link": false
-    }
-  ],
-  "reach-subsea-reach-xosl": [
-    {
-      "key": "0fda53e61271b188",
-      "author": "stratix",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stratix",
-      "posted_relative": null,
-      "text": "4. des. · Endret Synes det er svært spennende som Kongsberg Maritime sier.. Kommersielt utviklet teknologi fra blant annet Reach Remote kan danne grunnlag for fremtidige maritime forsvarsløsninger.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4,
-        5
-      ],
-      "links": [],
-      "char_count": 197,
-      "has_link": false
-    }
-  ],
-  "salmon-evolution-salme-xosl": [
-    {
-      "key": "a17149bfe32a5446",
-      "author": "kimkal",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kimkal",
-      "posted_relative": "for 6 t siden",
-      "text": "Virker som folk glemmer at det ikke er billig å bygge ett så stort anlegg som de, og de er jo ikke i nærheten av å bli ferdig",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 125,
-      "has_link": false
-    },
-    {
-      "key": "45a9ad73f545b1cd",
-      "author": "Rabbaghast",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rabbaghast",
-      "posted_relative": "for 6 t siden · Endret",
-      "text": "Værdt å følge med litt nå ja om den ikke faller under 2 kr. Edit: Antall eigere øker greit også nå.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [],
-      "char_count": 99,
-      "has_link": false
-    }
-  ],
-  "prosafe-prs-xosl": [
-    {
-      "key": "8edcce46075a3629",
-      "author": "Junior63",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/junior63",
-      "posted_relative": "for 4 t siden",
-      "text": "Petrobras har behov en god del flere UMS videre inn i 2027. Så det kommer nok mange flere tendere i 2027. De er nødt til å sikre seg enheter fremover. Og er det slik at Floatel og Prosafe evnt. Med flere ikke byr pga for lave rater ……. Så presses ratene opp. Eller de kommer ut med tendere fremover med høyere rater og mye bedre betingelser! Vi nærmer oss skikkelig tilspissing 2027 - 2030 og videre. Stort behov og få tilbydere 😊",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 430,
-      "has_link": false
-    },
-    {
-      "key": "4a347fdb9ff5d25e",
-      "author": "Viddami",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/viddami",
-      "posted_relative": "for 5 t siden",
-      "text": "Viss ikke Floatel byr på kommende tender så er det et styrketegn for markedet framover. De har nok god oversikt på hva som er nær forestående på FPSO markedet Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2,
-        2
-      ],
-      "links": [],
-      "char_count": 178,
-      "has_link": false
-    },
-    {
-      "key": "85cd0572368cde0a",
-      "author": "mastermariner",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mastermariner",
-      "posted_relative": "for 10 t siden",
-      "text": "Søkte på chatgpt og det er en charter i Brasil som blir stengt 15 desember, og regner med at prs er med i budrunden der.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        4
-      ],
-      "links": [],
-      "char_count": 120,
-      "has_link": false
-    },
-    {
-      "key": "620254490c999072",
-      "author": "Mrhifi",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrhifi",
-      "posted_relative": "for 4 t siden",
-      "text": "· Rolig Baretap, vi kjøper aksjene deres i et rolig tempo💰 Don't worry😉",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 71,
-      "has_link": false
-    },
-    {
-      "key": "6800793fabf98b81",
-      "author": "Pimping",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pimping",
-      "posted_relative": "for 9 t siden",
-      "text": "Selger dere om de ikke får anbudet?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        12
-      ],
-      "links": [],
-      "char_count": 35,
-      "has_link": false
-    }
-  ],
-  "skue-sparebank-skue-xosl": [],
-  "kongsberg-automotive-koa-xosl": [
-    {
-      "key": "d2f9c3e65b3d787f",
-      "author": "Vil du bli millionær",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vil-du-bli-millionr",
-      "posted_relative": "for 6 t siden · Endret",
-      "text": "Du har en artig måte å fremstille en del poenger \"hamtrel\" Veksten i november var stort sett forskyvning fra oktober? Burde vel tilsi at oktober hadde stor nedgang, eller var det flytting fra september som reddet oktober🤔 snitt for to måneder er selvsagt viktig, men generell utvikling er vel så avgjørende. Ser Volvo har fått økte kursmål nå 👌 Vil tro leveranser og oppgjør henger på leveransen, ikke på selve produksjonen, men helt klart, uten produksjon ingen leveranser 🤔 KOA har også ryddet i kredittavtalene slik at KOA ikke lenger fungerer som en bank for sine kunder 👌 En liten nedgang annonsert? Markedet er oppadgående og gammelt byttes til nytt. Kan det være det ses på som forskyvninger omtrent som du nevner for oktober og november, eller er markedet mettet 🤔 Volvos nye fabrikk skaper ikke ny etterspørsel? Det er ikke så at gammel fabrikk og utstyr i hovedsak flyttes til nye lokaler/område. Det gjøres betydelige moderniseringer ved bygging av nye produksjonsanlegg slik at nytt anlegg optimaliseres for nye og moderne endringer mot markedet og for produksjon. Gjetter at dette er under sterke føringer for kundenes ønsker og samhandling av produksjonslinjer. Ikke minst gjetter jeg på at anlegget er bedre organisert opp mot mottak og transport av komponenter til kundene. Er det mulig en rekke kunder har produksjon i samme område?🤔 Ikke minst er produksjonskapasiteten økt betydelig; hvorfor det? Det er ingen tegn til at KOA leverer til Scania i Kina 😮 Er det noen tegn på at de ikke gjør det? Er det ikke så at KOA nylig har oppgradert sine fabrikker og produksjon i Kina? Mener ikke det er lenge siden. Kina er stort og sliter med at produksjon ikke er lagt til og samhandler med kundene, f.eks Scania som er en av deres største kunder 🤔 For meg er det meste av kontrakter i storbilmarkedet automatisk gode nyheter for KOA, men vi har tydelig ulikt syn på nettopp det. Vil tro du fikk negative vibber under melding om endringer i Frankrike ved Q3 og kostnadene som kommer nå i Q4? For et grep de tok der 👏👏 Siden du skriver her og jeg ikke fant noe historikk eller innlegg under KOA fra deg tidligere, antatt jeg du er relativt ny og kun en lyttepost med bakgrunn om din vurdering av KOA  Forøvrig veldig fint du deler tanker her inne og et bra innlegg som sådan, men føler ikke du har forstått utviklingen vi har sett den siste tiden, og hvor vi er på vei; som jeg ser det da 👍",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        9
-      ],
-      "links": [],
-      "char_count": 2400,
-      "has_link": false
-    },
-    {
-      "key": "8894e0e7db1af2e1",
-      "author": "hamtrel",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hamtrel",
-      "posted_relative": "for 17 t siden",
-      "text": "Karer. Slapp av nå. Rekorden på 57 100 lastbilordre i november er i stor grad ordre som ble utsatt i oktober. Snittet for de to månedene er rundt 35 000, som er en normal sesong. KOA får dessuten betalt når lastbilene bygges, ikke når de bestilles, og selskapet har selv varslet en liten nedgang i Nord-Amerika i første halvår 2027. Volvos nye fabrikk i Monterrey flytter produksjon og skaper ikke ny etterspørsel, og det er ingen tegn på at KOA leverer til Scanias lastbil i Kina. Volumoppturen har allerede kommet i Q3 uten at aksjen steg. Det markedet tviler på, er om KOA klarer å gjøre volum om til margin, særlig i Drive Control Systems, der marginen sto stille på 1,9 % selv med økt salg. Resultat som kommer av volum er dessuten syklisk og prises lavere enn resultat fra varige kostnadskutt. Derfor er en god nyhet for Volvo ikke automatisk en god nyhet for KOA-aksjen.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        3
-      ],
-      "links": [],
-      "char_count": 877,
-      "has_link": false
-    },
-    {
-      "key": "0ff1a56080f42af7",
-      "author": "MGM",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mgm",
-      "posted_relative": "for 8 t siden",
-      "text": "Begynner å bli så lite skrevet her inne, at jeg snart savner alle kommentarer fra hauserne. \"To the mooon\"  \"Kursmål på 25kr pr aksje\" \"ikke lenge før vi ser denne under 1kr\" \" Hørte rykter på trikken, KOA skulle bli kjøpt opp av en hemmelig selskap\" \"Har snakket med styre, kommer utbytte på 5 kr aksjen\"  Noen flere å bedre?😅 Vis 1 kommentar til",
+      "key": "780feed15480038b",
+      "author": "Dannebrog",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dannebrog",
+      "posted_relative": "for 1 t siden",
+      "text": "· Caddelly: La oss skille mellom dokumenterte fakta, faglige vurderinger og udokumenterte spekulasjoner. Dokumenterte fakta: * Thor har påvist en feil i beregningsmodellen for utslipp av radon-220. * Ifølge selskapets oppdaterte beregninger ligger strålebelastningen rundt fabrikken fortsatt langt under myndighetene sine grenseverdier. * Thor arbeider med vedlikehold og prosessoptimalisering mens selskapet avventer en revidert myndighetstillatelse. * Thor hentet i september 300 mill. NOK i en kapitalinnhenting som var overtegnet flere ganger. * Selskapet har trukket tilbake sine finansielle forventninger for 2026, men opprettholder sitt langsiktige årlige omsetningsmål på 350 mill. NOK. Analytikervurdering: Selv DNB Carnegies analytiker vurderer at Thor ikke har noe umiddelbart kapitalbehov. Antagelsene i innlegget ditt: * Seks måneders forsinkelse. * Utsettelse av USA-satsingen. * En ny emisjon på 100 mill. NOK. * En emisjonskurs under 3 NOK. * Manglende break-even i 2027. Hvor er likviditetsberegningene, kostnadsestimatene og opplysningene fra selskapet som underbygger disse svært konkrete beløpene, aksjekursene og tidsrammene? Du fremlegger ingen dokumentasjon som underbygger påstandene dine. Uten et saklig beregningsgrunnlag er dette ikke en underbygget analyse, men rent gjetning. La oss holde oss til fakta fremfor å gjøre det verst tenkelige scenarioet til en forventning.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         5,
-        2
+        1
       ],
       "links": [],
-      "char_count": 347,
+      "char_count": 1398,
       "has_link": false
     },
     {
-      "key": "eef8376aac3e45f0",
-      "author": "Backflip360",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/backflip360",
-      "posted_relative": "for 2 t siden",
-      "text": "Det er vel 3 kategorier på forumet. Shortere (Negative), Tradere (Hausere) Langsiktige: Satt seg grundig inn i Aksjen/Regnskapet og leser alle kvartalsrapporter fra 5 år tilbake itid og ønsker å dele faktabasert informasjon og vil ha konstruktive diskusjoner. Glemte Nissene , som jeg gjerne starter en ny tråd uten mål og mening.",
+      "key": "ec67a04cb41f4aad",
+      "author": "caddelly",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/caddelly",
+      "posted_relative": "for 3 t siden",
+      "text": "Jeg tror vi må innse at Thor er priset som om produksjonen løper, og som om usa satsningen går som planlagt. Men alt forskyves nå anslagsvis i 6 mnd. Kostnadene løper, og sannsynligvis først når ramp up funker og er godkjent, vil Thor starte med usa planene. Myndighetene i Usa er strenge og vi kan regne med at de vil sikre prosessen slik som dsa. Dette vil samlet bety at i det øyeblikk thor setter i gang med usa, vil de sannsynligvis trenge tilskudd 100 mill i en ny emisjon, anslagsvis med en aksjekurs på noe under kr 3. Jeg anser at det er lite sannsynlig at ny finansdirektør kjører likviditeten lavt ned, i en industri oppbygging fase. Og thor vil nok ikke nå break even i 2027. Vis 1 kommentar til",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [],
+      "char_count": 707,
+      "has_link": false
+    },
+    {
+      "key": "8656ede0d01cc2bb",
+      "author": "RV78",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rv78",
+      "posted_relative": "for 4 min siden · Endret",
+      "text": "Tror nok at Caddelly får rett i noe av dette, men tror fortsatt det er mer pessimisme enn realisme. At det blir utsatt i X antall måneder før oppstart må vi forvente, men hva betyr egentlig 4-5-6mnd utsettelse i praksis? Jeg håper vi får en ny oppstart mot slutten av februar, altså omkring 3mnd forsinkelse. Nå er det bare såååå viktig at alt gjøres riktig, både for tilliten til ledelsen fra storaksjonærene, styret,  oss bezzservissere og selvsagt DSA.  Det er jo ikke høsten 2027 som er målet, det er betydelig mye lengre frem i tid som sikkert nærmere 5 enn 2år. Jeg er nokså sikker på at om Thor ikke blir kjøpt opp så vil Thor Medical være et kjent og viktig merkenavn i fremtiden.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 688,
+      "has_link": false
+    },
+    {
+      "key": "176e2a45c03acdbd",
+      "author": "GeitPåBadeland",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/geitpabadeland",
+      "posted_relative": "for 2 t siden · Endret",
+      "text": "Kan du dra den kalkylen inn i virkeligheten og vise oss hvordan du kom frem til noe sånt? Gjerne med et lite regnestykke, for akkurat nå minner mcap på Thor mer som om A1 er på powerpoint og ikke i lokaler…",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 206,
+      "has_link": false
+    },
+    {
+      "key": "9727596d8e8f39d5",
+      "author": "RV78",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rv78",
+      "posted_relative": "for 47 min siden",
+      "text": "Lange perioder med ørkenvandringer er direkte skadelig, mister interessen og blir usikker på investeringene. Men Warren Buffet har sagt noe smart om akkurat dette med tålmodighet.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 179,
+      "has_link": false
+    },
+    {
+      "key": "51cc9bbbf248f52d",
+      "author": "RV78",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rv78",
+      "posted_relative": "for 19 min siden",
+      "text": "· Warren Buffett: \"Aksjemarkedet er en innretning for å overføre penger fra de utålmodige til de tålmodige.\"",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 108,
+      "has_link": false
+    },
+    {
+      "key": "90f67718d8224b10",
+      "author": "Korona",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/korona",
+      "posted_relative": "for 9 t siden",
+      "text": "Synes denne kurs returen til ett sted under 3 kr er slitsom.. og tyst fra selskapet Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
         3
       ],
       "links": [],
-      "char_count": 330,
+      "char_count": 103,
+      "has_link": false
+    },
+    {
+      "key": "a3b5d66bf73ac7c6",
+      "author": "opptimist",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/opptimist",
+      "posted_relative": "for 1 t siden",
+      "text": "Kansje bare og selge. Hva mener dere? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 57,
+      "has_link": false
+    }
+  ],
+  "reach-subsea-reach-xosl": [],
+  "salmon-evolution-salme-xosl": [],
+  "prosafe-prs-xosl": [],
+  "skue-sparebank-skue-xosl": [],
+  "kongsberg-automotive-koa-xosl": [
+    {
+      "key": "efab63140d303ef9",
+      "author": "HilduX",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hildux",
+      "posted_relative": "for 1 t siden",
+      "text": "To the moon 🚀🚀🚀🚀 Står i 3 kroner innen julaften GARANTERT!!!!!! Bare å laste opp💸💸💰💰💰💰 Hjalp det litt😂????",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 106,
       "has_link": false
     }
   ]
