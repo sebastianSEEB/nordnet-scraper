@@ -1,9 +1,56 @@
 {
   "slug": "storebrand-stb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/storebrand-stb-xosl",
-  "scraped_at": "2026-12-09T07:24:09.804144+00:00",
+  "scraped_at": "2026-12-09T21:47:00.875417+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "2dc0d5f41bbdb59a",
+      "author": "XAU",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/xau",
+      "posted_relative": "for 3 t siden",
+      "text": "· Tid i markedet slår å prøve å time markedet",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 45,
+      "has_link": false
+    },
+    {
+      "key": "510ceceeb4d1af52",
+      "author": "Aksje_elgen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aksje_elgen",
+      "posted_relative": "for 8 t siden",
+      "text": "Fint tidspunkt å kjøpe?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        1
+      ],
+      "links": [],
+      "char_count": 23,
+      "has_link": false
+    },
+    {
+      "key": "3d9ddaaba51c2744",
+      "author": "mini_85",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mini_85",
+      "posted_relative": "for 9 t siden",
+      "text": "Fin inngang nå",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 14,
+      "has_link": false
+    }
+  ]
 }

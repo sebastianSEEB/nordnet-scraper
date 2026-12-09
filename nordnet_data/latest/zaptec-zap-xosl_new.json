@@ -1,9 +1,39 @@
 {
   "slug": "zaptec-zap-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/zaptec-zap-xosl",
-  "scraped_at": "2026-12-09T07:20:17.247376+00:00",
+  "scraped_at": "2026-12-09T21:42:56.416342+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "ddfdbb3631b46a29",
+      "author": "FrodeH",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/frodeh",
+      "posted_relative": "for 5 t siden",
+      "text": "Zaptec oppgraderer Zaptec Pro – klargjør for nye betalingsløsninger Zaptec lanserte 8. desember en oppdatert versjon av Zaptec Pro med større displayvindu. Den nye modellen erstatter tidligere Pro MID og Pro M&E, og er allerede under levering. Det mest interessante er at displayet er klargjort for fremtidige funksjoner som QR-kodebetaling og visning av ladepriser. QR-betaling er foreløpig ikke aktivert, men åpner på sikt for nye kommersielle muligheter og potensielt økte inntekter per ladepunkt. Min vurdering: Ikke noen stor kursdriver isolert sett, men et interessant produktgrep som kan styrke Zaptecs posisjon innen borettslag, næringsbygg og større parkeringsanlegg. Det blir spennende å se om selskapet etter hvert klarer å utvikle dette til nye løpende inntekter.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        1
+      ],
+      "links": [],
+      "char_count": 775,
+      "has_link": false
+    },
+    {
+      "key": "0384c371d07a524f",
+      "author": "Koemmern",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/koemmern",
+      "posted_relative": "for 5 t siden",
+      "text": "Min vurdering:",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 14,
+      "has_link": false
+    }
+  ]
 }

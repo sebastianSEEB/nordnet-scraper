@@ -1,9 +1,49 @@
 {
   "slug": "pareto-bank-parb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/pareto-bank-parb-xosl",
-  "scraped_at": "2026-12-09T07:24:53.993541+00:00",
+  "scraped_at": "2026-12-09T21:47:46.397808+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "4576c1cb58bd2ba4",
+      "author": "N00bish",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/n00bish",
+      "posted_relative": null,
+      "text": "5. des. Antydninger til at vi snur her nå. Close over 48.2 så kan man kanskje tenke på veien opp igjen",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 102,
+      "has_link": false
+    },
+    {
+      "key": "b543dda564a8d5e6",
+      "author": "Feskarna",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/feskarna",
+      "posted_relative": "for 13 t siden",
+      "text": "Ja, bryter den opp nå så ser ting veldig bra ut 😊",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 49,
+      "has_link": false
+    },
+    {
+      "key": "704006e7b9ae1d57",
+      "author": "Leroen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/leroen",
+      "posted_relative": null,
+      "text": "5. des. Jeg har kjøpt mer nå på 48kr",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 36,
+      "has_link": false
+    }
+  ]
 }

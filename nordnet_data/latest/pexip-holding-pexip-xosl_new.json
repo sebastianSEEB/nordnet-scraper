@@ -1,23 +1,27 @@
 {
   "slug": "pexip-holding-pexip-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/pexip-holding-pexip-xosl",
-  "scraped_at": "2026-12-09T07:22:06.859035+00:00",
+  "scraped_at": "2026-12-09T21:44:53.648097+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
+  "total_posts_on_page": 8,
   "new_posts_count": 1,
   "posts": [
     {
-      "key": "1cb53637a0747fcc",
-      "author": "gstandre1997",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gstandre1997",
-      "posted_relative": "for 21 min siden",
-      "text": "La du fra deg 100% av det du hadde?",
+      "key": "63dd7483f14fcec1",
+      "author": "obelkanon",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/obelkanon",
+      "posted_relative": "for 4 t siden",
+      "text": "– Vi har et mål om rundt 20 prosent årlig avkastning på Pexip de neste fem årene. Vi tror den kraftige veksten vil fortsette, og at selskapet kan bli priset høyere enn i dag, samtidig som inntjeningen vokser, sier Gravdal. https://www.dn.no/teknologi/cybersikkerhet/privatokonomi/sverre-bjerkeli/slik-tjener-investorene-pa-datainnbruddsbolgen/2-1-2078076",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 35,
-      "has_link": false
+      "engagement_numbers": [
+        4
+      ],
+      "links": [
+        "https://www.dn.no/teknologi/cybersikkerhet/privatokonomi/sverre-bjerkeli/slik-tjener-investorene-pa-datainnbruddsbolgen/2-1-2078076"
+      ],
+      "char_count": 354,
+      "has_link": true
     }
   ]
 }

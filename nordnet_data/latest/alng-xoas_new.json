@@ -1,9 +1,40 @@
 {
   "slug": "alng-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/alng-xoas",
-  "scraped_at": "2026-12-09T07:18:58.354010+00:00",
+  "scraped_at": "2026-12-09T21:41:31.637796+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "2e0455d294332a2f",
+      "author": "acpeters",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/acpeters",
+      "posted_relative": "for 11 t siden",
+      "text": "Ikke helt stille som graven, kursen er holdt oppe gjennom omsetning av 13 aksjer over to timer i dag.  Dukat AS derimot har større tro på tradingen med økning av porteføljen på 25.000 aksjer.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 191,
+      "has_link": false
+    },
+    {
+      "key": "77a8eb63c75038ca",
+      "author": "obifan",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/obifan",
+      "posted_relative": null,
+      "text": "4. des. Stille som graven her, og nesten ikke handel. er det noen som har noe info på andre plattformer? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        11
+      ],
+      "links": [],
+      "char_count": 124,
+      "has_link": false
+    }
+  ]
 }

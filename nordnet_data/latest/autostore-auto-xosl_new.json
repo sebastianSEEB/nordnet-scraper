@@ -1,27 +1,69 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-09T07:22:18.307287+00:00",
+  "scraped_at": "2026-12-09T21:45:05.438295+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 1,
+  "total_posts_on_page": 8,
+  "new_posts_count": 4,
   "posts": [
     {
-      "key": "48439de19954532a",
-      "author": "Solbakk",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/solbakk",
-      "posted_relative": "for 28 min siden",
-      "text": "Da passerer Autostore 400 anlegg i Nord Amerika. 300 ble passert i 2025, så de siste 100 har kommet på 18 måneder. https://finance.yahoo.com/technology/articles/autostore-reaches-400-milestone-north-200000131.html",
+      "key": "4b9d283d66ab4963",
+      "author": "ovel82",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ovel82",
+      "posted_relative": "for 11 t siden",
+      "text": "https://www.youtube.com/watch?v=QcD7h7ZnzNI Denne var interessant. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        2
+      ],
+      "links": [
+        "https://www.youtube.com/watch?v=QcD7h7ZnzNI"
+      ],
+      "char_count": 86,
+      "has_link": true
+    },
+    {
+      "key": "a36f5379a14ce572",
+      "author": "Co666",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/co666",
+      "posted_relative": "for 8 t siden",
+      "text": "Her var det mye interessante ting. Nord-Amerika 400 lokasjoner – over 100 nye på 18 måneder Global installert base Over 2 000 systemer og 100 000 roboter Standardisering Samme komponenter til forskjellige løsninger Arealeffektivitet Opptil fire ganger så mye varebeholdning Sentrumsnære varelagre Utnyttelse av eksisterende bygninger Butikkautomatisering Dagligvare, elektronikk og Best Buy som eksempel Programvareplattform Potensial for nye og gjentakende inntekter Autonome lagersystemer Videre teknologisk utvikling de neste fem årene AutoStore kan potensielt bruke AI til å skape målbare økonomiske besparelser hos kundene: - Forutse hvilke varer som snart blir etterspurt. - Optimalisere plasseringen av varer i lageret. - Forutse vedlikeholdsbehov på robotene. - Redusere energiforbruket. - Tilpasse kapasiteten etter forventet ordreinngang. - Optimalisere vareflyten mellom butikker og sentrallagre.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         3
       ],
-      "links": [
-        "https://finance.yahoo.com/technology/articles/autostore-reaches-400-milestone-north-200000131.html"
-      ],
-      "char_count": 213,
-      "has_link": true
+      "links": [],
+      "char_count": 907,
+      "has_link": false
+    },
+    {
+      "key": "d9fc0b985d7940ae",
+      "author": "Labbetuss360",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/labbetuss360",
+      "posted_relative": "for 11 t siden",
+      "text": "Blokksalg er noe drit! Regner med de hadde skrevet i børsmeldingen om de var ferdig solgt 🤔 så jeg regner med det kommer en børsmelding med mer salg i morgen tidlig eller fredag. Men med over 800 millioner aksjer så kan dette presse kursen i ett par år dessverre…",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 263,
+      "has_link": false
+    },
+    {
+      "key": "353df0aa1bf71c41",
+      "author": "Det kan alltid bli verre",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/det-kan-alltid-bli-verre",
+      "posted_relative": "for 11 t siden",
+      "text": "Nå er vel Tigeren på andre siden satt i bånd etter mellomvalget. Tenker det reduserer risikoen for diverse tollsjokk, alle bransjer",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 131,
+      "has_link": false
     }
   ]
 }

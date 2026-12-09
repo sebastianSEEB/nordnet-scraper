@@ -1,9 +1,41 @@
 {
   "slug": "tgs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/tgs-xosl",
-  "scraped_at": "2026-12-09T07:22:30.675328+00:00",
+  "scraped_at": "2026-12-09T21:45:17.904337+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "846efbbec21e3c84",
+      "author": "@OnklSkrue",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/onklskrue",
+      "posted_relative": null,
+      "text": "- Men uansett Autostore er også en veldig god aksje. Jeg holder begge. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        13,
+        4
+      ],
+      "links": [],
+      "char_count": 90,
+      "has_link": false
+    },
+    {
+      "key": "27fc461fd2bf5527",
+      "author": "Superinnvest1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/superinnvest1",
+      "posted_relative": "for 1 t siden",
+      "text": "Kan ikke stemme, den skulle jo til 300 neste år og 200 i år",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 59,
+      "has_link": false
+    }
+  ]
 }
