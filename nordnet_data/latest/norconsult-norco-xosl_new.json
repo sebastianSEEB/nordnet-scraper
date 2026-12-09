@@ -1,9 +1,41 @@
 {
   "slug": "norconsult-norco-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norconsult-norco-xosl",
-  "scraped_at": "2026-12-08T22:48:15.701480+00:00",
+  "scraped_at": "2026-12-09T07:21:14.705215+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "f62d5adb6916c619",
+      "author": "DividendDynasty",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dividenddynasty",
+      "posted_relative": "for 19 t siden",
+      "text": "https://www.bygg.no/kunstig-intelligens-multiconsult-norconsult/radgiverkjempene-satser-pa-egne-ki-plattformer/2980526 Rådgiverkjempene satser på egne KI-plattformer Norconsult har utviklet egne KI-verktøy som nå tas i bruk på kundeprosjekter.  – Vi ser på kunstig intelligens som et viktig teknologiskifte, sier konsernsjef Egil Hogna. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        4
+      ],
+      "links": [
+        "https://www.bygg.no/kunstig-intelligens-multiconsult-norconsult/radgiverkjempene-satser-pa-egne-ki-plattformer/2980526"
+      ],
+      "char_count": 356,
+      "has_link": true
+    },
+    {
+      "key": "cf4483f3972d1f1f",
+      "author": "@DividendDynasty",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dividenddynasty",
+      "posted_relative": null,
+      "text": "Resultater er selvsagt viktig. Men både NORCO og MULTI har blitt solgt kraftig ned pga KI-frykt det siste året. Vi må jo anta at begge selskapene er på børs for å nå andre investorer enn egne ansatte og bransjefolk. Investorer og analytikere har ikke filla peiling på kjernevirksomheten innen prosjektering og rådgivning og har NULL forutsetninger for å vurdere trusler og muligheter knyttet til KI. Men de er gode på frykt og å tenke det verste. For å kompensere og korrigere disse effektene, er det viktig at MULTI og NORCO sine IR- og informasjonsavdelinger er aktive med å få slik informasjon som dette ut i finanspressen og ikke bare i bygg.no.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 649,
+      "has_link": false
+    }
+  ]
 }

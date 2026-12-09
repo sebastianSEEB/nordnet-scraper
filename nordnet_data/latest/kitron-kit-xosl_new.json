@@ -1,9 +1,40 @@
 {
   "slug": "kitron-kit-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kitron-kit-xosl",
-  "scraped_at": "2026-12-08T22:47:21.622436+00:00",
+  "scraped_at": "2026-12-09T07:20:20.902544+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "b6ebb2714954d298",
+      "author": "Edorf75",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/edorf75",
+      "posted_relative": "for 12 min siden",
+      "text": "Danske bank inn og senker kursmålet til 103, fra 105(?), men gjentar kjøp… Løp og kjøp der altså…",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 97,
+      "has_link": false
+    },
+    {
+      "key": "a11e01de6d6fee3e",
+      "author": "Marie..342",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/marie342",
+      "posted_relative": "for 10 min siden",
+      "text": "Jeg gav 87,60, nå står det plutselig at jeg ha 91,20.  Hva betyr dette? Det har endret seg?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 91,
+      "has_link": false
+    }
+  ]
 }

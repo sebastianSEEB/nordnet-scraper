@@ -1,24 +1,53 @@
 {
   "slug": "hunter-group-hunt-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/hunter-group-hunt-xoas",
-  "scraped_at": "2026-12-08T22:50:26.298768+00:00",
+  "scraped_at": "2026-12-09T07:23:23.431666+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "94bc3f90b98204e1",
-      "author": "Marbella1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/marbella1",
-      "posted_relative": "for 2 t siden",
-      "text": "Ledelsen har godt ut gang på gang og sagt de har en vanntett sak mot Mercuria .  Jeg hadde ikke vært aksjonær i Hunter hvis jeg ikke hadde stolt på ledelse/ styre",
+      "key": "7061cc2ce3fb5900",
+      "author": "Stianjo96",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stianjo96",
+      "posted_relative": "for 37 min siden",
+      "text": "Ser de holder igjen en større sum nå % messing Tipper det er for at når de forhandler om pengene så håper de at de kan spare seg for store summer istedenfor å dra dette ut i rettssak  Håper hunter går heleveien og ikke tar noen deal med disse folka",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        1
+        1,
+        2
       ],
       "links": [],
-      "char_count": 162,
+      "char_count": 248,
+      "has_link": false
+    },
+    {
+      "key": "84184ebed4577aa6",
+      "author": "phor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/phor",
+      "posted_relative": "for 38 min siden",
+      "text": "Hunter rapporterte 69,08 mill. dollar i netto TC-inntjening for november. Mercuria holdt tilbake 23,36 mill., så etter underbetalingen blir nettooppgjøret 45,72 mill. dollar. Oktober og november ga samlet 152 mill. i netto TC-inntjening.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 237,
+      "has_link": false
+    },
+    {
+      "key": "acceefd1271087ec",
+      "author": "phor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/phor",
+      "posted_relative": "for 25 min siden",
+      "text": "Jeg mener Mercuria tar utgangspunkt i TD34 når de betaler. Den har falt langt mer enn TD3C, som fortsatt holder seg høyt.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 121,
       "has_link": false
     }
   ]

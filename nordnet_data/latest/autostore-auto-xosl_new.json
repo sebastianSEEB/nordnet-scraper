@@ -1,9 +1,27 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-08T22:49:20.080682+00:00",
+  "scraped_at": "2026-12-09T07:22:18.307287+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "48439de19954532a",
+      "author": "Solbakk",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/solbakk",
+      "posted_relative": "for 28 min siden",
+      "text": "Da passerer Autostore 400 anlegg i Nord Amerika. 300 ble passert i 2025, så de siste 100 har kommet på 18 måneder. https://finance.yahoo.com/technology/articles/autostore-reaches-400-milestone-north-200000131.html",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [
+        "https://finance.yahoo.com/technology/articles/autostore-reaches-400-milestone-north-200000131.html"
+      ],
+      "char_count": 213,
+      "has_link": true
+    }
+  ]
 }
