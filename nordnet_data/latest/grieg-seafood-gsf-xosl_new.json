@@ -1,22 +1,39 @@
 {
   "slug": "grieg-seafood-gsf-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/grieg-seafood-gsf-xosl",
-  "scraped_at": "2026-12-09T22:57:37.201864+00:00",
+  "scraped_at": "2026-12-10T11:00:31.018441+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 1,
+  "total_posts_on_page": 7,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "f92aa0f9efb77cca",
-      "author": "vetikke4",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vetikke4",
+      "key": "960f5fc94434ace9",
+      "author": "Fravest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fravest",
       "posted_relative": "for 1 t siden",
-      "text": "Kan noen si hvorfor dere kjøper Grieg og ikke Lerøy?",
+      "text": "Sikkert lurt å ha litt i både Grieg og Lerøy hvis man tenker at neste årene blir bra mht. lakseprisene. Personlig foretrekker jeg Austevoll fremfor Lerøy. (Da får du en stor del av Lerøy med rabatt)",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        2
+      ],
       "links": [],
-      "char_count": 52,
+      "char_count": 198,
+      "has_link": false
+    },
+    {
+      "key": "9360d9dcc661949a",
+      "author": "vetikke4",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vetikke4",
+      "posted_relative": "for 13 t siden",
+      "text": "Kan noen si hvorfor dere kjøper Grieg og ikke Lerøy? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 72,
       "has_link": false
     }
   ]

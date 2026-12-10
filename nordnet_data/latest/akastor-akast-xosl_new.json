@@ -1,9 +1,54 @@
 {
   "slug": "akastor-akast-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/akastor-akast-xosl",
-  "scraped_at": "2026-12-09T22:58:45.916859+00:00",
+  "scraped_at": "2026-12-10T11:01:40.333651+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "c548aab05484aca5",
+      "author": "EspAsk",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/espask",
+      "posted_relative": "for 2 t siden",
+      "text": "Overskuddet der vil nok bli fordelt pr aksjer ja, men denne transaksjonen kan ta måneder, kanskje opp mot et år. Tror nok jeg har vært ut og inn flere ganger før det. Det å være inne «long» er nok absolutt mest fornuftig, men du så kjedelig.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 241,
+      "has_link": false
+    },
+    {
+      "key": "e795a526272d6b89",
+      "author": "Luring4",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/luring4",
+      "posted_relative": "for 19 t siden",
+      "text": "Kommer cashen fra salget av NES til å komme som extra utbytte tror dere? 💵💵💵 Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        2
+      ],
+      "links": [],
+      "char_count": 96,
+      "has_link": false
+    },
+    {
+      "key": "3eebd0fab7ecaed5",
+      "author": "Hjørnet",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hjrnet",
+      "posted_relative": "for 1 t siden",
+      "text": "HMH opp 41 cent igår, dvs 24 øre på Akastorkursen",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 49,
+      "has_link": false
+    }
+  ]
 }

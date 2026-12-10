@@ -1,9 +1,27 @@
 {
   "slug": "zaptec-zap-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/zaptec-zap-xosl",
-  "scraped_at": "2026-12-09T22:55:51.739756+00:00",
+  "scraped_at": "2026-12-10T10:58:41.779437+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "c1d9b516cc1a9e7e",
+      "author": "Trekkern",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trekkern",
+      "posted_relative": "for 1 t siden",
+      "text": "https://www.finansavisen.no/motor/2026/12/10/8402320/puster-norge-i-nakken-danmark-suser-til-ny-elbilrekord",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        10
+      ],
+      "links": [
+        "https://www.finansavisen.no/motor/2026/12/10/8402320/puster-norge-i-nakken-danmark-suser-til-ny-elbilrekord"
+      ],
+      "char_count": 107,
+      "has_link": true
+    }
+  ]
 }

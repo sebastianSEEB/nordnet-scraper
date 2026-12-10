@@ -1,9 +1,54 @@
 {
   "slug": "salmon-evolution-salme-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/salmon-evolution-salme-xosl",
-  "scraped_at": "2026-12-09T23:01:30.503139+00:00",
+  "scraped_at": "2026-12-10T11:04:29.494627+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "989a493b80ff7f04",
+      "author": "odinhest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/odinhest",
+      "posted_relative": "for 2 t siden",
+      "text": "· https://www.borskollen.se/nyheter/27/topplistan-20-aktier-med-stor-uppsida-och-10-med-stor-nedsida-1796828700",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        1
+      ],
+      "links": [
+        "https://www.borskollen.se/nyheter/27/topplistan-20-aktier-med-stor-uppsida-och-10-med-stor-nedsida-1796828700"
+      ],
+      "char_count": 111,
+      "has_link": true
+    },
+    {
+      "key": "ab89bdfb7d12591f",
+      "author": "Kjernekar",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kjernekar",
+      "posted_relative": "for 3 t siden",
+      "text": "Kort fortalt: en drittaksje. Hold deg unna. Skulle gjort hjemmeleksa før jeg kjøpte…. Heldigvis slo jeg ikke på stortromma.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 123,
+      "has_link": false
+    },
+    {
+      "key": "d992cad40b64266e",
+      "author": "Myntkast",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/myntkast",
+      "posted_relative": "for 2 t siden",
+      "text": "Den virkelige oppsiden er mye høyere, men vi tar alle positive omtaler med stor entusiasme 😀",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 92,
+      "has_link": false
+    }
+  ]
 }

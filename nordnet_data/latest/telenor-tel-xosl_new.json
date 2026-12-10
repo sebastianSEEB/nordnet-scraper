@@ -1,9 +1,23 @@
 {
   "slug": "telenor-tel-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/telenor-tel-xosl",
-  "scraped_at": "2026-12-09T22:59:20.943171+00:00",
+  "scraped_at": "2026-12-10T11:02:16.188787+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "3e8acd58e78d7ec2",
+      "author": "Supra2jzgte",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/supra2jzgte",
+      "posted_relative": "for 9 min siden",
+      "text": "Ikke si det helt sikkert, Forsvaret, Politiet, PST og Nasjonal sikkerhetsmyndighet. Har har inngått en rammeavtale for satellittkommunikasjon med selskapet Marlink til en verdi av inntil 450 millioner kroner, hvor det stilles krav om tilgang til Elon Musks Starlink",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 265,
+      "has_link": false
+    }
+  ]
 }

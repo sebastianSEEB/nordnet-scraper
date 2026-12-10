@@ -1,9 +1,40 @@
 {
   "slug": "sentia-sntia-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sentia-sntia-xosl",
-  "scraped_at": "2026-12-09T23:00:02.433291+00:00",
+  "scraped_at": "2026-12-10T11:02:58.321456+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "b4aff7d44e288492",
+      "author": "Pengesluk 2.0",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pengesluk-20",
+      "posted_relative": "for 4 t siden",
+      "text": "Bør vi være bekymret for at Nscale ikke betaler for seg i Narvik? https://e24.no/boers-og-finans/i/yzRA42/nscale-stanser-arbeid-paa-gigantisk-datasenter-i-usa?utm_source=iosapp&utm_medium=share Vet det finnes klausuler i kontraktene, men det kan jo trekke ut… Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [
+        "https://e24.no/boers-og-finans/i/yzRA42/nscale-stanser-arbeid-paa-gigantisk-datasenter-i-usa?utm_source=iosapp&utm_medium=share"
+      ],
+      "char_count": 279,
+      "has_link": true
+    },
+    {
+      "key": "7b27c927337fc24b",
+      "author": "Chargestream",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/chargestream",
+      "posted_relative": "for 1 t siden",
+      "text": "Nei.... er det korte svaret.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 28,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,52 @@
 {
   "slug": "kongsberg-maritime-kmar-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-maritime-kmar-xosl",
-  "scraped_at": "2026-12-09T22:58:01.102646+00:00",
+  "scraped_at": "2026-12-10T11:00:54.314469+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "188c1b09b9871559",
+      "author": "TexasTS",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/texasts",
+      "posted_relative": "for 2 t siden",
+      "text": "Hvis 64 brytes nå går det fort videre tror jeg.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 47,
+      "has_link": false
+    },
+    {
+      "key": "5cde91f670fce860",
+      "author": "Forvalter.M",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/forvalterm",
+      "posted_relative": "for 1 t siden",
+      "text": "Var oppe i 63,8 i går.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 22,
+      "has_link": false
+    },
+    {
+      "key": "9cdebd9d55854338",
+      "author": "Enzomaresca",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/enzomaresca",
+      "posted_relative": "for 2 t siden",
+      "text": "Og den fortsetter!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [],
+      "char_count": 18,
+      "has_link": false
+    }
+  ]
 }

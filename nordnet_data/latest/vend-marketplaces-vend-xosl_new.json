@@ -1,9 +1,41 @@
 {
   "slug": "vend-marketplaces-vend-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/vend-marketplaces-vend-xosl",
-  "scraped_at": "2026-12-09T22:55:48.039956+00:00",
+  "scraped_at": "2026-12-10T10:58:37.569712+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "06948e2b1976db4d",
+      "author": "Sonex",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sonex",
+      "posted_relative": "for 18 t siden · Endret",
+      "text": "Det går riktig vei med svenske Blocket og bilsalg. Antall biler annonsert øker jevnt og trutt etter fallet ved omlegging til Finn-grensesnittet for ca ett år siden. Mye motstand den gangen, men nå ser det ut som svenskene har begynt å venne seg til Finn utseende og kommer tilbake. Se grafen under.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        3
+      ],
+      "links": [],
+      "char_count": 298,
+      "has_link": false
+    },
+    {
+      "key": "33b1fe78f4762fb0",
+      "author": "benjakupo",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/benjakupo",
+      "posted_relative": "for 2 t siden",
+      "text": "Jeg har kodet claude til å innhente alle nye annonser (siste 24 timer) hver dag på tvers av alle plattformer og vertikaler. Og blocket har vært god .",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 149,
+      "has_link": false
+    }
+  ]
 }

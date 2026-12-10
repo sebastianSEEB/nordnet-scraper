@@ -1,9 +1,51 @@
 {
   "slug": "norsk-hydro-nhy-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norsk-hydro-nhy-xosl",
-  "scraped_at": "2026-12-09T22:59:24.744287+00:00",
+  "scraped_at": "2026-12-10T11:02:20.277517+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "d974deb5b2f922bd",
+      "author": "Rekefrans",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rekefrans",
+      "posted_relative": "for 31 min siden",
+      "text": "Jeg venter til den går opp til 71kr med godt volum (brutt forrige topp) som du ser på stjernene mine er jeg pro så d er ett hot tips. Men ser jo teknisk og fundamentalt spennende ut etter min mening. 😌",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 201,
+      "has_link": false
+    },
+    {
+      "key": "b7964c6967ed6be3",
+      "author": "Erion Ponosheci",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/erion-ponosheci",
+      "posted_relative": "for 1 t siden",
+      "text": "Synes at det er en veldig urealistisk påstand at NHY skal falle ned til 54kr Hva tenker dere om det?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 100,
+      "has_link": false
+    },
+    {
+      "key": "721ba66fefe09c65",
+      "author": "Cronic",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cronic",
+      "posted_relative": "for 2 t siden",
+      "text": "Nasdaq futures er kraftig ned i dag igjen.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 42,
+      "has_link": false
+    }
+  ]
 }

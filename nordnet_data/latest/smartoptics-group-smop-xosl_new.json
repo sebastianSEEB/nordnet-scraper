@@ -1,9 +1,41 @@
 {
   "slug": "smartoptics-group-smop-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/smartoptics-group-smop-xosl",
-  "scraped_at": "2026-12-09T23:00:35.271143+00:00",
+  "scraped_at": "2026-12-10T11:03:33.224663+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "8a9740b55193f835",
+      "author": "Valderama64",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/valderama64",
+      "posted_relative": "for 4 t siden",
+      "text": "https://www.finansavisen.no/finans/2026/12/10/8401616/denne-aksjen-ville-kongslie-eid-de-neste-tre-arene-renters-rente-der-altsa",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [
+        "https://www.finansavisen.no/finans/2026/12/10/8401616/denne-aksjen-ville-kongslie-eid-de-neste-tre-arene-renters-rente-der-altsa"
+      ],
+      "char_count": 128,
+      "has_link": true
+    },
+    {
+      "key": "44dd3bad48ae75b4",
+      "author": "Johnny4Cash",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/johnny4cash",
+      "posted_relative": "for 3 t siden",
+      "text": "Noe fornuftig de sier om smartoptics eller er det mye synsing?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 62,
+      "has_link": false
+    }
+  ]
 }

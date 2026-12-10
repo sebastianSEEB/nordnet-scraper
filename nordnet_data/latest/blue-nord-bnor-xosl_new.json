@@ -1,9 +1,23 @@
 {
   "slug": "blue-nord-bnor-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/blue-nord-bnor-xosl",
-  "scraped_at": "2026-12-09T22:55:33.162778+00:00",
+  "scraped_at": "2026-12-10T10:58:21.632296+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "d6146a5994c92666",
+      "author": "tzen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tzen",
+      "posted_relative": "for 1 t siden",
+      "text": "Ikke fått med deg at MDG og SV ønsker at vi slutter med både parafin, olje, gass og ved? Skal bare fyre med strøm...",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 116,
+      "has_link": false
+    }
+  ]
 }

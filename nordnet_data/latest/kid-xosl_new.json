@@ -1,9 +1,23 @@
 {
   "slug": "kid-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kid-xosl",
-  "scraped_at": "2026-12-09T22:58:42.272455+00:00",
+  "scraped_at": "2026-12-10T11:01:36.304457+00:00",
   "first_run": false,
   "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "4cb3b5a6570b95ee",
+      "author": "Aloso",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aloso",
+      "posted_relative": "for 2 t siden",
+      "text": "Nordea oppjusterer kursmålet på Kid til 170 kroner fra 155 kroner og gjentar kjøpsanbefalingen på aksjen, ifølge en analyse torsdag.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 132,
+      "has_link": false
+    }
+  ]
 }

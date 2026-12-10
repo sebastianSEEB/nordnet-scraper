@@ -1,9 +1,100 @@
 {
   "slug": "kongsberg-gruppen-kog-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-gruppen-kog-xosl",
-  "scraped_at": "2026-12-09T22:59:13.000511+00:00",
+  "scraped_at": "2026-12-10T11:02:07.855519+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 6,
+  "posts": [
+    {
+      "key": "53b383391c42d4fb",
+      "author": "Tikamp",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tikamp",
+      "posted_relative": "for 2 t siden",
+      "text": "https://www.finansavisen.no/politikk/2026/12/09/8402234/deutsche-bank-fred-i-ukraina-naermere-enn-antatt",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        5
+      ],
+      "links": [
+        "https://www.finansavisen.no/politikk/2026/12/09/8402234/deutsche-bank-fred-i-ukraina-naermere-enn-antatt"
+      ],
+      "char_count": 104,
+      "has_link": true
+    },
+    {
+      "key": "605742568885d43b",
+      "author": "strugen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/strugen",
+      "posted_relative": "for 1 t siden",
+      "text": "Vi får alle håpe at krigene tar slutt. En dag vil de også gjøre det. Men historien har lært oss at det i etterkant av Russland-Ukraina krigen så skal alle land ruste opp. Forsvarsmateriell og våpen lagre skal bygges. Europa skal bli mer uavhengig fra USAs hjelp. Men når det er sagt er nokk et 6-12 års perspektiv alt for langt i mine øyne",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 339,
+      "has_link": false
+    },
+    {
+      "key": "2e15e8409eb2b190",
+      "author": "Gullfisk_1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gullfisk_1",
+      "posted_relative": "for 13 min siden",
+      "text": "Går selv ut av forsvar for en periode før det vurderes på nytt. I mellomtiden dippen i Yara og Cosh som for meg virker interessant",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 130,
+      "has_link": false
+    },
+    {
+      "key": "3e0ca1e805960b47",
+      "author": "Stuby666",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stuby666",
+      "posted_relative": "for 2 t siden",
+      "text": "Passerer vi 400 i dag tro?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        13,
+        5
+      ],
+      "links": [],
+      "char_count": 26,
+      "has_link": false
+    },
+    {
+      "key": "e2234cfe683b4d7d",
+      "author": "Anchovy",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/anchovy",
+      "posted_relative": "for 2 t siden",
+      "text": "Kongen på haugen",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        8
+      ],
+      "links": [],
+      "char_count": 16,
+      "has_link": false
+    },
+    {
+      "key": "f735ea8fd43f0ad0",
+      "author": "Gatornor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gatornor",
+      "posted_relative": "for 1 t siden",
+      "text": "absolutt",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 8,
+      "has_link": false
+    }
+  ]
 }
