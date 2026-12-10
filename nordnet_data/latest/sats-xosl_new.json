@@ -1,9 +1,39 @@
 {
   "slug": "sats-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sats-xosl",
-  "scraped_at": "2026-12-10T11:01:13.988112+00:00",
+  "scraped_at": "2026-12-10T23:35:02.553063+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "181bdde5209fe236",
+      "author": "JoKrSt",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jokrst",
+      "posted_relative": "for 3 døgn siden",
+      "text": "Det lukter ny all time High og første gang over NOK 50,- eller?? 😀 Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        4
+      ],
+      "links": [],
+      "char_count": 86,
+      "has_link": false
+    },
+    {
+      "key": "876ff5d7528e4eba",
+      "author": "Murrinho",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/murrinho",
+      "posted_relative": "for 8 t siden",
+      "text": "Mye bedre at de får kjøpt flere aksjer for sine 300 mill",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 56,
+      "has_link": false
+    }
+  ]
 }

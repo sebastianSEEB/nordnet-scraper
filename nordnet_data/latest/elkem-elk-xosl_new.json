@@ -1,9 +1,41 @@
 {
   "slug": "elkem-elk-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/elkem-elk-xosl",
-  "scraped_at": "2026-12-10T10:59:18.273259+00:00",
+  "scraped_at": "2026-12-10T23:33:05.025087+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "400149fbf8e8f097",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": "for 1 døgn siden",
+      "text": "Regner med at ELK kanskje vil gå opp et par kroner ila vinteren i takt med økte silisiumspriser. Om det blir utbytte i 2027 vitres ikke. Hadde vært kjekt for oss tålmodige aksjonærer. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4,
+        2
+      ],
+      "links": [],
+      "char_count": 203,
+      "has_link": false
+    },
+    {
+      "key": "784d546c95d4d1d2",
+      "author": "Karmakoma",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/karmakoma",
+      "posted_relative": "for 8 t siden",
+      "text": "Jøss.. det ble minus i dag.. den så jeg ikke komme…",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 51,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,38 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-10T11:00:46.526895+00:00",
+  "scraped_at": "2026-12-10T23:34:34.788684+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "a7a9c832752e7433",
+      "author": "MEL98",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mel98",
+      "posted_relative": "for 5 t siden",
+      "text": "Er det dumt å kjøpe denne aksjen nå? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 56,
+      "has_link": false
+    },
+    {
+      "key": "5d0c2fdf3c4e9825",
+      "author": "Rullestolmannen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rullestolmannen",
+      "posted_relative": "for 4 t siden",
+      "text": "Nei",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 3,
+      "has_link": false
+    }
+  ]
 }

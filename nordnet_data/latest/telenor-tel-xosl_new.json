@@ -1,22 +1,40 @@
 {
   "slug": "telenor-tel-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/telenor-tel-xosl",
-  "scraped_at": "2026-12-10T11:02:16.188787+00:00",
+  "scraped_at": "2026-12-10T23:36:04.549386+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 1,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "3e8acd58e78d7ec2",
+      "key": "0af6ec47f7d4d442",
       "author": "Supra2jzgte",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/supra2jzgte",
-      "posted_relative": "for 9 min siden",
-      "text": "Ikke si det helt sikkert, Forsvaret, Politiet, PST og Nasjonal sikkerhetsmyndighet. Har har inngått en rammeavtale for satellittkommunikasjon med selskapet Marlink til en verdi av inntil 450 millioner kroner, hvor det stilles krav om tilgang til Elon Musks Starlink",
+      "posted_relative": "for 9 t siden",
+      "text": "https://www.aftenposten.no/norge/politikk/i/n980aL/starlink-avtale-for-forsvaret-politi-og-sikkerhetstjenester-verdt-450-millioner-sv-kaller-inn-forsvarsministeren-til-stortinget",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
+      "links": [
+        "https://www.aftenposten.no/norge/politikk/i/n980aL/starlink-avtale-for-forsvaret-politi-og-sikkerhetstjenester-verdt-450-millioner-sv-kaller-inn-forsvarsministeren-til-stortinget"
+      ],
+      "char_count": 178,
+      "has_link": true
+    },
+    {
+      "key": "5e88aeb6c097aafd",
+      "author": "Fuglsomfunker",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fuglsomfunker",
+      "posted_relative": "for 1 døgn siden · Endret",
+      "text": "Upopulær, undervurdert og urolige markeder. Bare å laste opp. Telenor har infrastruktur, tillit og markedsposisjon. I lys av erfaringene Ukraina har gjort med Musk, vil ingen lengre kunne sette sin lit til satellittbaserte systemer eid av amerikanske selskap. Vi er i totalforsvarets år. Våkn opp. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        18,
+        3
+      ],
       "links": [],
-      "char_count": 265,
+      "char_count": 317,
       "has_link": false
     }
   ]

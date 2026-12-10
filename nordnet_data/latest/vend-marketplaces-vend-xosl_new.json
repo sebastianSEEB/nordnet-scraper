@@ -1,40 +1,35 @@
 {
   "slug": "vend-marketplaces-vend-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/vend-marketplaces-vend-xosl",
-  "scraped_at": "2026-12-10T10:58:37.569712+00:00",
+  "scraped_at": "2026-12-10T23:32:25.566092+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
+  "total_posts_on_page": 8,
   "new_posts_count": 2,
   "posts": [
     {
-      "key": "06948e2b1976db4d",
-      "author": "Sonex",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sonex",
-      "posted_relative": "for 18 t siden · Endret",
-      "text": "Det går riktig vei med svenske Blocket og bilsalg. Antall biler annonsert øker jevnt og trutt etter fallet ved omlegging til Finn-grensesnittet for ca ett år siden. Mye motstand den gangen, men nå ser det ut som svenskene har begynt å venne seg til Finn utseende og kommer tilbake. Se grafen under.",
-      "reply_count": 1,
+      "key": "f209990f85c5ad58",
+      "author": "Bill23",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bill23",
+      "posted_relative": "for 49 min siden · Endret",
+      "text": "Nå som muse har blitt lansert i norden så har jeg testet litt for å se om dette er en effektiv løsning eller ikke. Har testet den på flere ulike vertikaler som recommerce og mobility. Gikk inn med et åpent sinn og var klar for å bli overbevist til fordel til nordea tesen. Kan mildt sagt si at jeg ikke er overbevist av resultatet. Jeg ville ærlig talt gitt opp vend om det viste seg at muse er en vend killer.  Spurte den i recommerce om å finne noen klær til noen visse spesifikasjoner og pris. Det tok 8 minutter for at den gikk igjennom 10!!! Annonser. Og foreslo 5 av de til meg. Så på hva den gjorde og det var som å se en bestemor orientere seg på en ipad. Prøvde det samme med mobility og ba den screene biler under en viss prislapp og tilstand for å gi meg noen gode flipping muligheter. Her er gikk den gjennom 20 biler på samme tida. Totalt i kategorien jeg valgte så var det om lag 6000 alternativer. Med samme tid så ville det tatt muse 48 timer å gå gjennom alle (si at 10% er interresante annonser så det ville tatt 600 annonse klikk for en screening). Tokens ville bli brukt opp i lang tid før og vend ville nok stoppet den etter en viss tid siden de begrenser hvor ofte man kan gjøre calls for å hente data for å hindre scraping. Håper andre kan komme med litt erfaringer.  Er ikke dette et veldig bra argument for at en egen ai agent for vend vil være mye mer verdifull siden de eier dataen??? Den kan fritt hente og sortere hele databasen for annonser på sekunder! Har dere noen andre meninger, har nordea rett eller ikke?",
+      "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [
-        6,
-        3
-      ],
+      "engagement_numbers": [],
       "links": [],
-      "char_count": 298,
+      "char_count": 1541,
       "has_link": false
     },
     {
-      "key": "33b1fe78f4762fb0",
-      "author": "benjakupo",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/benjakupo",
-      "posted_relative": "for 2 t siden",
-      "text": "Jeg har kodet claude til å innhente alle nye annonser (siste 24 timer) hver dag på tvers av alle plattformer og vertikaler. Og blocket har vært god .",
+      "key": "d76cdd5f038700de",
+      "author": "Leo95",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/leo95",
+      "posted_relative": "for 5 t siden",
+      "text": "Det er gull!  På mandag kommer pre silent newsletter med oppdatering fra selskapet rundt dette. Kanskje får vi ett lettelsesrally på slutten av året? 😬",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
+      "engagement_numbers": [],
       "links": [],
-      "char_count": 149,
+      "char_count": 151,
       "has_link": false
     }
   ]

@@ -1,9 +1,38 @@
 {
   "slug": "medistim-medi-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/medistim-medi-xosl",
-  "scraped_at": "2026-12-10T11:00:38.766451+00:00",
+  "scraped_at": "2026-12-10T23:34:26.711135+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "b3c44084172f9093",
+      "author": "veghste",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/veghste",
+      "posted_relative": "for 29 min siden",
+      "text": "Ha er logikken du legger til dette fallet? Hva er det med Medistim som gjør at toppen er nådd? Hva er din bear case her egentlig?",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 129,
+      "has_link": false
+    },
+    {
+      "key": "4ec9874a6682467e",
+      "author": "Inbestor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/inbestor",
+      "posted_relative": "for 9 min siden · Endret",
+      "text": "er toppen nådd å vi starter nedover, eller hva tenker dere, se bilde ?",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 70,
+      "has_link": false
+    }
+  ]
 }
