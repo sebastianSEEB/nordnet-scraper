@@ -1,9 +1,54 @@
 {
   "slug": "link-mobility-group-holding-link-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/link-mobility-group-holding-link-xosl",
-  "scraped_at": "2026-12-11T04:03:19.913672+00:00",
+  "scraped_at": "2026-12-11T21:34:45.872682+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "8c928fea6d476706",
+      "author": "Bellmann",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bellmann",
+      "posted_relative": "for 12 t siden",
+      "text": "Tipper sterkt opp til +25 kr basert på det vi har sett de siste dagene. Om Link kommer til å levere på tall year end? Mye tyder på at de vil levere sterkt.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        7
+      ],
+      "links": [],
+      "char_count": 155,
+      "has_link": false
+    },
+    {
+      "key": "a3f0ec533c8519e4",
+      "author": "TRGO",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trgo",
+      "posted_relative": null,
+      "text": "7. des. Høres ut som om du har forstått noe vesentlig 😁",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 55,
+      "has_link": false
+    },
+    {
+      "key": "e3f5d563c2531f44",
+      "author": "Desy",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/desy",
+      "posted_relative": "for 2 t siden",
+      "text": "· som alltid, 0 treff tippsmann,",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 32,
+      "has_link": false
+    }
+  ]
 }

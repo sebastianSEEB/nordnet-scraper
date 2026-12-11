@@ -1,9 +1,51 @@
 {
   "slug": "aker-bp-akrbp-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/aker-bp-akrbp-xosl",
-  "scraped_at": "2026-12-11T04:06:50.992311+00:00",
+  "scraped_at": "2026-12-11T21:38:26.562581+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "5204e42691807247",
+      "author": "Baretap12",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/baretap12",
+      "posted_relative": "for 13 t siden",
+      "text": "Når er neste blokk salg forventet gjennomført? Hva er forventningene, noe rundt 250 kroner?",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 91,
+      "has_link": false
+    },
+    {
+      "key": "9bee8231965bbc65",
+      "author": "Relax",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/relax",
+      "posted_relative": null,
+      "text": "7. des. Mot 400 NOK igen. Rimligt!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 34,
+      "has_link": false
+    },
+    {
+      "key": "27ea3b76332ae3d4",
+      "author": "FondueForDays",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fonduefordays",
+      "posted_relative": "for 5 t siden",
+      "text": "· W@Rivierakid",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 14,
+      "has_link": false
+    }
+  ]
 }

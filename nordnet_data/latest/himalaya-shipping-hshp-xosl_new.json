@@ -1,9 +1,40 @@
 {
   "slug": "himalaya-shipping-hshp-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/himalaya-shipping-hshp-xosl",
-  "scraped_at": "2026-12-11T04:02:19.197408+00:00",
+  "scraped_at": "2026-12-11T21:33:43.762280+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "7e40f2a01a4b62f1",
+      "author": "alph",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alph",
+      "posted_relative": "for 9 t siden",
+      "text": "· 11 Dec  BCI 42,500 -401 MTD 43,115 YTD 34,283 2026 FFA 41,000 Q1 27 FFA 29,000 2027 FFA 31,000 $HSHP",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 102,
+      "has_link": false
+    },
+    {
+      "key": "8ffa6b996380d71c",
+      "author": "Fredde707070",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fredde707070",
+      "posted_relative": "for 9 t siden",
+      "text": "· Fundamental analyse 🧐",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 23,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,40 @@
 {
   "slug": "grieg-seafood-gsf-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/grieg-seafood-gsf-xosl",
-  "scraped_at": "2026-12-11T04:05:13.038355+00:00",
+  "scraped_at": "2026-12-11T21:36:44.987849+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "93991edf2bc6830c",
+      "author": "StortTap 2.0",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/storttap-20",
+      "posted_relative": "for 7 t siden",
+      "text": "Grieg er et rent lakseselskap med mye gjeld i forhold til aksjeverdien. Ti kroner høyere laksepris gir rundt 300 millioner mer i EBIT. Det tilsvarer rundt 12 % av markedsverdien før skatt. Lerøy har også hvitfisk, ørret og videreforedling, og da gir samme prisoppgang en mindre prosentvis effekt per aksje. Tror du at lakseprisen stiger, gir Grieg mest igjen for det.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 367,
+      "has_link": false
+    },
+    {
+      "key": "7f3c0270e0798ca8",
+      "author": "Kapellanen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kapellanen",
+      "posted_relative": null,
+      "text": "7. des. Kan noen låne meg et par hundre millioner, slik at jeg får anledning til å skvise livskrafta ut av short.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        15
+      ],
+      "links": [],
+      "char_count": 113,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,53 @@
 {
   "slug": "gjensidige-forsikring-gjf-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/gjensidige-forsikring-gjf-xosl",
-  "scraped_at": "2026-12-11T04:07:02.334633+00:00",
+  "scraped_at": "2026-12-11T21:38:38.566500+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "e86c790632142d79",
+      "author": "Siden010526",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/siden010526",
+      "posted_relative": "for 4 t siden",
+      "text": "Apollo-sjefen: Varsler kollapsbølge i forsikring | Finansavisen https://share.google/sagm6yqfoDOixWzHX",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://share.google/sagm6yqfoDOixWzHX"
+      ],
+      "char_count": 102,
+      "has_link": true
+    },
+    {
+      "key": "7de53f5c2b53a95f",
+      "author": "MaherErSur",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/maherersur",
+      "posted_relative": null,
+      "text": "7. des. Snart selge tid.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 24,
+      "has_link": false
+    },
+    {
+      "key": "3b11da16b14075be",
+      "author": "keneras",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/keneras",
+      "posted_relative": "for 12 t siden",
+      "text": "· 4,60 % ned i dag",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 18,
+      "has_link": false
+    }
+  ]
 }

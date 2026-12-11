@@ -1,9 +1,39 @@
 {
   "slug": "reach-subsea-reach-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/reach-subsea-reach-xosl",
-  "scraped_at": "2026-12-11T04:09:01.829016+00:00",
+  "scraped_at": "2026-12-11T21:40:39.363347+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "de68ab80b4e03f75",
+      "author": "h3nk1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/h3nk1",
+      "posted_relative": "for 9 t siden",
+      "text": "REMOTE godkjent for oppdrag i Danmark og Nederland. Da gjenstår kun Tyskland for full operasjonell tilgang til Nordsjøen. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7,
+        3
+      ],
+      "links": [],
+      "char_count": 141,
+      "has_link": false
+    },
+    {
+      "key": "28cfe29e77e67635",
+      "author": "Ditt offentlige profilnavn",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ditt-offentlige-profilnavn",
+      "posted_relative": "for 7 t siden",
+      "text": "Jeg så det på Linkedin. Nesten rart den ikke ble børsmeldt samtidig.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 68,
+      "has_link": false
+    }
+  ]
 }

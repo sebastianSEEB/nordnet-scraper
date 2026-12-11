@@ -1,9 +1,25 @@
 {
   "slug": "bevest-bint-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/bevest-bint-xosl",
-  "scraped_at": "2026-12-11T04:08:43.462806+00:00",
+  "scraped_at": "2026-12-11T21:40:20.886922+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "9e27f44812155bb3",
+      "author": "Graadige Graabein",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/graadige-graabein",
+      "posted_relative": "for 14 t siden",
+      "text": "Sinkaberg er juvelen i porteføljen. Har tjent mye penger et medium til dårlig laksemarked og kan bli fantastisk i et bedre laksemarked!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 135,
+      "has_link": false
+    }
+  ]
 }

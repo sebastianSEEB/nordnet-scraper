@@ -1,9 +1,130 @@
 {
   "slug": "napatech-napa-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/napatech-napa-xosl",
-  "scraped_at": "2026-12-11T04:04:31.849359+00:00",
+  "scraped_at": "2026-12-11T21:36:02.792285+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 8,
+  "posts": [
+    {
+      "key": "a8bf6e3e57e37530",
+      "author": "tug of war",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tug-of-war",
+      "posted_relative": "for 1 døgn siden",
+      "text": "· mens vi venter på ordrene fra d-matrix nettside \"Each Corsair server includes two JetStream cards to enable all-to-all communication between all Corsair cards inside a single SquadRack. Each JetStream NIC sits on its own host CPU root and serves four Corsair cards to balance traffic across the CPUs, and Corsair cards are connected in pairs through DMX Bridge\" https://www.d-matrix.ai/scaling-corsairs-sram-enabled-architecture-to-enable-frontier-level-model-deployments-at-ultra-low-latency/ Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        9,
+        2
+      ],
+      "links": [
+        "https://www.d-matrix.ai/scaling-corsairs-sram-enabled-architecture-to-enable-frontier-level-model-deployments-at-ultra-low-latency/"
+      ],
+      "char_count": 515,
+      "has_link": true
+    },
+    {
+      "key": "53b20053caa1519f",
+      "author": "vj09",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vj09",
+      "posted_relative": "for 11 t siden",
+      "text": "Den situasjonen i verden skaper uro, igår var stanset par datasenter bygging liksom mangler finansiering...men jeg tror idag det bekrefter at alt i orden og blir rekyl...Det alerede investert noe 60 milliarder så sikkert finner penger...",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 237,
+      "has_link": false
+    },
+    {
+      "key": "20e9460cab7de732",
+      "author": "Funbet777",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/funbet777",
+      "posted_relative": "for 13 t siden",
+      "text": "· Hva man sier 2 skritt fram og 5 tilbake 🤣🤣 Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        2
+      ],
+      "links": [],
+      "char_count": 64,
+      "has_link": false
+    },
+    {
+      "key": "625fa43b26e1d6aa",
+      "author": "Fjellstar",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fjellstar",
+      "posted_relative": "for 14 t siden",
+      "text": "Er nå ganske mange andre design wins som kan bidra her også",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 59,
+      "has_link": false
+    },
+    {
+      "key": "845ed89ce95ed2c2",
+      "author": "LilleAleks",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lillealeks",
+      "posted_relative": "for 11 t siden",
+      "text": "Hva tror dere om kursen fremover? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 53,
+      "has_link": false
+    },
+    {
+      "key": "8b972df6033d53d9",
+      "author": "vj09",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vj09",
+      "posted_relative": "for 13 t siden",
+      "text": "Mange ganger solgt i panikk, skal sitte fast nå ...",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 51,
+      "has_link": false
+    },
+    {
+      "key": "30cc2f7e25e973ae",
+      "author": "vj09",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vj09",
+      "posted_relative": "for 10 t siden · Endret",
+      "text": "Sterk bradcom tallene, skaper bra framtiden:)",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 45,
+      "has_link": false
+    },
+    {
+      "key": "89b6bf3c6b8cb81c",
+      "author": "Trekkern",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trekkern",
+      "posted_relative": "for 12 t siden",
+      "text": "Men er ikke dette bunnen da mon tro....?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 40,
+      "has_link": false
+    }
+  ]
 }

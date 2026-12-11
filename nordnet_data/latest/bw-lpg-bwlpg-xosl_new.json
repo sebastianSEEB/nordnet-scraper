@@ -1,9 +1,40 @@
 {
   "slug": "bw-lpg-bwlpg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/bw-lpg-bwlpg-xosl",
-  "scraped_at": "2026-12-11T04:02:03.255499+00:00",
+  "scraped_at": "2026-12-11T21:33:27.567321+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "a99ecd6a5671aae5",
+      "author": "lundeljung",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lundeljung",
+      "posted_relative": "for 10 t siden",
+      "text": "· Det er sannelig mye svingninger denne uken opp og ned",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        8
+      ],
+      "links": [],
+      "char_count": 55,
+      "has_link": false
+    },
+    {
+      "key": "eef2f4d626f42e55",
+      "author": "Ben Hur",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ben-hur",
+      "posted_relative": "for 2 t siden",
+      "text": "· Spotrater fortsetter opp til 260 442 dollar.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 46,
+      "has_link": false
+    }
+  ]
 }

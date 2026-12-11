@@ -1,9 +1,39 @@
 {
   "slug": "sparebanken-more-morg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sparebanken-more-morg-xosl",
-  "scraped_at": "2026-12-11T04:07:44.153331+00:00",
+  "scraped_at": "2026-12-11T21:39:21.255950+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "9a1a09497b896e49",
+      "author": "APE Invest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ape-invest",
+      "posted_relative": "for 11 t siden",
+      "text": "Fikk det ikke med meg, takk for tips. La inn en ordre for syns skyld. PYMWYMI liksom 😁",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 86,
+      "has_link": false
+    },
+    {
+      "key": "821c890f78717d5b",
+      "author": "APE Invest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ape-invest",
+      "posted_relative": null,
+      "text": "10. nov. Selg 113 kjøp 108- repeat Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [],
+      "char_count": 54,
+      "has_link": false
+    }
+  ]
 }
