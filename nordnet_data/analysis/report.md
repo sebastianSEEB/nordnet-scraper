@@ -1,18 +1,18 @@
 # Forum-sentiment mot avkastning
 
-Generert 2026-12-10 05:57 UTC · 43,082 scorede innlegg · 4,918 aksje-dager · 115 aksjer · 2026-08-27 → 2026-12-07 (73 handelsdager) · marked: OSEBX
+Generert 2026-12-11 07:50 UTC · 43,486 scorede innlegg · 4,964 aksje-dager · 115 aksjer · 2026-08-27 → 2026-12-08 (74 handelsdager) · marked: OSEBX
 
 ## Konklusjon
 
-Sentimentet henger mye tettere sammen med samme dags kurs (0.122) enn neste dags (0.020) – forumet reagerer mest på bevegelser som allerede har skjedd. Neste-dags-sammenhengen (IC 0.021) er ikke statistisk skillbar fra flaks (p = 0.151). Ingen modell slår «gjett 0» på ukjente data ennå – det vanligste utfallet med lite data. Med 73 handelsdager er alt dette foreløpig; ca. 6–12 måneder data trengs før konklusjonene blir solide.
+Sentimentet henger mye tettere sammen med samme dags kurs (0.123) enn neste dags (0.019) – forumet reagerer mest på bevegelser som allerede har skjedd. Neste-dags-sammenhengen (IC 0.021) er ikke statistisk skillbar fra flaks (p = 0.144). Ingen modell slår «gjett 0» på ukjente data ennå – det vanligste utfallet med lite data. Med 74 handelsdager er alt dette foreløpig; ca. 6–12 måneder data trengs før konklusjonene blir solide.
 
 ## 1. Reagerer forumet, eller forutsier det?
 
 | Sammenheng | Korrelasjon (Spearman) | p-verdi | n |
 |---|---|---|---|
-| Sentiment ↔ meravkastning samme dag | 0.122 | 0.000 | 4,916 |
-| Sentiment → meravkastning neste dag | 0.020 | 0.169 | 4,918 |
-| Sentiment → meravkastning neste 5 dager* | 0.005 | 0.726 | 4,669 |
+| Sentiment ↔ meravkastning samme dag | 0.123 | 0.000 | 4,962 |
+| Sentiment → meravkastning neste dag | 0.019 | 0.172 | 4,964 |
+| Sentiment → meravkastning neste 5 dager* | 0.004 | 0.760 | 4,732 |
 
 *5-dagers vinduer overlapper, så p-verdien der er for optimistisk.
 
@@ -20,8 +20,8 @@ Sentimentet henger mye tettere sammen med samme dags kurs (0.122) enn neste dags
 
 ## 2. Tverrsnitts-IC og tilfeldighetstest
 
-Snitt daglig IC: **0.021** (t = 1.51, 73 dager, positiv 58 % av dagene).
-Tilfeldighetstest (2000 stokkinger): p = **0.151**. Stokkede data gir |IC| over 0.028 i 5 % av tilfellene.
+Snitt daglig IC: **0.021** (t = 1.53, 74 dager, positiv 58 % av dagene).
+Tilfeldighetstest (2000 stokkinger): p = **0.144**. Stokkede data gir |IC| over 0.028 i 5 % av tilfellene.
 
 IC over 0,02–0,03 som holder seg over tid regnes som interessant i kvant-verdenen. p under 0,05 betyr at sammenhengen sjelden oppstår av ren flaks.
 
@@ -31,11 +31,11 @@ IC over 0,02–0,03 som holder seg over tid regnes som interessant i kvant-verde
 
 | Modell | MAE | RMSE | R² mot «gjett 0» | Treff på retning | IC | Long–short per dag |
 |---|---|---|---|---|---|---|
-| Gjett 0 (nullmodell) | 1.74 % | 3.03 % | 0.0000 | – | – | – |
-| Gjett snittet | 1.74 % | 3.03 % | -0.0008 | 49.8 % | – | – |
-| Lineær: kun snitt-sentiment | 1.74 % | 3.03 % | -0.0010 | 49.9 % | -0.019 | -0.071 % |
-| Ridge: alle features | 1.75 % | 3.05 % | -0.0142 | 49.4 % | -0.020 | -0.291 % |
-| Gradient boosting (grunne trær) | 1.77 % | 3.08 % | -0.0313 | 50.4 % | 0.007 | -0.123 % |
+| Gjett 0 (nullmodell) | 1.73 % | 3.02 % | 0.0000 | – | – | – |
+| Gjett snittet | 1.73 % | 3.02 % | -0.0008 | 49.7 % | – | – |
+| Lineær: kun snitt-sentiment | 1.73 % | 3.02 % | -0.0010 | 49.9 % | -0.019 | -0.069 % |
+| Ridge: alle features | 1.75 % | 3.04 % | -0.0141 | 49.3 % | -0.018 | -0.279 % |
+| Gradient boosting (grunne trær) | 1.76 % | 3.07 % | -0.0312 | 50.4 % | 0.009 | -0.114 % |
 
 R² over 0 betyr at modellen bommer mindre enn å bare gjette 0 % meravkastning. Med daglige aksjeavkastninger er selv 0,005 bra – de fleste ekte signaler er svake.
 
@@ -46,8 +46,8 @@ R² over 0 betyr at modellen bommer mindre enn å bare gjette 0 % meravkastning.
 | Modell | R² på treningsdata | R² ut-av-utvalget |
 |---|---|---|
 | Lineær: kun snitt-sentiment | 0.0001 | -0.0010 |
-| Ridge: alle features | 0.0009 | -0.0142 |
-| Gradient boosting (grunne trær) | 0.0783 | -0.0313 |
+| Ridge: alle features | 0.0009 | -0.0141 |
+| Gradient boosting (grunne trær) | 0.0849 | -0.0312 |
 
 Stort gap = modellen har lært støy i treningsdataene som ikke gjentar seg.
 
