@@ -1,43 +1,9 @@
 {
   "slug": "napatech-napa-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/napatech-napa-xosl",
-  "scraped_at": "2026-12-10T23:33:37.202237+00:00",
+  "scraped_at": "2026-12-11T04:04:31.849359+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 2,
-  "posts": [
-    {
-      "key": "8ffb22b1086ece8e",
-      "author": "tug of war",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tug-of-war",
-      "posted_relative": "for 12 t siden",
-      "text": "· mens vi venter på ordrene fra d-matrix nettside \"Each Corsair server includes two JetStream cards to enable all-to-all communication between all Corsair cards inside a single SquadRack. Each JetStream NIC sits on its own host CPU root and serves four Corsair cards to balance traffic across the CPUs, and Corsair cards are connected in pairs through DMX Bridge\" https://www.d-matrix.ai/scaling-corsairs-sram-enabled-architecture-to-enable-frontier-level-model-deployments-at-ultra-low-latency/",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        8,
-        1
-      ],
-      "links": [
-        "https://www.d-matrix.ai/scaling-corsairs-sram-enabled-architecture-to-enable-frontier-level-model-deployments-at-ultra-low-latency/"
-      ],
-      "char_count": 495,
-      "has_link": true
-    },
-    {
-      "key": "857f38b7774c61a8",
-      "author": "Giskaa",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/giskaa",
-      "posted_relative": "for 9 t siden",
-      "text": "Potensialet for økt volum er absolutt til stede dersom d-Matrix lykkes kommersielt med utrullingen. Teknologien og posisjoneringen er på plass. Nå vil vi se ordrer! Store ordrer!",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 178,
-      "has_link": false
-    }
-  ]
+  "new_posts_count": 0,
+  "posts": []
 }
