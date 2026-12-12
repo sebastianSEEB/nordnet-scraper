@@ -1,9 +1,40 @@
 {
   "slug": "bakkafrost-bakka-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/bakkafrost-bakka-xosl",
-  "scraped_at": "2026-12-11T23:57:20.106043+00:00",
+  "scraped_at": "2026-12-12T11:38:03.575356+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "b591bf1c157b612c",
+      "author": "Rivierakid",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rivierakid",
+      "posted_relative": null,
+      "text": "8. des. · Endret Utbytteskatt i BAKKA er drøy. (ignoreres det pga lav DY?) Ser det blir 72% skatt på utbytte, og at det er klønete få tilbake skatt fra Færøyene. Noen med erfaring?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 180,
+      "has_link": false
+    },
+    {
+      "key": "1ea6494ec10e7778",
+      "author": "Harryjh",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/harryjh",
+      "posted_relative": null,
+      "text": "8. des. Samtlige lakseaksjer er i grønt i dag men ikke Bakkafrost noen som vet noe går det så dårlig med Bakkafrost ? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 137,
+      "has_link": false
+    }
+  ]
 }

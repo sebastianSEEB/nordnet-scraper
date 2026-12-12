@@ -1,9 +1,43 @@
 {
   "slug": "cmb0tech-nv-cmbto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/cmb0tech-nv-cmbto-xosl",
-  "scraped_at": "2026-12-11T23:55:57.334406+00:00",
+  "scraped_at": "2026-12-12T11:36:43.912616+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "4db52ea7fbd42458",
+      "author": "Fred1906",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fred1906",
+      "posted_relative": null,
+      "text": "8. des. https://www.finansavisen.no/shipping/2026/12/08/8401308/shippinganalytiker-i-clarksons-anbefaler-fem-shippingaksjer",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        1
+      ],
+      "links": [
+        "https://www.finansavisen.no/shipping/2026/12/08/8401308/shippinganalytiker-i-clarksons-anbefaler-fem-shippingaksjer"
+      ],
+      "char_count": 123,
+      "has_link": true
+    },
+    {
+      "key": "6b7f06a85c2835cf",
+      "author": "Alaskaboy",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alaskaboy",
+      "posted_relative": null,
+      "text": "8. des. I skuddet om dagen 👌",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 28,
+      "has_link": false
+    }
+  ]
 }

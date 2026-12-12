@@ -1,9 +1,41 @@
 {
   "slug": "norconsult-norco-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norconsult-norco-xosl",
-  "scraped_at": "2026-12-11T23:57:23.857070+00:00",
+  "scraped_at": "2026-12-12T11:38:07.597443+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "3cb0e4524745b371",
+      "author": "DividendDynasty",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dividenddynasty",
+      "posted_relative": null,
+      "text": "8. des. https://www.bygg.no/kunstig-intelligens-multiconsult-norconsult/radgiverkjempene-satser-pa-egne-ki-plattformer/2980526 Rådgiverkjempene satser på egne KI-plattformer Norconsult har utviklet egne KI-verktøy som nå tas i bruk på kundeprosjekter.  – Vi ser på kunstig intelligens som et viktig teknologiskifte, sier konsernsjef Egil Hogna. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        4
+      ],
+      "links": [
+        "https://www.bygg.no/kunstig-intelligens-multiconsult-norconsult/radgiverkjempene-satser-pa-egne-ki-plattformer/2980526"
+      ],
+      "char_count": 364,
+      "has_link": true
+    },
+    {
+      "key": "b71870479ad00b59",
+      "author": "Eskinvest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/eskinvest",
+      "posted_relative": null,
+      "text": "8. des. Jeg har jobbet i denne bransjen de siste 20 årene- det ingen tegn til at AI vil redusere prosjekeringsinnsatsen i bransjen. Har heller tro på rådgivere vil selge mer avanserte produkter som kan benyttes i kunders videre FDV og styring. Byggherre og driftsorganisssjonene er sjelden i lead på forespørselsiden, men det er heller slik at RI og leverandører fremmer produkter som skaper forespørsel. Fra historien: 3D leveranser påkrevd av byggherrer i lang tid etter at dette programmessig var mulig å levere. Det er ca 120% flere B.Sc og M.Sc i bransjen i dag enn i 2009, så man må heller bekymre seg for overetablering og lavt aktivitetsnivå framover",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 658,
+      "has_link": false
+    }
+  ]
 }

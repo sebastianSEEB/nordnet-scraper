@@ -1,9 +1,25 @@
 {
   "slug": "moreld-morld-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/moreld-morld-xosl",
-  "scraped_at": "2026-12-11T23:58:09.237513+00:00",
+  "scraped_at": "2026-12-12T11:38:52.363653+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "cef263bd1a1f7db0",
+      "author": "Marbella1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/marbella1",
+      "posted_relative": "for 1 t siden",
+      "text": "Flott artikkel i om Moreld I lørdagens Finansavis.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 50,
+      "has_link": false
+    }
+  ]
 }

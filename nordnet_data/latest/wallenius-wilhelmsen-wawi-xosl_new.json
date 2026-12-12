@@ -1,9 +1,36 @@
 {
   "slug": "wallenius-wilhelmsen-wawi-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/wallenius-wilhelmsen-wawi-xosl",
-  "scraped_at": "2026-12-11T23:55:29.930774+00:00",
+  "scraped_at": "2026-12-12T11:36:17.436016+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "10f1737a94a57685",
+      "author": "Gisco",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gisco",
+      "posted_relative": "for 2 t siden",
+      "text": "Har fulgt ro-ro i flere år men har ikke klart å finne rater slik man kan for mye annen shipping. Kan ikke svare på hvorfor det er slik.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 135,
+      "has_link": false
+    },
+    {
+      "key": "08f7841a1ae3a183",
+      "author": "Gisco",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gisco",
+      "posted_relative": "for 2 t siden",
+      "text": "Tipper noen synes tiden var inne til å sikre gevinst.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 53,
+      "has_link": false
+    }
+  ]
 }

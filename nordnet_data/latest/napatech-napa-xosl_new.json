@@ -1,9 +1,38 @@
 {
   "slug": "napatech-napa-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/napatech-napa-xosl",
-  "scraped_at": "2026-12-11T23:57:31.514500+00:00",
+  "scraped_at": "2026-12-12T11:38:15.227555+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "7e08c1648c452aee",
+      "author": "Polarstjernen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/polarstjernen",
+      "posted_relative": "for 2 t siden · Endret",
+      "text": "Man sier jo at det alltid kan bli verre, men hvor mye mer frykt og elendighet kan det egentlig bli. Der har jo vært en vanvittig korreksjon det siste halvåret: Napatech, Intel, Nvidia mfl. Så har du dette med rentene og finansiering som Nscale er et eksempel på. Hvis vi i tillegg legger til Trump, skatt, krig og elendighet, så tenker jeg vi bør ha begynt å nærme oss bunnen😂",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 376,
+      "has_link": false
+    },
+    {
+      "key": "bbaa565b0588ea59",
+      "author": "LilleAleks",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lillealeks",
+      "posted_relative": "for 1 døgn siden",
+      "text": "Hva tror dere om kursen fremover?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6
+      ],
+      "links": [],
+      "char_count": 33,
+      "has_link": false
+    }
+  ]
 }
