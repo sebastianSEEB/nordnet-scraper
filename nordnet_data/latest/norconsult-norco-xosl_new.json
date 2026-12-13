@@ -1,9 +1,51 @@
 {
   "slug": "norconsult-norco-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norconsult-norco-xosl",
-  "scraped_at": "2026-12-13T03:32:13.562461+00:00",
+  "scraped_at": "2026-12-13T18:39:52.353063+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 11,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "8fa8bdbdcea8181d",
+      "author": "nieto",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nieto",
+      "posted_relative": null,
+      "text": "9. des. · Endret Er det ingen med noen kroner til overs som kan kjøpe sperreposten på 56000 aksjer ved 37,00 så vi kommer oss videre.....",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 137,
+      "has_link": false
+    },
+    {
+      "key": "b1d679c3c8d1ba96",
+      "author": "invest_all",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/invest_all",
+      "posted_relative": null,
+      "text": "9. des. Riktig antall, men feil pris. Tar de på 36.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 51,
+      "has_link": false
+    },
+    {
+      "key": "c588f15a627fd413",
+      "author": "nieto",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nieto",
+      "posted_relative": null,
+      "text": "9. des.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 7,
+      "has_link": false
+    }
+  ]
 }

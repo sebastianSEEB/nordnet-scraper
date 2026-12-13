@@ -1,22 +1,38 @@
 {
   "slug": "storebrand-stb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/storebrand-stb-xosl",
-  "scraped_at": "2026-12-13T03:35:06.544908+00:00",
+  "scraped_at": "2026-12-13T18:42:51.182453+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 1,
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "baa59c9639a5f468",
-      "author": "DJkak",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/djkak",
-      "posted_relative": "for 9 t siden",
-      "text": "Forsinka Black week tilbud 🤩",
+      "key": "dfa9d0541c67fe05",
+      "author": "Emilbu",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/emilbu",
+      "posted_relative": "for 4 t siden",
+      "text": "Ikke investert i noen aksjer enda. Mange sier denne er fin.  Hva tenker folket?",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 28,
+      "char_count": 79,
+      "has_link": false
+    },
+    {
+      "key": "52a3043d22bea509",
+      "author": "Aksje_elgen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aksje_elgen",
+      "posted_relative": null,
+      "text": "9. des. Fint tidspunkt å kjøpe?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        8,
+        5
+      ],
+      "links": [],
+      "char_count": 31,
       "has_link": false
     }
   ]

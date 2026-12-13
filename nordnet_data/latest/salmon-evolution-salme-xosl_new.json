@@ -1,9 +1,41 @@
 {
   "slug": "salmon-evolution-salme-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/salmon-evolution-salme-xosl",
-  "scraped_at": "2026-12-13T03:36:53.542517+00:00",
+  "scraped_at": "2026-12-13T18:44:40.364176+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "1c839063f0233dd5",
+      "author": "blx",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/blx",
+      "posted_relative": null,
+      "text": "9. des. · Endret Følger ikkje aksjen, men hva er problemet siden den har gått ned over 70% siden maks notering? Fiskeoppdrett på land ble jo genialt før spaden vart sett i jorda.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        8
+      ],
+      "links": [],
+      "char_count": 178,
+      "has_link": false
+    },
+    {
+      "key": "ff256173a0d329e7",
+      "author": "hitachi135us7",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hitachi135us7",
+      "posted_relative": null,
+      "text": "9. des. Fin økning i dag",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 24,
+      "has_link": false
+    }
+  ]
 }

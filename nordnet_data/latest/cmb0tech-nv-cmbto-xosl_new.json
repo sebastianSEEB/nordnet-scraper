@@ -1,39 +1,41 @@
 {
   "slug": "cmb0tech-nv-cmbto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/cmb0tech-nv-cmbto-xosl",
-  "scraped_at": "2026-12-13T03:30:47.817910+00:00",
+  "scraped_at": "2026-12-13T18:38:25.989648+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
+  "total_posts_on_page": 7,
   "new_posts_count": 2,
   "posts": [
     {
-      "key": "eec653c53e588eda",
-      "author": "Sky is the limit",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
-      "posted_relative": null,
-      "text": "8. des. I FA idag;  Capesizeskipene tjener nå 48.200 dollar dagen. Alle de fire tørrbulksegmentene er opp det siste døgnet.",
+      "key": "0018399b1e2b5aff",
+      "author": "Fred1906",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fred1906",
+      "posted_relative": "for 4 t siden",
+      "text": "https://www.finansavisen.no/shipping/2026/12/13/8402748/full-gass-i-capesize",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        6
+        1
       ],
-      "links": [],
-      "char_count": 123,
-      "has_link": false
+      "links": [
+        "https://www.finansavisen.no/shipping/2026/12/13/8402748/full-gass-i-capesize"
+      ],
+      "char_count": 76,
+      "has_link": true
     },
     {
-      "key": "131850e0c2b89b31",
-      "author": "Capiche",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/capiche",
-      "posted_relative": null,
-      "text": "8. des. Selge før ex-dag? Denne faller vel som en stein som den pleier, mye mer enn utbytte.",
+      "key": "75d2ac180e7e2c1d",
+      "author": "Dennis00",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dennis00",
+      "posted_relative": "for 5 t siden · Endret",
+      "text": "Ser nå at Mineral China ble levert 7 desember, da har den begynt å generere inntekter for CMB Tech.💰",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        13
+        1
       ],
       "links": [],
-      "char_count": 92,
+      "char_count": 100,
       "has_link": false
     }
   ]

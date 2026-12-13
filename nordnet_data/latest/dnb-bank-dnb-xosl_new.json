@@ -1,9 +1,38 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-13T03:34:32.489359+00:00",
+  "scraped_at": "2026-12-13T18:42:15.703365+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "44c64a08f253a317",
+      "author": "Pett2022",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pett2022",
+      "posted_relative": "for 7 t siden",
+      "text": "Norges banks neste rentemøte er 17. desember. Ryktene sier at styringsrenten 4,5% i dag, vil bli satt opp.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 106,
+      "has_link": false
+    },
+    {
+      "key": "8a40d5cbdc3278cc",
+      "author": "Gullfisk_1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gullfisk_1",
+      "posted_relative": "for 6 min siden",
+      "text": "Tenker en fin oppgang",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 21,
+      "has_link": false
+    }
+  ]
 }

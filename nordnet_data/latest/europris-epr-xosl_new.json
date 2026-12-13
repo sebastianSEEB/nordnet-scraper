@@ -1,9 +1,25 @@
 {
   "slug": "europris-epr-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/europris-epr-xosl",
-  "scraped_at": "2026-12-13T03:32:31.619140+00:00",
+  "scraped_at": "2026-12-13T18:40:11.376010+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "2f3da6d6d3f080ec",
+      "author": "Snasken",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/snasken",
+      "posted_relative": null,
+      "text": "9. des. · Der braut vi gjennom motstand. Det kan sjå ut som om den nesten-årlege desember-turen er i ferd med å slå til i år også.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        8
+      ],
+      "links": [],
+      "char_count": 130,
+      "has_link": false
+    }
+  ]
 }

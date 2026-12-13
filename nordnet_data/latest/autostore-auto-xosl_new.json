@@ -1,9 +1,43 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-13T03:33:17.203375+00:00",
+  "scraped_at": "2026-12-13T18:40:59.888451+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "eddcd386d6375332",
+      "author": "ovel82",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ovel82",
+      "posted_relative": null,
+      "text": "9. des. https://www.youtube.com/watch?v=QcD7h7ZnzNI Denne var interessant. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        9,
+        2
+      ],
+      "links": [
+        "https://www.youtube.com/watch?v=QcD7h7ZnzNI"
+      ],
+      "char_count": 94,
+      "has_link": true
+    },
+    {
+      "key": "69c126ed0af30004",
+      "author": "Co666",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/co666",
+      "posted_relative": null,
+      "text": "9. des. Her var det mye interessante ting. Nord-Amerika 400 lokasjoner – over 100 nye på 18 måneder Global installert base Over 2 000 systemer og 100 000 roboter Standardisering Samme komponenter til forskjellige løsninger Arealeffektivitet Opptil fire ganger så mye varebeholdning Sentrumsnære varelagre Utnyttelse av eksisterende bygninger Butikkautomatisering Dagligvare, elektronikk og Best Buy som eksempel Programvareplattform Potensial for nye og gjentakende inntekter Autonome lagersystemer Videre teknologisk utvikling de neste fem årene AutoStore kan potensielt bruke AI til å skape målbare økonomiske besparelser hos kundene: - Forutse hvilke varer som snart blir etterspurt. - Optimalisere plasseringen av varer i lageret. - Forutse vedlikeholdsbehov på robotene. - Redusere energiforbruket. - Tilpasse kapasiteten etter forventet ordreinngang. - Optimalisere vareflyten mellom butikker og sentrallagre.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7
+      ],
+      "links": [],
+      "char_count": 915,
+      "has_link": false
+    }
+  ]
 }

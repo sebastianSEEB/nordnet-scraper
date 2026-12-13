@@ -1,22 +1,72 @@
 {
   "slug": "envipco-holding-envip-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/envipco-holding-envip-xosl",
-  "scraped_at": "2026-12-13T03:36:27.768872+00:00",
+  "scraped_at": "2026-12-13T18:44:14.343963+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 1,
+  "new_posts_count": 4,
   "posts": [
     {
-      "key": "2fa3dc759d6334dd",
-      "author": "bull_sh",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bull_sh",
-      "posted_relative": "for 11 t siden",
-      "text": "Dette er vel grossisten Envipco meldte 14 november",
+      "key": "53ebb46c0636c3d8",
+      "author": "MrAndersen89",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrandersen89",
+      "posted_relative": null,
+      "text": "9. des. https://www.finansavisen.no/industri/2026/12/09/8401997/ser-pengebinge-pa-storrelse-med-envipcos-borsverdi",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        7
+      ],
+      "links": [
+        "https://www.finansavisen.no/industri/2026/12/09/8401997/ser-pengebinge-pa-storrelse-med-envipcos-borsverdi"
+      ],
+      "char_count": 114,
+      "has_link": true
+    },
+    {
+      "key": "6c9221f1b0446bcd",
+      "author": "Nas-fan",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nas-fan",
+      "posted_relative": null,
+      "text": "9. des. Når Dnb sier selg er det klart kjøps signal. De sa også selg Entra på 92  entra no 105. er veldig enkelt tjene penger med å følge dnbs anbefaling og gjøre motsatt!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        10
+      ],
       "links": [],
-      "char_count": 50,
+      "char_count": 171,
+      "has_link": false
+    },
+    {
+      "key": "a025febd9360beea",
+      "author": "rpedersen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rpedersen",
+      "posted_relative": null,
+      "text": "9. des. Nedsalget er over. Det tok to dager. Gjennomsnitt kursmål er 100% over laveste kursmål. Voldsomme sprik, her må man bare stole på seg selv. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        3
+      ],
+      "links": [],
+      "char_count": 167,
+      "has_link": false
+    },
+    {
+      "key": "8f302e46d158f81d",
+      "author": "Amenemhat",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/amenemhat",
+      "posted_relative": null,
+      "text": "9. des. · kreti og pleti",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 24,
       "has_link": false
     }
   ]

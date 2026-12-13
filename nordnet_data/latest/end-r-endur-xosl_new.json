@@ -1,9 +1,41 @@
 {
   "slug": "end-r-endur-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/end-r-endur-xosl",
-  "scraped_at": "2026-12-13T03:33:32.508885+00:00",
+  "scraped_at": "2026-12-13T18:41:14.812565+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "82d7f5ba56647908",
+      "author": "EMPEROR_OSLO",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/emperor_oslo",
+      "posted_relative": null,
+      "text": "9. des. Er vel en liten milepel når man er halvveis til 300kr! Lov å feire litt i dag : )",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        18,
+        1
+      ],
+      "links": [],
+      "char_count": 89,
+      "has_link": false
+    },
+    {
+      "key": "9e97a411e3da5c3e",
+      "author": "Kalle1234",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kalle1234",
+      "posted_relative": null,
+      "text": "9. des. · Its parytime😍",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 23,
+      "has_link": false
+    }
+  ]
 }
