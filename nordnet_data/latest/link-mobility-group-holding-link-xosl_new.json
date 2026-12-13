@@ -1,24 +1,38 @@
 {
   "slug": "link-mobility-group-holding-link-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/link-mobility-group-holding-link-xosl",
-  "scraped_at": "2026-12-12T11:37:03.406924+00:00",
+  "scraped_at": "2026-12-13T03:31:07.515630+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 1,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "8199c479cffa4585",
-      "author": "Bellmann",
+      "key": "817f0a72da3e92f6",
+      "author": "@Bellmann",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bellmann",
-      "posted_relative": "for 20 t siden",
-      "text": "Som ventet stiger de 3 indeksene i USA",
+      "posted_relative": null,
+      "text": "hva har Israel med Link å gjøre, og hvilken usikkerhet i midtøsten påvirker Link?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 81,
+      "has_link": false
+    },
+    {
+      "key": "24aee1302497887c",
+      "author": "Mr.mister",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrmister-1",
+      "posted_relative": null,
+      "text": "8. des. Potensiell nyttårsrakett..?",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        1
+        7,
+        4
       ],
       "links": [],
-      "char_count": 38,
+      "char_count": 35,
       "has_link": false
     }
   ]

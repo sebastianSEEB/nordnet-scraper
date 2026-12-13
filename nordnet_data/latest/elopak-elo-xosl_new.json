@@ -1,9 +1,56 @@
 {
   "slug": "elopak-elo-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/elopak-elo-xosl",
-  "scraped_at": "2026-12-12T11:38:48.797694+00:00",
+  "scraped_at": "2026-12-13T03:32:53.390211+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "8abbb9970d5f024b",
+      "author": "svettesvend",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/svettesvend",
+      "posted_relative": null,
+      "text": "8. des. https://www.finansavisen.no/finans/2026/12/08/8401459/traderens-fem-julekuler-det-er-brod-og-sirkus-sier-lars-brandeggen",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [
+        "https://www.finansavisen.no/finans/2026/12/08/8401459/traderens-fem-julekuler-det-er-brod-og-sirkus-sier-lars-brandeggen"
+      ],
+      "char_count": 128,
+      "has_link": true
+    },
+    {
+      "key": "1110c7327e5cf2df",
+      "author": "nieto",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nieto",
+      "posted_relative": null,
+      "text": "8. des. Ja, legger særlig merke til hvordan den igår og idag har stanget i 38,55-38,65  og setter stadig høyere bunner når den faller tilbake. Snart utsolgt under 38,60 og da kan vi fort befinne oss i området 39-40 :-)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 218,
+      "has_link": false
+    },
+    {
+      "key": "09aed6afd96af2e4",
+      "author": "saksbehandleren",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/saksbehandleren",
+      "posted_relative": null,
+      "text": "8. des. Foreløpig formtopp etter raset i mars. Trenden tilsier en fin årsavslutning. Lykke til videre til alle aksjonærer.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        7
+      ],
+      "links": [],
+      "char_count": 122,
+      "has_link": false
+    }
+  ]
 }

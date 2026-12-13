@@ -1,9 +1,23 @@
 {
   "slug": "storebrand-stb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/storebrand-stb-xosl",
-  "scraped_at": "2026-12-12T11:40:58.357114+00:00",
+  "scraped_at": "2026-12-13T03:35:06.544908+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "baa59c9639a5f468",
+      "author": "DJkak",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/djkak",
+      "posted_relative": "for 9 t siden",
+      "text": "Forsinka Black week tilbud 🤩",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 28,
+      "has_link": false
+    }
+  ]
 }

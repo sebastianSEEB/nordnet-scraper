@@ -1,9 +1,23 @@
 {
   "slug": "envipco-holding-envip-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/envipco-holding-envip-xosl",
-  "scraped_at": "2026-12-12T11:42:18.084951+00:00",
+  "scraped_at": "2026-12-13T03:36:27.768872+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "2fa3dc759d6334dd",
+      "author": "bull_sh",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bull_sh",
+      "posted_relative": "for 11 t siden",
+      "text": "Dette er vel grossisten Envipco meldte 14 november",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 50,
+      "has_link": false
+    }
+  ]
 }

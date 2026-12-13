@@ -1,24 +1,37 @@
 {
   "slug": "thor-medical-trmed-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/thor-medical-trmed-xosl",
-  "scraped_at": "2026-12-12T11:42:35.757744+00:00",
+  "scraped_at": "2026-12-13T03:36:45.745648+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "946a349893342002",
-      "author": "Korona",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/korona",
-      "posted_relative": "for 1 t siden",
-      "text": "TRMED Thor Medical short 2,41 % +0,09 siste dag",
+      "key": "2953c32d9e4b9e87",
+      "author": "Mr_Tunes",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mr_tunes",
+      "posted_relative": "for 5 t siden",
+      "text": "nyttårsrakett?? https://www.facebook.com/share/v/1EAZKvPsbF/?mibextid=wwXIfr",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [
-        1
+      "engagement_numbers": [],
+      "links": [
+        "https://www.facebook.com/share/v/1EAZKvPsbF/?mibextid=wwXIfr"
       ],
+      "char_count": 76,
+      "has_link": true
+    },
+    {
+      "key": "2fa7ce8cfdcbf21e",
+      "author": "GeitPåBadeland",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/geitpabadeland",
+      "posted_relative": "for 10 t siden",
+      "text": "Hoppa av med ca halvparten, trur nok shortsen har mer info enn oss, dessverre 😅",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
       "links": [],
-      "char_count": 47,
+      "char_count": 79,
       "has_link": false
     }
   ]

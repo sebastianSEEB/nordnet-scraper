@@ -1,9 +1,25 @@
 {
   "slug": "aker-bp-akrbp-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/aker-bp-akrbp-xosl",
-  "scraped_at": "2026-12-12T11:40:32.567174+00:00",
+  "scraped_at": "2026-12-13T03:34:40.185789+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "7d64b70d3b621bef",
+      "author": "snoke",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/snoke",
+      "posted_relative": null,
+      "text": "8. des. SB1M er ute med en større rapport på oljesektorene og gjentar kjøp for Aker BP med kursmål NOK 380 (tidligere 395).",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 123,
+      "has_link": false
+    }
+  ]
 }
