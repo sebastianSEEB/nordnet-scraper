@@ -1,22 +1,22 @@
 {
-  "started": "2026-12-13T15:54:57.788110+00:00",
-  "candidates": 5829,
+  "started": "2026-12-14T17:18:10.464490+00:00",
+  "candidates": 5836,
   "due": 500,
-  "checked": 476,
-  "parsed_stars": 476,
+  "checked": 478,
+  "parsed_stars": 478,
   "http_errors": {
-    "404": 24
+    "404": 22
   },
   "parsed_by": {
-    "sr-only": 476
+    "sr-only": 478
   },
   "debug_saved": 0,
-  "finished": "2026-12-13T16:05:47.699236+00:00",
+  "finished": "2026-12-14T17:28:20.423901+00:00",
   "star_distribution": {
-    "0": 3310,
-    "2": 1137,
-    "3": 708,
-    "1": 654
+    "0": 3301,
+    "2": 1145,
+    "3": 718,
+    "1": 653
   },
-  "total_checked_ever": 5809
+  "total_checked_ever": 5817
 }
