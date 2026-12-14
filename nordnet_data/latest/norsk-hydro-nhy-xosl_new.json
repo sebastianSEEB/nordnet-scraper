@@ -1,9 +1,38 @@
 {
   "slug": "norsk-hydro-nhy-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norsk-hydro-nhy-xosl",
-  "scraped_at": "2026-12-13T18:42:32.268996+00:00",
+  "scraped_at": "2026-12-14T08:26:47.392981+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "bfc922ce5599d583",
+      "author": "Destroyer3000",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/destroyer3000",
+      "posted_relative": "for 1 t siden",
+      "text": "· Jeg tror den kan falle videre mot NOK 55, så jeg avventer foreløpig. Er det noen andre som venter på et bedre inngangspunkt, eller tror dere vi allerede er nær bunnen?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 169,
+      "has_link": false
+    },
+    {
+      "key": "2a5172b7cc0b7c46",
+      "author": "Kjøpdippen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kjpdippen",
+      "posted_relative": "for 20 min siden",
+      "text": "Jeg er inne, stor rabatt nå",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 27,
+      "has_link": false
+    }
+  ]
 }

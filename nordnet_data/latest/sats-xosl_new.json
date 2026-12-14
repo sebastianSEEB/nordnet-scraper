@@ -1,9 +1,39 @@
 {
   "slug": "sats-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sats-xosl",
-  "scraped_at": "2026-12-13T18:41:26.783840+00:00",
+  "scraped_at": "2026-12-14T08:25:42.320354+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "722b9b79c36f0477",
+      "author": "JoKrSt",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jokrst",
+      "posted_relative": null,
+      "text": "7. des. Det lukter ny all time High og første gang over NOK 50,- eller?? 😀",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        5
+      ],
+      "links": [],
+      "char_count": 74,
+      "has_link": false
+    },
+    {
+      "key": "88f66f15f2962887",
+      "author": "Michi13",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/michi13",
+      "posted_relative": "for 3 min siden",
+      "text": "Nytt forsøk på 50?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 18,
+      "has_link": false
+    }
+  ]
 }

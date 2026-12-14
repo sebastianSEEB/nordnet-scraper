@@ -1,22 +1,93 @@
 {
   "slug": "var-energi-var-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/var-energi-var-xosl",
-  "scraped_at": "2026-12-13T18:42:39.542493+00:00",
+  "scraped_at": "2026-12-14T08:26:55.096121+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "total_posts_on_page": 8,
+  "new_posts_count": 6,
   "posts": [
     {
-      "key": "68c093b533445ee2",
-      "author": "Quebrada",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/quebrada",
-      "posted_relative": "for 4 t siden",
-      "text": "Etter Iran må de fikse Cuba. La folket ta over ved hjelp av usa",
+      "key": "b2ee2245196bca45",
+      "author": "Vestavind Invest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vestavind-invest",
+      "posted_relative": "for 1 t siden",
+      "text": "Det er ikke Presidenten i  USAs mandat å «fikse» andre land uansett hvor dårlig de styres. Med den logikken er det helt ok for Sverige å innvadere oss fordi de mener vi har for dyrt bacon. Hvor går grensen her mener dere? Helt utrolig at det fortsatt finnes folk som ikke greier å se at Donald Trump er den største idioten som har sittet i det ovale kontoret.",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 359,
+      "has_link": false
+    },
+    {
+      "key": "d32f775e2b07601d",
+      "author": "matsnil",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/matsnil",
+      "posted_relative": "for 54 min siden",
+      "text": "· Iran kunngjør at de har ødelagt det hovedkommunikasjonssenteret ved den amerikanske flybasen Ali Al Salem i Kuwait, som ble brukt til å guide amerikanske droner for å støtte \"oljesmugling\" i Hormuzstredet. Dette er det første angrepet på en amerikansk base i Gulfen som har skjedd uten et umiddelbart foregående amerikansk angrep de siste månedene.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 350,
+      "has_link": false
+    },
+    {
+      "key": "d2844d8a85638de4",
+      "author": "AnneNym",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/annenym",
+      "posted_relative": "for 22 min siden",
+      "text": "Det finnes ikke en \"åpen\" webside som viser dette.. Jeg bruker AI til å scrape nettet for artikler som viser til dated brent innenfor siste døgn. Bruker Hermes som harness/agent og DeepSeek som modell. Dersom du korrigerer den litt i begynnelsen slik at den blir kildekritisk, får du ganske gode resultater.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 63,
+      "char_count": 307,
+      "has_link": false
+    },
+    {
+      "key": "1121517db409d5ea",
+      "author": "matsnil",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/matsnil",
+      "posted_relative": "for 56 min siden",
+      "text": "· STS flyttes lenger vekk, men Iran har nå angrepet en VLCC i Shinas. Irak blir i OPEC.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 87,
+      "has_link": false
+    },
+    {
+      "key": "702b43c9cffb99bd",
+      "author": "2121",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/2121",
+      "posted_relative": "for 53 min siden",
+      "text": "Hvor finner dere datet brent (settlement) priser? Ikke futures.. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 84,
+      "has_link": false
+    },
+    {
+      "key": "af531a5b6bdbcb44",
+      "author": "Algebra",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/algebra",
+      "posted_relative": "for 42 min siden",
+      "text": "· Støtte tanken",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 15,
       "has_link": false
     }
   ]

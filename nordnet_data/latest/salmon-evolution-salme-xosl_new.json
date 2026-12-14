@@ -1,40 +1,86 @@
 {
   "slug": "salmon-evolution-salme-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/salmon-evolution-salme-xosl",
-  "scraped_at": "2026-12-13T18:44:40.364176+00:00",
+  "scraped_at": "2026-12-14T08:28:56.142166+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 2,
+  "new_posts_count": 5,
   "posts": [
     {
-      "key": "1c839063f0233dd5",
-      "author": "blx",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/blx",
+      "key": "cd2ef5f8cbfeb1ff",
+      "author": "odinhest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/odinhest",
       "posted_relative": null,
-      "text": "9. des. · Endret Følger ikkje aksjen, men hva er problemet siden den har gått ned over 70% siden maks notering? Fiskeoppdrett på land ble jo genialt før spaden vart sett i jorda.",
+      "text": "10. des. · https://www.borskollen.se/nyheter/27/topplistan-20-aktier-med-stor-uppsida-och-10-med-stor-nedsida-1796828700",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        13,
+        1
+      ],
+      "links": [
+        "https://www.borskollen.se/nyheter/27/topplistan-20-aktier-med-stor-uppsida-och-10-med-stor-nedsida-1796828700"
+      ],
+      "char_count": 120,
+      "has_link": true
+    },
+    {
+      "key": "342f2a0aceba556a",
+      "author": "Kind",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kind",
+      "posted_relative": "for 2 døgn siden",
+      "text": "Flyttet aksjene mine  over til ask konto i dag. Fikk da ny gav på SALME på 2.21 😁 og ca 53 % i tap. Så det blir litt skatte penger i 2027😂. Salme aksjene får bare stå i flere år fremover 😌 Nå blir det å følge innsideporteføljen til finansavisen og aksjestrategi.no. De ligger historisk godt over indeksen til oslobørs. Vis 1 kommentar til",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         3,
-        8
+        2
       ],
       "links": [],
-      "char_count": 178,
+      "char_count": 338,
       "has_link": false
     },
     {
-      "key": "ff256173a0d329e7",
-      "author": "hitachi135us7",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hitachi135us7",
+      "key": "21a5bf86c548c974",
+      "author": "Kjernekar",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kjernekar",
       "posted_relative": null,
-      "text": "9. des. Fin økning i dag",
+      "text": "10. des. Kort fortalt: en drittaksje. Hold deg unna. Skulle gjort hjemmeleksa før jeg kjøpte…. Heldigvis slo jeg ikke på stortromma.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 132,
+      "has_link": false
+    },
+    {
+      "key": "6d5d8ae4c998ab0b",
+      "author": "Kind",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kind",
+      "posted_relative": "for 3 min siden",
+      "text": "Da er det pluss i Salme. Var ikke dumt å flytte til Ask  å få en lavere gav😂",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 76,
+      "has_link": false
+    },
+    {
+      "key": "b34aa61809f3e70d",
+      "author": "Salmo Salar",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/salmo-salar",
+      "posted_relative": "for 16 min siden",
+      "text": "Ronja Tind var innom anlegget i helga, sannsynligvis med smolt.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        3
+        2
       ],
       "links": [],
-      "char_count": 24,
+      "char_count": 63,
       "has_link": false
     }
   ]
