@@ -1,9 +1,53 @@
 {
   "slug": "orkla-ork-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/orkla-ork-xosl",
-  "scraped_at": "2026-12-14T08:27:03.127000+00:00",
+  "scraped_at": "2026-12-15T02:45:40.843865+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "86f345a044dd74ff",
+      "author": "Miga-invest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/miga-invest",
+      "posted_relative": "for 6 t siden",
+      "text": "Så dukket, vi får si, selveste Orkla opp på den offisielle short lista. Med en knapp milliard aksjer totalt så blir dette en del aksjer (5113 699) som tippes/forventes vil synke i verdi.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 186,
+      "has_link": false
+    },
+    {
+      "key": "da06e7a9e9dbf42d",
+      "author": "idkwhatimdoing",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/idkwhatimdoing",
+      "posted_relative": "for 6 t siden",
+      "text": "· Vel, å handle med forkunnskaper om at aksjer vil gå ned i verdi er ulovlig, ikke sant? Så de bare gjetter, vi går bra tvilling",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 128,
+      "has_link": false
+    },
+    {
+      "key": "73c9d92f1b0ad638",
+      "author": "trbj49",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trbj49",
+      "posted_relative": null,
+      "text": "10. des. Gode poenger, og mange innser at eneste mulighet for å bli medeier i Jotun er å kjøpe Orkla!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 101,
+      "has_link": false
+    }
+  ]
 }

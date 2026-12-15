@@ -1,9 +1,39 @@
 {
   "slug": "akastor-akast-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/akastor-akast-xosl",
-  "scraped_at": "2026-12-14T08:26:08.611429+00:00",
+  "scraped_at": "2026-12-15T02:44:42.411793+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "f91d539a1bddba14",
+      "author": "nieto",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nieto",
+      "posted_relative": "for 12 t siden",
+      "text": "Slik som oljeprisen har utviklet seg etter fredagen ville det vel være naturlig med en rekyl i HMH når børsene åpner i USA.  Fredagens fall på over 10% kan virke som en overreaksjon ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        1
+      ],
+      "links": [],
+      "char_count": 183,
+      "has_link": false
+    },
+    {
+      "key": "f4e10485b1d22ccd",
+      "author": "nieto",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nieto",
+      "posted_relative": "for 11 t siden",
+      "text": "Ser ikke så bra ut foreløpig",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 28,
+      "has_link": false
+    }
+  ]
 }

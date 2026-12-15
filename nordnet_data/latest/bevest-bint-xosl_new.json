@@ -1,9 +1,26 @@
 {
   "slug": "bevest-bint-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/bevest-bint-xosl",
-  "scraped_at": "2026-12-14T08:28:34.130233+00:00",
+  "scraped_at": "2026-12-15T02:47:13.778860+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "7baa9e15b052fe21",
+      "author": "RoverSafari",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/roversafari",
+      "posted_relative": null,
+      "text": "10. des. Og da kjøper Bevest gjennom Sinkaberg opp Akvafufure med sine tre anlegg. Kilde e24. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        2
+      ],
+      "links": [],
+      "char_count": 113,
+      "has_link": false
+    }
+  ]
 }

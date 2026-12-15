@@ -1,9 +1,39 @@
 {
   "slug": "europris-epr-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/europris-epr-xosl",
-  "scraped_at": "2026-12-14T08:24:29.573780+00:00",
+  "scraped_at": "2026-12-15T02:42:56.952722+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "4f91b90e39973052",
+      "author": "xxmini",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/xxmini",
+      "posted_relative": "for 3 døgn siden · Endret",
+      "text": "Denne aksjen gir meg samme følelsen jeg får når jeg går inn på butikkene deres. Selve handelen gjør meg trøtt, å alltid kommer jeg ut med noe treige greier som føles som e dårlig kjøp... Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        2
+      ],
+      "links": [],
+      "char_count": 206,
+      "has_link": false
+    },
+    {
+      "key": "513bf7ed7676c089",
+      "author": "hanenog4høner",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hanenog4hner",
+      "posted_relative": "for 13 t siden",
+      "text": "treigt er fint",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 14,
+      "has_link": false
+    }
+  ]
 }

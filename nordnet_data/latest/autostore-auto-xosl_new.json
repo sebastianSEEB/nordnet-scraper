@@ -1,9 +1,56 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-14T08:25:15.042900+00:00",
+  "scraped_at": "2026-12-15T02:43:46.573059+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "b711241b024788ea",
+      "author": "Harryen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/harryen",
+      "posted_relative": "for 8 t siden",
+      "text": "Tror du får rett, denne vil klatre til 20 før vi får februar🤗",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 61,
+      "has_link": false
+    },
+    {
+      "key": "5a49f8a96547d157",
+      "author": "MEL98",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mel98",
+      "posted_relative": null,
+      "text": "10. des. Er det dumt å kjøpe denne aksjen nå?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 45,
+      "has_link": false
+    },
+    {
+      "key": "47a1f988cfcf0df5",
+      "author": "mingus77",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mingus77",
+      "posted_relative": "for 14 t siden",
+      "text": "Uke 51 - 18kr",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        1
+      ],
+      "links": [],
+      "char_count": 13,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,38 @@
 {
   "slug": "general-oceans-geno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/general-oceans-geno-xosl",
-  "scraped_at": "2026-12-14T08:28:11.495590+00:00",
+  "scraped_at": "2026-12-15T02:46:49.589270+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "315227b981d92dc2",
+      "author": "luskefanten",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/luskefanten",
+      "posted_relative": null,
+      "text": "10. des. tror folk fokuserer for mye på backlog, selv om den har kommet ned ila året er den fortsatt høy vs historikken; dessuten sa de blant annet i Q3 at mye av salget er av for kortsiktig natur til at det dukker opp som backlog",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 230,
+      "has_link": false
+    },
+    {
+      "key": "b462334407b98d7e",
+      "author": "Torsjan",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/torsjan",
+      "posted_relative": "for 11 t siden",
+      "text": "Innlegget er slettet.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 21,
+      "has_link": false
+    }
+  ]
 }

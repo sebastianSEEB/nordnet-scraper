@@ -1,22 +1,37 @@
 {
   "slug": "storebrand-stb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/storebrand-stb-xosl",
-  "scraped_at": "2026-12-14T08:27:06.888904+00:00",
+  "scraped_at": "2026-12-15T02:45:45.076582+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 1,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "da6e098dacb50965",
-      "author": "AaronTheCat",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aaronthecat",
-      "posted_relative": "for 15 min siden",
-      "text": "Solid firma og historisk gode utbytter.",
+      "key": "6b5a6b4e31f4eb8c",
+      "author": "Emilbu",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/emilbu",
+      "posted_relative": "for 1 døgn siden",
+      "text": "Ikke investert i noen aksjer enda. Mange sier denne er fin.  Hva tenker folket? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 99,
+      "has_link": false
+    },
+    {
+      "key": "93502bf326077f6c",
+      "author": "DJkak",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/djkak",
+      "posted_relative": "for 18 t siden",
+      "text": "Fin hvis du er langsiktig",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 39,
+      "char_count": 25,
       "has_link": false
     }
   ]

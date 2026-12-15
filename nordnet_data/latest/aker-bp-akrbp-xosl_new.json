@@ -1,22 +1,71 @@
 {
   "slug": "aker-bp-akrbp-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/aker-bp-akrbp-xosl",
-  "scraped_at": "2026-12-14T08:26:39.216274+00:00",
+  "scraped_at": "2026-12-15T02:45:15.849974+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 1,
+  "new_posts_count": 4,
   "posts": [
     {
-      "key": "7844ea2a71ffbc46",
-      "author": "safe_heaven",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/safe_heaven",
-      "posted_relative": null,
-      "text": "10. des. Hvis den skulle bryte opp av ca 393 ila 2027 av noen grunn, har en et optimistisk mål på 550-570 for 27-28",
+      "key": "aedbf7670ba709e5",
+      "author": "Markus Persen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/markus-persen",
+      "posted_relative": "for 17 t siden",
+      "text": "Følg den utrolige reisen fra en tenåring på fisketråler til Norges nest største oljeprodusent, og er aksjen billig i dag ? https://www.youtube.com/watch?v=1S4f2im3KCs&t=1s",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        3
+      ],
+      "links": [
+        "https://www.youtube.com/watch?v=1S4f2im3KCs&t=1s"
+      ],
+      "char_count": 171,
+      "has_link": true
+    },
+    {
+      "key": "a492d80d5729a3c9",
+      "author": "safe_heaven",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/safe_heaven",
+      "posted_relative": "for 10 t siden",
+      "text": "På 5 år er aksjen ned 2%, på 5 år er oljepris opp ca 10 dollar fra des 2022 til des 2026, den lagger av i tiden, mulig litt mer sliten, skal bli fint å få nye felt i drift fra 2027, og en økning i utbytter fra senest q1.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
       "links": [],
-      "char_count": 115,
+      "char_count": 220,
+      "has_link": false
+    },
+    {
+      "key": "11989cd813cb0c5b",
+      "author": "Rivierakid",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rivierakid",
+      "posted_relative": "for 17 t siden",
+      "text": "Kommentaren er slettet.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 23,
+      "has_link": false
+    },
+    {
+      "key": "eed853daf0936c6e",
+      "author": "FondueForDays",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fonduefordays",
+      "posted_relative": "for 17 t siden",
+      "text": "Innlegget er slettet.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 21,
       "has_link": false
     }
   ]

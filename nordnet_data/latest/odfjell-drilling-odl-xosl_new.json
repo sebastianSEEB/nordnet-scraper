@@ -1,9 +1,39 @@
 {
   "slug": "odfjell-drilling-odl-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/odfjell-drilling-odl-xosl",
-  "scraped_at": "2026-12-14T08:23:50.981197+00:00",
+  "scraped_at": "2026-12-15T02:42:15.956797+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "16868c6d9b7a3d4b",
+      "author": "baleros",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/baleros",
+      "posted_relative": null,
+      "text": "10. des. hvorfor selger noen på 109 - når aksjen har brutt gjennom motstanden på 108 - og går rett til 111,4 før jul iflg teknisk analyse. Er ikke investorene interessert i maximum profitt. Dessuten, denne aksjen vil gradvis legge på seg og passere 120 ila 2027 + 10% utbytte. Hva er det folk tenker med?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        8
+      ],
+      "links": [],
+      "char_count": 304,
+      "has_link": false
+    },
+    {
+      "key": "d09ff5f2fd91fe80",
+      "author": "palyful",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/palyful",
+      "posted_relative": "for 5 t siden",
+      "text": "Ingen rater på ODLs rigger nå under 500",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 39,
+      "has_link": false
+    }
+  ]
 }

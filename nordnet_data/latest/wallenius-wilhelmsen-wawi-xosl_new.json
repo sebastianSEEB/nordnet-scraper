@@ -1,9 +1,38 @@
 {
   "slug": "wallenius-wilhelmsen-wawi-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/wallenius-wilhelmsen-wawi-xosl",
-  "scraped_at": "2026-12-14T08:22:18.526088+00:00",
+  "scraped_at": "2026-12-15T02:40:36.719604+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "a795721719726ce7",
+      "author": "Jarl Grom",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jarl-grom",
+      "posted_relative": "for 16 t siden",
+      "text": "WAWI er langt mer enn \"ren bil og RoRo-shipping logistikkoperatør\".",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 67,
+      "has_link": false
+    },
+    {
+      "key": "224d47f2545bc827",
+      "author": "Inbestor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/inbestor",
+      "posted_relative": "for 12 t siden",
+      "text": "fra 177 til 163 en nedgang på 8% på 1,5 dag 🤷",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 45,
+      "has_link": false
+    }
+  ]
 }

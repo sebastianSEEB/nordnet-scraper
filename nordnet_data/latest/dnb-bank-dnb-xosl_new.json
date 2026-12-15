@@ -1,24 +1,37 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-14T08:26:31.243965+00:00",
+  "scraped_at": "2026-12-15T02:45:07.433168+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 1,
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "6b399fd3e6f4e5a3",
+      "key": "0be344a283fb3a22",
+      "author": "Bastus68",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bastus68",
+      "posted_relative": "for 9 t siden",
+      "text": "Tror den blir holdt rolig på dagens nivå",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 40,
+      "has_link": false
+    },
+    {
+      "key": "b93fa11ae1b6c2e1",
       "author": "Gullfisk_1",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gullfisk_1",
-      "posted_relative": "for 55 min siden",
-      "text": "Liten rekyl i dag?",
+      "posted_relative": "for 16 t siden",
+      "text": "Over 320 i morgen",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        2
+        1
       ],
       "links": [],
-      "char_count": 18,
+      "char_count": 17,
       "has_link": false
     }
   ]
