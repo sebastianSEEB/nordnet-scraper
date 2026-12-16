@@ -1,38 +1,25 @@
 {
   "slug": "veidekke-vei-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/veidekke-vei-xosl",
-  "scraped_at": "2026-12-16T13:01:09.417640+00:00",
+  "scraped_at": "2026-12-16T17:37:07.164516+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 2,
+  "total_posts_on_page": 6,
+  "new_posts_count": 1,
   "posts": [
     {
-      "key": "9732c745d775c2e7",
-      "author": "ehmelb",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ehmelb",
-      "posted_relative": "for 2 døgn siden",
-      "text": "Tok gevinst i dag 28% Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [],
-      "char_count": 41,
-      "has_link": false
-    },
-    {
-      "key": "56027733866bd96a",
-      "author": "Calle1756",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/calle1756",
-      "posted_relative": "for 5 t siden",
-      "text": "All gevinst er god gevinst, gratulerer!",
+      "key": "9c3ee263f23462c6",
+      "author": "InvestorNJ",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/investornj",
+      "posted_relative": "for 1 t siden",
+      "text": "https://e24.no/bors/nyheter/a/306579?pinnedEntry=306579 Ramler inn jevnt og trutt 👏",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
-      "links": [],
-      "char_count": 39,
-      "has_link": false
+      "links": [
+        "https://e24.no/bors/nyheter/a/306579?pinnedEntry=306579"
+      ],
+      "char_count": 83,
+      "has_link": true
     }
   ]
 }

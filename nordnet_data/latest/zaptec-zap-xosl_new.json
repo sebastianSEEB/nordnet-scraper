@@ -1,39 +1,53 @@
 {
   "slug": "zaptec-zap-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/zaptec-zap-xosl",
-  "scraped_at": "2026-12-16T12:59:32.363834+00:00",
+  "scraped_at": "2026-12-16T17:35:32.567764+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 2,
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "5080a4b4ac3cc998",
-      "author": "Junkeren59",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/junkeren59",
+      "key": "a6c5f63ee989e13f",
+      "author": "XAU",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/xau",
+      "posted_relative": "for 2 t siden",
+      "text": "Gav på 57, vurderer å slenge inn en liten posisjon til ved en evt liten nedgang",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 79,
+      "has_link": false
+    },
+    {
+      "key": "6567c952ae82a587",
+      "author": "Megli",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/megli",
+      "posted_relative": "for 2 t siden · Endret",
+      "text": "Close 30 øre under ATH, spennende tider!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        1
+      ],
+      "links": [],
+      "char_count": 40,
+      "has_link": false
+    },
+    {
+      "key": "9d1279a235d6f565",
+      "author": "BudFoxW",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/budfoxw",
       "posted_relative": "for 1 t siden",
-      "text": "100 kr neste år høres mye ut, men hvis ZAP øker sin markedsandel, bedrer marginene og inntjening så kan det være mulig mot slutten av 2027, gitt at man priser inn høy vekst også i 2028. Hvis vi tar utgangspunkt i antatt marked for elbiler og salg av ladere, er det forventet en årlig vekst på 25% (CAGR) frem til 2035, tror jeg det er et bra utgangspunkt også for veksten til ZAP. Det fordrer selvfølgelig en meget viktig ting, at de faktisk har produksjonskapasitet. Det er nok antakelig også gode planer for dette.",
+      "text": "· 🤩🤩",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         1
       ],
       "links": [],
-      "char_count": 516,
-      "has_link": false
-    },
-    {
-      "key": "80d687bcda99ecf3",
-      "author": "Presley",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/presley",
-      "posted_relative": "for 2 t siden",
-      "text": "· Så gikk jeg all in.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 21,
+      "char_count": 4,
       "has_link": false
     }
   ]
