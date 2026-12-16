@@ -1,9 +1,69 @@
 {
   "slug": "hoegh-autoliners-hauto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hoegh-autoliners-hauto-xosl",
-  "scraped_at": "2026-12-15T05:51:40.646014+00:00",
+  "scraped_at": "2026-12-16T01:43:29.964207+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "3509d1ccd192537a",
+      "author": "The special one",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/the-special-one",
+      "posted_relative": "for 16 t siden",
+      "text": "Er det noen guiding rundt fremtidige utbytter?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        3
+      ],
+      "links": [],
+      "char_count": 46,
+      "has_link": false
+    },
+    {
+      "key": "d742cce0a663c8b2",
+      "author": "Oeme1969",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/oeme1969",
+      "posted_relative": "for 14 t siden",
+      "text": "Salget på 156 er tvilsom. Glem det...",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 37,
+      "has_link": false
+    },
+    {
+      "key": "90d0b00231d19347",
+      "author": "sanoj1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sanoj1",
+      "posted_relative": "for 13 t siden",
+      "text": "Husk at vi er opp 60% i år..",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 28,
+      "has_link": false
+    },
+    {
+      "key": "e83a3b160bef6490",
+      "author": "kevintheG",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kevintheg",
+      "posted_relative": "for 13 t siden",
+      "text": "Ble spist opp nå😁",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 17,
+      "has_link": false
+    }
+  ]
 }

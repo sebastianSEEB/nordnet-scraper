@@ -1,9 +1,38 @@
 {
   "slug": "sparebank-1-ostlandet-spol-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sparebank-1-ostlandet-spol-xosl",
-  "scraped_at": "2026-12-15T05:53:52.915219+00:00",
+  "scraped_at": "2026-12-16T01:45:50.035742+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "e1634d20cb513b35",
+      "author": "BrageBV",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bragebv",
+      "posted_relative": null,
+      "text": "11. des. Innlegget er slettet. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 50,
+      "has_link": false
+    },
+    {
+      "key": "06011820f0903c5a",
+      "author": "BrageBV",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bragebv",
+      "posted_relative": null,
+      "text": "11. des. Leste feil, helt enig👍🏼😊",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 33,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,39 @@
 {
   "slug": "abg-sundal-collier-holding-abg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/abg-sundal-collier-holding-abg-xosl",
-  "scraped_at": "2026-12-15T05:57:26.951424+00:00",
+  "scraped_at": "2026-12-16T01:49:33.203051+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "7a93e08ee86011f9",
+      "author": "Investforfuture",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/investforfuture",
+      "posted_relative": null,
+      "text": "10. des. Må inrømme at jeg er overrasket over at denne har falt 20% i år. Kjedelig aksje som man bare har i en utbytte protefølje og som gir bra direkteavkastning. Har bytte om litt i mitt oppsett og gjort en bra økning i denne.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        9
+      ],
+      "links": [],
+      "char_count": 228,
+      "has_link": false
+    },
+    {
+      "key": "889f82b155ccbe63",
+      "author": "JohnKane",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/johnkane",
+      "posted_relative": "for 12 t siden",
+      "text": "Har du ikke fått med deg oppsigelsen av meglere og nedskalering av meglertjenester over en lav sko? Som resultat av AI inntreden forbereder bransjen seg på en tsunamibølge.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 172,
+      "has_link": false
+    }
+  ]
 }

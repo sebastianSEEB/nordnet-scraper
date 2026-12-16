@@ -1,9 +1,53 @@
 {
   "slug": "bevest-bint-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/bevest-bint-xosl",
-  "scraped_at": "2026-12-15T05:57:45.133882+00:00",
+  "scraped_at": "2026-12-16T01:49:52.308069+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "942348d5c9ca25cc",
+      "author": "Skinnheis1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/skinnheis1",
+      "posted_relative": null,
+      "text": "11. des. Tror Akvafuture kan blomstre under Sinkaberg, med nytt styre og ikke minst daglig leder! Det har etter ryktene sluttet ekstremt mye gode folk med kompetanse grunnet daglig leder, blir spennende å se om de klarer å lokke tilbake noen av disse.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 251,
+      "has_link": false
+    },
+    {
+      "key": "2000013e8bd501e2",
+      "author": "Steffo01",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/steffo01",
+      "posted_relative": "for 12 t siden",
+      "text": "Denne fremstår vel som relativt gunstig priset nå men den lave omsetningen skremmer. Mer omsetning og kanskje utbytter kunne kanskje fått fart på sakene? Hva tenker dere? Kjøp eller bør man holde seg unna? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 225,
+      "has_link": false
+    },
+    {
+      "key": "4e65a5dec855aa2d",
+      "author": "Steffo01",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/steffo01",
+      "posted_relative": "for 6 t siden",
+      "text": "Netto substansverdi (NAV) steg til NOK 3 203 millioner (NOK 31,0 per aksje) i tredje kvartal 2026, opp fra NOK 3 068 millioner (NOK 29,7 per aksje) i forrige kvartal.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 166,
+      "has_link": false
+    }
+  ]
 }

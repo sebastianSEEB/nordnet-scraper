@@ -1,9 +1,65 @@
 {
   "slug": "aker-bp-akrbp-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/aker-bp-akrbp-xosl",
-  "scraped_at": "2026-12-15T05:55:55.701737+00:00",
+  "scraped_at": "2026-12-16T01:47:59.091169+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "9ad5c6b1d4f53ab8",
+      "author": "Viper77",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/viper77",
+      "posted_relative": "for 8 t siden",
+      "text": "Uansett holdes kruttet tørt her i gården. Nærmer oss bedre priser nå. 250 er bra. 230 enda bedre. Da er vi godt over 10 prosent årlig direkte avkastning.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 153,
+      "has_link": false
+    },
+    {
+      "key": "d8e67b46ece3afa2",
+      "author": "Baretap12",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/baretap12",
+      "posted_relative": null,
+      "text": "11. des. Når er neste blokk salg forventet gjennomført? Hva er forventningene, noe rundt 250 kroner?",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 100,
+      "has_link": false
+    },
+    {
+      "key": "9a8dbd1a7a36f71d",
+      "author": "Baretap12",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/baretap12",
+      "posted_relative": "for 9 t siden",
+      "text": "Blir spennende når lockup utgår og man trolig får store blokk salg. Tipper rundt 250",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [],
+      "char_count": 84,
+      "has_link": false
+    },
+    {
+      "key": "d18779c1f36125d1",
+      "author": "utbytteinvestor88",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/utbytteinvestor88",
+      "posted_relative": "for 9 t siden",
+      "text": "Det er inngangen eg sparer opp til men tror mer på en plass rundt 260/270 kr",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 76,
+      "has_link": false
+    }
+  ]
 }

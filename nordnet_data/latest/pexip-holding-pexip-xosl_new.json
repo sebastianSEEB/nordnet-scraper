@@ -1,9 +1,25 @@
 {
   "slug": "pexip-holding-pexip-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/pexip-holding-pexip-xosl",
-  "scraped_at": "2026-12-15T05:54:22.447799+00:00",
+  "scraped_at": "2026-12-16T01:46:21.210828+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "80618b05e6bd2a67",
+      "author": "HeikenHei",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/heikenhei",
+      "posted_relative": null,
+      "text": "11. des. Veldig rar reaksjon- pexip leverer Peer to Peer sikker video uten skylagring. Har det noen gang vært større behov?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 123,
+      "has_link": false
+    }
+  ]
 }

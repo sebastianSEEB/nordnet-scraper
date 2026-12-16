@@ -1,9 +1,39 @@
 {
   "slug": "selvaag-bolig-sbo-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/selvaag-bolig-sbo-xosl",
-  "scraped_at": "2026-12-15T05:57:34.282238+00:00",
+  "scraped_at": "2026-12-16T01:49:40.802397+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "b5f78fa192b4a314",
+      "author": "turnaraound123",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/turnaraound123",
+      "posted_relative": null,
+      "text": "10. des. · Endret Spørs om ikke ledelsen må tråkke litt på bremsene nå, likviditeten er ganske lav, og de har jo gitt ganske gass med byggestart samtidig som lageret er bygget opp med dyre enheter ca 11mnok i snitt på usolgte som tynger balansen. Er en del som leveres i Q4 men trolig ikke nok til at man klarer å opprettholde utbytte. I tillegg må man betale litt ned på gjeld etter hvert Utbytte for 2026 blir nok et interessant bunnivå as it should Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        6
+      ],
+      "links": [],
+      "char_count": 471,
+      "has_link": false
+    },
+    {
+      "key": "83924523e458db5e",
+      "author": "BBBTRH",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bbbtrh",
+      "posted_relative": "for 10 t siden",
+      "text": "De betaler ut resultatet. Mange overleverte.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 44,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,23 @@
 {
   "slug": "elkem-elk-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/elkem-elk-xosl",
-  "scraped_at": "2026-12-15T05:53:09.188715+00:00",
+  "scraped_at": "2026-12-16T01:45:03.022928+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "553c2b0da3af3e64",
+      "author": "Jallaprinsen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jallaprinsen",
+      "posted_relative": null,
+      "text": "11. des. Utbytte i 27 blir det vell neppe, men kanskje i 28? Payout-ratio på 30-50% av konsensus estimat gir 1,05-1,75kr/aksje.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 127,
+      "has_link": false
+    }
+  ]
 }

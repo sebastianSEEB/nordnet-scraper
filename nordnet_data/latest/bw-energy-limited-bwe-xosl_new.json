@@ -1,9 +1,40 @@
 {
   "slug": "bw-energy-limited-bwe-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/bw-energy-limited-bwe-xosl",
-  "scraped_at": "2026-12-15T05:55:14.397345+00:00",
+  "scraped_at": "2026-12-16T01:47:16.131017+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "a5d1cf949263f15f",
+      "author": "Hum1esnurr",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hum1esnurr",
+      "posted_relative": "for 17 t siden",
+      "text": "Nå har maromba B skrudd av AISen sin i 6 dager, tror dere vi snart får en markedsoppdatering om at den har kommet seg ut av Hormuz? https://www.vesselfinder.com/vessels/details/8764262",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.vesselfinder.com/vessels/details/8764262"
+      ],
+      "char_count": 184,
+      "has_link": true
+    },
+    {
+      "key": "330cfba0004f4c90",
+      "author": "PantaReiOgNåErJegLei",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pantareiognaerjeglei",
+      "posted_relative": null,
+      "text": "11. des. \" SB1 Markets oppgraderer anbefalingen på BW Energy til kjøp, ifølge et notat fredag.\" Det er da noe",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 109,
+      "has_link": false
+    }
+  ]
 }

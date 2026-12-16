@@ -1,9 +1,53 @@
 {
   "slug": "grieg-seafood-gsf-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/grieg-seafood-gsf-xosl",
-  "scraped_at": "2026-12-15T05:54:18.774030+00:00",
+  "scraped_at": "2026-12-16T01:46:17.250524+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "2864d49bb9bb7acf",
+      "author": "Runar KP",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/runar-kp",
+      "posted_relative": "for 10 t siden",
+      "text": "https://e24.no/hav-og-sjoemat/i/vkA2Wj/vil-fjerne-norsk-laks-fra-europeiske-butikker-en-massiv-matskandale",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://e24.no/hav-og-sjoemat/i/vkA2Wj/vil-fjerne-norsk-laks-fra-europeiske-butikker-en-massiv-matskandale"
+      ],
+      "char_count": 106,
+      "has_link": true
+    },
+    {
+      "key": "06e20c51ccd48d81",
+      "author": "StortTap 2.0",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/storttap-20",
+      "posted_relative": null,
+      "text": "11. des. Grieg er et rent lakseselskap med mye gjeld i forhold til aksjeverdien. Ti kroner høyere laksepris gir rundt 300 millioner mer i EBIT. Det tilsvarer rundt 12 % av markedsverdien før skatt. Lerøy har også hvitfisk, ørret og videreforedling, og da gir samme prisoppgang en mindre prosentvis effekt per aksje. Tror du at lakseprisen stiger, gir Grieg mest igjen for det.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 376,
+      "has_link": false
+    },
+    {
+      "key": "bff2aef3bb36f274",
+      "author": "AlloNo",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/allono",
+      "posted_relative": "for 12 t siden",
+      "text": "Tikker vi ned under 20 kr/aksje før nyttår? Trenden er der.",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 59,
+      "has_link": false
+    }
+  ]
 }

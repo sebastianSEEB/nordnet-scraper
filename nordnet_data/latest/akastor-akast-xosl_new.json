@@ -1,9 +1,85 @@
 {
   "slug": "akastor-akast-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/akastor-akast-xosl",
-  "scraped_at": "2026-12-15T05:55:25.557656+00:00",
+  "scraped_at": "2026-12-16T01:47:27.377306+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 5,
+  "posts": [
+    {
+      "key": "eb15d11d36d944c1",
+      "author": "kikkern",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kikkern",
+      "posted_relative": null,
+      "text": "11. des. Prøver en liten pott her, sånn i første omgang. Dumt eller lurt vil fremtiden vise. Et lite tilbud i dag, men håper det vinduet lukker seg fort!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 153,
+      "has_link": false
+    },
+    {
+      "key": "175ce6ef5e37f0a6",
+      "author": "nieto",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nieto",
+      "posted_relative": null,
+      "text": "11. des. Satser på det. Jeg solgte 30% igår ettermiddag på 10.64 og kjøpte tilbake idag på 10,10 i tillegg til å øke beholdningen enda litt.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 140,
+      "has_link": false
+    },
+    {
+      "key": "8194b98210e4a83a",
+      "author": "Hjørnet",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hjrnet",
+      "posted_relative": null,
+      "text": "11. des. En liten justering etter HMH nedgang i går. Litt opp igjen utover ettermiddagen?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 89,
+      "has_link": false
+    },
+    {
+      "key": "663357830deddcaf",
+      "author": "Svarttinden",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/svarttinden",
+      "posted_relative": null,
+      "text": "11. des. Nok et vakkert fall for Akastor. Liker Buffets metode👍 God helg😎",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 73,
+      "has_link": false
+    },
+    {
+      "key": "c825c5792370dea0",
+      "author": "Hjørnet",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hjrnet",
+      "posted_relative": "for 13 t siden",
+      "text": "HMH snudde opp i går, 24 cent, følger Akstor etter?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 51,
+      "has_link": false
+    }
+  ]
 }

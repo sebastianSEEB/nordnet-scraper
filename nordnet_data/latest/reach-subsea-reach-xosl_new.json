@@ -1,22 +1,40 @@
 {
   "slug": "reach-subsea-reach-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/reach-subsea-reach-xosl",
-  "scraped_at": "2026-12-15T05:58:03.000643+00:00",
+  "scraped_at": "2026-12-16T01:50:10.980636+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 1,
+  "total_posts_on_page": 7,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "dfdcaa043d172cbe",
-      "author": "kristofferad",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kristofferad",
-      "posted_relative": "for 59 min siden",
-      "text": "Og hva skjer med Reach Subsea hvis Reach Remote blir børsnotert?",
+      "key": "648fc22dfd8be614",
+      "author": "h3nk1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/h3nk1",
+      "posted_relative": null,
+      "text": "11. des. REMOTE godkjent for oppdrag i Danmark og Nederland. Da gjenstår kun Tyskland for full operasjonell tilgang til Nordsjøen.",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        14,
+        5
+      ],
       "links": [],
-      "char_count": 64,
+      "char_count": 130,
+      "has_link": false
+    },
+    {
+      "key": "71487e7d91d60087",
+      "author": "h3nk1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/h3nk1",
+      "posted_relative": "for 18 t siden",
+      "text": "Næss/Nordea-fondene flagger over 15 prosent.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        10
+      ],
+      "links": [],
+      "char_count": 44,
       "has_link": false
     }
   ]

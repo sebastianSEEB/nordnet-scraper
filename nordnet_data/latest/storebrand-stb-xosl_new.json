@@ -1,9 +1,67 @@
 {
   "slug": "storebrand-stb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/storebrand-stb-xosl",
-  "scraped_at": "2026-12-15T05:56:21.454012+00:00",
+  "scraped_at": "2026-12-16T01:48:26.743347+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "5b2f2c16e256585a",
+      "author": "Svantesvoken",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/svantesvoken",
+      "posted_relative": null,
+      "text": "11. des. Her peip det i telefon at Stopp Loss-ordren hadde blitt effektuert, så jagga glad jeg hadde lagt inn den sånn dette sluttta inn mot helga.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 147,
+      "has_link": false
+    },
+    {
+      "key": "a4db92eff050fee0",
+      "author": "Svantesvoken",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/svantesvoken",
+      "posted_relative": null,
+      "text": "11. des. Det var et perfekt tidspunkt om man ville treffe en topp ;)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 68,
+      "has_link": false
+    },
+    {
+      "key": "07ca4e767910cc6b",
+      "author": "Arthurs",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/arthurs",
+      "posted_relative": null,
+      "text": "11. des. Ned 3,12% i dag og nær 200 mill.kr omsatt. Hvorfor?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        6
+      ],
+      "links": [],
+      "char_count": 60,
+      "has_link": false
+    },
+    {
+      "key": "25d1d113a933274a",
+      "author": "El runos",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/el-runos",
+      "posted_relative": null,
+      "text": "11. des. · Japp",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 15,
+      "has_link": false
+    }
+  ]
 }
