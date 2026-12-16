@@ -1,40 +1,7 @@
 {
  "started": "2026-10-30",
- "cash": 112.498384,
+ "cash": 37125.705844,
  "positions": [
-  {
-   "ticker": "BNOR.OL",
-   "signal_date": "2026-11-27",
-   "entry_date": "2026-11-30",
-   "entry_px": 510.0,
-   "shares": 24.314843,
-   "cost": 12425.420575,
-   "held": 9,
-   "p": 1.0,
-   "last_px": 515.0
-  },
-  {
-   "ticker": "YAR.OL",
-   "signal_date": "2026-11-27",
-   "entry_date": "2026-11-30",
-   "entry_px": 385.700012,
-   "shares": 32.150815,
-   "cost": 12425.420575,
-   "held": 9,
-   "p": 0.989583,
-   "last_px": 380.100006
-  },
-  {
-   "ticker": "RING.OL",
-   "signal_date": "2026-11-27",
-   "entry_date": "2026-11-30",
-   "entry_px": 441.0,
-   "shares": 28.119206,
-   "cost": 12425.420575,
-   "held": 9,
-   "p": 0.979167,
-   "last_px": 450.0
-  },
   {
    "ticker": "EPR.OL",
    "signal_date": "2026-12-02",
@@ -42,9 +9,9 @@
    "entry_px": 84.300003,
    "shares": 150.285916,
    "cost": 12694.492126,
-   "held": 6,
+   "held": 8,
    "p": 1.0,
-   "last_px": 85.300003
+   "last_px": 84.699997
   },
   {
    "ticker": "PROT.OL",
@@ -53,9 +20,9 @@
    "entry_px": 501.5,
    "shares": 25.262419,
    "cost": 12694.492126,
-   "held": 6,
+   "held": 8,
    "p": 0.989691,
-   "last_px": 527.5
+   "last_px": 527.0
   },
   {
    "ticker": "PARB.OL",
@@ -64,9 +31,9 @@
    "entry_px": 47.849998,
    "shares": 264.767054,
    "cost": 12694.492126,
-   "held": 6,
+   "held": 8,
    "p": 0.969072,
-   "last_px": 47.700001
+   "last_px": 47.200001
   },
   {
    "ticker": "STB.OL",
@@ -75,9 +42,9 @@
    "entry_px": 202.399994,
    "shares": 62.412493,
    "cost": 12657.603412,
-   "held": 5,
+   "held": 7,
    "p": 1.0,
-   "last_px": 201.600006
+   "last_px": 198.399994
   },
   {
    "ticker": "AKSO.OL",
@@ -86,12 +53,31 @@
    "entry_px": 36.119999,
    "shares": 349.731135,
    "cost": 12657.603412,
-   "held": 5,
+   "held": 7,
    "p": 0.969388,
-   "last_px": 36.580002
+   "last_px": 35.66
   }
  ],
- "pending": [],
+ "pending": [
+  {
+   "ticker": "DNB.OL",
+   "signal_date": "2026-12-14",
+   "alloc": 12564.909111,
+   "p": 0.989691
+  },
+  {
+   "ticker": "AKRBP.OL",
+   "signal_date": "2026-12-14",
+   "alloc": 12564.909111,
+   "p": 0.979381
+  },
+  {
+   "ticker": "AUSS.OL",
+   "signal_date": "2026-12-14",
+   "alloc": 12564.909111,
+   "p": 0.969072
+  }
+ ],
  "closed": [
   {
    "ticker": "ENDUR.OL",
@@ -300,6 +286,45 @@
    "last_px": 144.800003,
    "exit_date": "2026-12-02",
    "ret": 0.114574
+  },
+  {
+   "ticker": "BNOR.OL",
+   "signal_date": "2026-11-27",
+   "entry_date": "2026-11-30",
+   "entry_px": 510.0,
+   "shares": 24.314843,
+   "cost": 12425.420575,
+   "held": 10,
+   "p": 1.0,
+   "last_px": 492.0,
+   "exit_date": "2026-12-11",
+   "ret": -0.039149
+  },
+  {
+   "ticker": "YAR.OL",
+   "signal_date": "2026-11-27",
+   "entry_date": "2026-11-30",
+   "entry_px": 385.700012,
+   "shares": 32.150815,
+   "cost": 12425.420575,
+   "held": 10,
+   "p": 0.989583,
+   "last_px": 383.600006,
+   "exit_date": "2026-12-11",
+   "ret": -0.009419
+  },
+  {
+   "ticker": "RING.OL",
+   "signal_date": "2026-11-27",
+   "entry_date": "2026-11-30",
+   "entry_px": 441.0,
+   "shares": 28.119206,
+   "cost": 12425.420575,
+   "held": 10,
+   "p": 0.979167,
+   "last_px": 454.899994,
+   "exit_date": "2026-12-11",
+   "ret": 0.027397
   }
  ],
  "equity": [
@@ -422,7 +447,15 @@
   {
    "date": "2026-12-10",
    "equity": 101659.038529
+  },
+  {
+   "date": "2026-12-11",
+   "equity": 99982.217069
+  },
+  {
+   "date": "2026-12-14",
+   "equity": 100519.272885
   }
  ],
- "last_date": "2026-12-10"
+ "last_date": "2026-12-14"
 }
