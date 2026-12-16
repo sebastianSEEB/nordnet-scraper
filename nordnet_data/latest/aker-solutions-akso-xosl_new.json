@@ -1,9 +1,25 @@
 {
   "slug": "aker-solutions-akso-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/aker-solutions-akso-xosl",
-  "scraped_at": "2026-12-16T02:40:44.452117+00:00",
+  "scraped_at": "2026-12-16T13:00:19.353202+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "15c882e57a2d3a0e",
+      "author": "BigChief",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bigchief",
+      "posted_relative": "for 6 t siden",
+      "text": "når rette kontrakten kommer,så får nok denne fart på seg :)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 59,
+      "has_link": false
+    }
+  ]
 }

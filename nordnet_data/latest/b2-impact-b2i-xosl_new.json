@@ -1,9 +1,52 @@
 {
   "slug": "b2-impact-b2i-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/b2-impact-b2i-xosl",
-  "scraped_at": "2026-12-16T02:40:48.110609+00:00",
+  "scraped_at": "2026-12-16T13:00:23.298299+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "aa12e1f558c15c8f",
+      "author": "Nettløkinvestor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nettlkinvestor",
+      "posted_relative": "for 5 t siden",
+      "text": "Det er ikke det verste stedet å være tungt lastet. Det finnes ikke noe univers hvor B2I betaler ut 2,40 kroner aksjen neste år, og blir værende på 23 kroner....",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 160,
+      "has_link": false
+    },
+    {
+      "key": "96d2ea5367bbf9ed",
+      "author": "Boffa72",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/boffa72",
+      "posted_relative": "for 21 t siden",
+      "text": "Noen som fikk  supre kjøp i dag. Fyllte på litt for tidlig, men, er fornøyd uansett Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [],
+      "char_count": 103,
+      "has_link": false
+    },
+    {
+      "key": "ecc53d4483e421aa",
+      "author": "Maggan1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/maggan1",
+      "posted_relative": "for 36 min siden",
+      "text": "Fin pris nå, blir å fylle på",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 28,
+      "has_link": false
+    }
+  ]
 }

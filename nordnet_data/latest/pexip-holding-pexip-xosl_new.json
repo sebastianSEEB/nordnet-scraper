@@ -1,9 +1,54 @@
 {
   "slug": "pexip-holding-pexip-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/pexip-holding-pexip-xosl",
-  "scraped_at": "2026-12-16T02:41:46.015568+00:00",
+  "scraped_at": "2026-12-16T13:01:25.382030+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "3af406a754b6e6f8",
+      "author": "mr.mouse",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrmouse",
+      "posted_relative": "for 2 t siden",
+      "text": "Ingen grunn for at denne skal stoppe.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 37,
+      "has_link": false
+    },
+    {
+      "key": "8c451fb150063b27",
+      "author": "gstandre1997",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gstandre1997",
+      "posted_relative": "for 1 t siden",
+      "text": "Ikke før mellom 87-90",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 21,
+      "has_link": false
+    },
+    {
+      "key": "a35ee5d036506643",
+      "author": "HeikenHei",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/heikenhei",
+      "posted_relative": "for 2 t siden",
+      "text": "Nei - harru sett 💪",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 18,
+      "has_link": false
+    }
+  ]
 }

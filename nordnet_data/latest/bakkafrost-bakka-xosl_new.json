@@ -1,9 +1,55 @@
 {
   "slug": "bakkafrost-bakka-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/bakkafrost-bakka-xosl",
-  "scraped_at": "2026-12-16T02:40:51.742933+00:00",
+  "scraped_at": "2026-12-16T13:00:27.215131+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 6,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "af2bd23b2840d8bd",
+      "author": "Senthil",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/senthil",
+      "posted_relative": "for 5 t siden",
+      "text": "https://fisk.no/oppdrett/8042-lakseprisen-opp-5-46-kroner-i-veke-50",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [
+        "https://fisk.no/oppdrett/8042-lakseprisen-opp-5-46-kroner-i-veke-50"
+      ],
+      "char_count": 67,
+      "has_link": true
+    },
+    {
+      "key": "58333563df340d5c",
+      "author": "Ballkjeks",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ballkjeks",
+      "posted_relative": "for 4 t siden",
+      "text": "Mulig forklaring på kortsiktig svakhet i laks: Lakseprisen er \"lav\" i Q4 sammenlignet med tidligere år. Q4 estimatene i år, tilser laksepris på ca. 82 NOK. Realiteten er nærmere 75 QTD. Derfor skal Q4 estimatene godt ned (volum motvirker noe). I tillegg prises selskapene høyt på running P/E, noe som til nå har betydd at markedet ser igjennom 2026, og antar et stramt marked i 2027 / 2028. Med dagens MAB melding fra stortinget, er volum potensialet mulig mye høyrere i 27/28 (ingen ting er skrevet i stein enda). Mister man troen på laksepris estimatene for 27/28, så er aksjene dyre. \"Sterk NOK\" gjør at europrisen faktisk skal ligge på rekordnivåer for å nå 27/28 estimater (alt annet likt i EUR / NOK). I tillegg er \"vinter vindu\" med høyere laksepriser snart over og man kan da ende med å få normal sesongvariasjon mot seg den kommende tiden på pris.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 856,
+      "has_link": false
+    },
+    {
+      "key": "91b047454881ee15",
+      "author": "cgwarren",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cgwarren",
+      "posted_relative": "for 1 t siden",
+      "text": "Laveste kurs i årevis, utroligt",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 31,
+      "has_link": false
+    }
+  ]
 }

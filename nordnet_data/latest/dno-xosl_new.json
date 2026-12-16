@@ -1,9 +1,81 @@
 {
   "slug": "dno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dno-xosl",
-  "scraped_at": "2026-12-16T02:41:53.256939+00:00",
+  "scraped_at": "2026-12-16T13:01:33.344093+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 5,
+  "posts": [
+    {
+      "key": "20561bd9f1c45265",
+      "author": "Capt Willy",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/capt-willy",
+      "posted_relative": "for 1 t siden",
+      "text": "svar fra AI. DNO rapporterer sine driftskostnader («lifting costs») for Nordsjøen samlet for norsk og britisk sokkel, og i tredje kvartal 2026 lå disse på 10,3 USD per fat oljeekvivalent (boe), noe som tilsvarer om lag 104,30 NOK med dagens valutakurs (1 USD = 10,13 NOK). Siden DNOs nordsjøportefølje hovedsakelig består av felt på norsk sokkel (kraftig utvidet etter oppkjøpet av Sval Energi i 2025), gir dette tallet et svært presist bilde av produksjonskostnadene på norsk sokkel.",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 484,
+      "has_link": false
+    },
+    {
+      "key": "03f52230b80b9610",
+      "author": "Prewia",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/prewia",
+      "posted_relative": "for 5 t siden",
+      "text": "· Utrolig mye negativitet rundt DNO, minste lille nedgang i oljeprisen gir store effekter på kursen, nedover. Uforståelig da selskapet vel hører til de billigste oljeselskapene",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 176,
+      "has_link": false
+    },
+    {
+      "key": "391c76ba57aaf4ce",
+      "author": "Lommemannen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lommemannen",
+      "posted_relative": "for 3 t siden",
+      "text": "Hva er DNOs kostnader pr fat produsert på Norsk sokkel?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 55,
+      "has_link": false
+    },
+    {
+      "key": "acd6b023a0b41a63",
+      "author": "tospann",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tospann",
+      "posted_relative": "for 4 t siden",
+      "text": "Litt for mangen som driter i eget reir i Dno",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 44,
+      "has_link": false
+    },
+    {
+      "key": "46e5d2ebd95f58fa",
+      "author": "Henning",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/henning",
+      "posted_relative": "for 4 t siden",
+      "text": "Kan du forklare?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 16,
+      "has_link": false
+    }
+  ]
 }

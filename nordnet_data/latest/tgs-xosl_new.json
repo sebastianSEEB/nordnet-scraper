@@ -1,9 +1,40 @@
 {
   "slug": "tgs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/tgs-xosl",
-  "scraped_at": "2026-12-16T02:42:07.964965+00:00",
+  "scraped_at": "2026-12-16T13:01:49.483805+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "bdda91defd7f7158",
+      "author": "OnklSkrue",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/onklskrue",
+      "posted_relative": "for 4 t siden",
+      "text": "Hvordan ligger vi an nå da? Var det året 2026 eller et spesifikt tidspunkt. Auto leder for året just nu.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 104,
+      "has_link": false
+    },
+    {
+      "key": "670c15d949ec7358",
+      "author": "Lottokupong",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lottokupong",
+      "posted_relative": "for 6 t siden",
+      "text": "· Og en til 🔥",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        7
+      ],
+      "links": [],
+      "char_count": 13,
+      "has_link": false
+    }
+  ]
 }

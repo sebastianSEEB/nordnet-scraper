@@ -1,9 +1,51 @@
 {
   "slug": "aker-bp-akrbp-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/aker-bp-akrbp-xosl",
-  "scraped_at": "2026-12-16T02:43:17.550058+00:00",
+  "scraped_at": "2026-12-16T13:03:02.601879+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "c123791bbced9819",
+      "author": "killed-user-21009z",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/killed-user-21009z",
+      "posted_relative": "for 2 t siden",
+      "text": "· Fortsetter oljen ned, er det vel bare et tidsspørsmål før hele årets oppgang er borte? Bra DA er jo så klart plaster på såret, men fader så irriterende det er å eie noe som styres så mye av en pris som fluktuerer så kraftig.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 226,
+      "has_link": false
+    },
+    {
+      "key": "4011ab50db383780",
+      "author": "helvik",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/helvik",
+      "posted_relative": "for 2 t siden",
+      "text": "Da trur eg du må vente lenge, som sagt så selger di ikkje for hva som helst pris. Men vi får se hvem som får rett :)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 116,
+      "has_link": false
+    },
+    {
+      "key": "02d925c6a1d5957b",
+      "author": "LeoSala",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/leosala",
+      "posted_relative": "for 1 t siden",
+      "text": "Jeg stemmer for at dette aksjeret kjerper seg",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 45,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,23 @@
 {
   "slug": "end-r-endur-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/end-r-endur-xosl",
-  "scraped_at": "2026-12-16T02:42:11.604005+00:00",
+  "scraped_at": "2026-12-16T13:01:53.491046+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "96097471d19731a0",
+      "author": "Nilsbyen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nilsbyen",
+      "posted_relative": "for 5 min siden",
+      "text": "Det skjer mye her, kommer jo ukentlig børsmeldinger som trigger kursen.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 71,
+      "has_link": false
+    }
+  ]
 }

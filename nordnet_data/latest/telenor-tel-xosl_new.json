@@ -1,9 +1,40 @@
 {
   "slug": "telenor-tel-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/telenor-tel-xosl",
-  "scraped_at": "2026-12-16T02:43:21.191041+00:00",
+  "scraped_at": "2026-12-16T13:03:06.863314+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "59fc2ef048bd6b0f",
+      "author": "Gråbein 44",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/grabein-44",
+      "posted_relative": "for 23 t siden",
+      "text": "· Når du ser kor lite seriøst Telenor tek henvendelsar som går på vedlikehald av ledningsnett, fortel det tydleg at dei manglar forståing av å ta vare på verdiar. Kan det være dei har mista \"bakkekontakten?\" Vis 1 kommentar til",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 227,
+      "has_link": false
+    },
+    {
+      "key": "826481b5d88edb36",
+      "author": "dizzyknight",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dizzyknight",
+      "posted_relative": "for 3 t siden",
+      "text": "· De eier ikke ledningen du har sendt bilder av.😅",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 49,
+      "has_link": false
+    }
+  ]
 }

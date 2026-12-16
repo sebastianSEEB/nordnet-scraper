@@ -1,9 +1,40 @@
 {
   "slug": "dof-group-dofg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dof-group-dofg-xosl",
-  "scraped_at": "2026-12-16T02:40:15.115075+00:00",
+  "scraped_at": "2026-12-16T12:59:48.490910+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "fb59f49665084c71",
+      "author": "PriiceX",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/priicex",
+      "posted_relative": "for 3 t siden",
+      "text": "Meget interessant oppside her nå. 13% opp til konsensus av analytikerne. Det drives godt og vi er snart ferdig med et nytt kvartal, eller utbytteperiode om man vil😃",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 164,
+      "has_link": false
+    },
+    {
+      "key": "fe042605ccf89058",
+      "author": "neeskens",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/neeskens",
+      "posted_relative": "for 4 t siden",
+      "text": "Da kjøper vi noen av hennes aksjer hver",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 39,
+      "has_link": false
+    }
+  ]
 }

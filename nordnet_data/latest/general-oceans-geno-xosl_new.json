@@ -1,9 +1,39 @@
 {
   "slug": "general-oceans-geno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/general-oceans-geno-xosl",
-  "scraped_at": "2026-12-16T02:44:43.811192+00:00",
+  "scraped_at": "2026-12-16T13:04:33.561678+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "c65d7219c025b5b6",
+      "author": "uklar",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/uklar",
+      "posted_relative": "for 18 t siden",
+      "text": "Bunnen nådd ? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [],
+      "char_count": 33,
+      "has_link": false
+    },
+    {
+      "key": "2897a6b841357e65",
+      "author": "pGFPuv",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pgfpuv",
+      "posted_relative": "for 2 t siden",
+      "text": "Dyrere dollar vil løfte aksjen",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 30,
+      "has_link": false
+    }
+  ]
 }

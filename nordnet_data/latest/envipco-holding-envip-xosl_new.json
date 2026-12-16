@@ -1,9 +1,54 @@
 {
   "slug": "envipco-holding-envip-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/envipco-holding-envip-xosl",
-  "scraped_at": "2026-12-16T02:45:01.902252+00:00",
+  "scraped_at": "2026-12-16T13:04:52.612111+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "39e02ddefbf3ed39",
+      "author": "Me a Bull.",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/me-a-bull",
+      "posted_relative": "for 4 t siden",
+      "text": "TOMRA/ENVIPCO: SB1 MARKETS SER BEHOV FOR OPPTIL 12.000 RVM-ER I DEHLI https://www.finansavisen.no/tdn/2026/12/16/06624733/tomra-envipco-sb1-markets-ser-behov-for-opptil-12.000-rvm-er-i-dehli",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        1
+      ],
+      "links": [
+        "https://www.finansavisen.no/tdn/2026/12/16/06624733/tomra-envipco-sb1-markets-ser-behov-for-opptil-12.000-rvm-er-i-dehli"
+      ],
+      "char_count": 190,
+      "has_link": true
+    },
+    {
+      "key": "aef0fb8d25aa2169",
+      "author": "Selorn",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/selorn",
+      "posted_relative": "for 1 t siden",
+      "text": "Ref Delhi <<Dersom Tomra skulle vinne hele markedet, anslår vi at dette vil tilføre en verdi på 1,2 kroner pr aksje, sammenlignet med 4,7 kroner pr aksje for Envipco. Det er imidlertid fortsatt uklart hva tidsplanen for gjennomføring blir, hvilken panteandel som vil gjelde, og i hvilken grad pantemaskiner vil bli benyttet>>, skriver SB1 Markets. Dette viser klart hvor mye verdi hver avtale tilføyer Envipco kontra Tomra.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 423,
+      "has_link": false
+    },
+    {
+      "key": "8fed252b29d14647",
+      "author": "Amenemhat",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/amenemhat",
+      "posted_relative": "for 1 t siden",
+      "text": "Da må det evnt bygges en fabrikk i India?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 41,
+      "has_link": false
+    }
+  ]
 }
