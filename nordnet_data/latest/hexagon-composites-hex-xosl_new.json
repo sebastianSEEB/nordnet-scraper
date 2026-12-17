@@ -1,9 +1,68 @@
 {
   "slug": "hexagon-composites-hex-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hexagon-composites-hex-xosl",
-  "scraped_at": "2026-12-17T02:01:57.510903+00:00",
+  "scraped_at": "2026-12-17T08:05:28.358951+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "a8bf359db2b936fa",
+      "author": "krabbePyse",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/krabbepyse",
+      "posted_relative": "for 1 min siden",
+      "text": "Hadde troen på 14+ før jul, men mulig det blir på nyåret. Spent på hva den står i til sommeren! 🎉",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 97,
+      "has_link": false
+    },
+    {
+      "key": "425662a70b06b16c",
+      "author": "ælgoksen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lgoksen",
+      "posted_relative": "for 19 t siden",
+      "text": "Forbannede algoritmer. skal vel ned på 11 igjen.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        4
+      ],
+      "links": [],
+      "char_count": 48,
+      "has_link": false
+    },
+    {
+      "key": "b09969c47291e5b4",
+      "author": "gahle",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gahle",
+      "posted_relative": "for 17 min siden",
+      "text": "Mener Hex blir en nyttårsrakett",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [],
+      "char_count": 31,
+      "has_link": false
+    },
+    {
+      "key": "9673f317a790ef39",
+      "author": "th59",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/th59",
+      "posted_relative": "for 24 min siden",
+      "text": "· emily.cherry@hexagongroup.com",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 31,
+      "has_link": false
+    }
+  ]
 }

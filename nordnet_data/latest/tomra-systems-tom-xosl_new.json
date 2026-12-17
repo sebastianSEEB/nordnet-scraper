@@ -1,9 +1,38 @@
 {
   "slug": "tomra-systems-tom-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/tomra-systems-tom-xosl",
-  "scraped_at": "2026-12-17T01:59:56.226266+00:00",
+  "scraped_at": "2026-12-17T08:03:20.729266+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "395086b0fb180c88",
+      "author": "rocksolid",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rocksolid",
+      "posted_relative": "for 9 min siden · Endret",
+      "text": "Ja, men betyr visstnok svært lite for kursen ref meldingen. Får Tomra hele markedet, som de selvfølgelig ikke får, utgjør det ca kr 1,20 per aksje. Så isolert sett så er det peanuts.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 182,
+      "has_link": false
+    },
+    {
+      "key": "3ecd3c47b5196e99",
+      "author": "favha",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/favha",
+      "posted_relative": "for 4 min siden",
+      "text": "Spenstige nyheter i dag 😊",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 25,
+      "has_link": false
+    }
+  ]
 }

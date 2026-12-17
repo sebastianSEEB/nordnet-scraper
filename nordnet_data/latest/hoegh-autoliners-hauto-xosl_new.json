@@ -1,9 +1,25 @@
 {
   "slug": "hoegh-autoliners-hauto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hoegh-autoliners-hauto-xosl",
-  "scraped_at": "2026-12-17T01:58:51.584650+00:00",
+  "scraped_at": "2026-12-17T08:02:12.342263+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "489b2324a91fbb81",
+      "author": "HenrikTJ",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/henriktj",
+      "posted_relative": "for 1 t siden",
+      "text": "Vil nyheten om at senatet i USA vil forby kinesiske biler fram til 2042 påvirke her? https://www.finansavisen.no/samfunn/2026/12/17/8404258/nattens-viktigste-nyheter",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.finansavisen.no/samfunn/2026/12/17/8404258/nattens-viktigste-nyheter"
+      ],
+      "char_count": 165,
+      "has_link": true
+    }
+  ]
 }

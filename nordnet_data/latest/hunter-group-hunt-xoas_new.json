@@ -1,106 +1,127 @@
 {
   "slug": "hunter-group-hunt-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/hunter-group-hunt-xoas",
-  "scraped_at": "2026-12-17T02:02:41.082701+00:00",
+  "scraped_at": "2026-12-17T08:06:12.669649+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 7,
+  "total_posts_on_page": 8,
+  "new_posts_count": 8,
   "posts": [
     {
-      "key": "62267675ea0b91e4",
+      "key": "12c8e81e9339cfdb",
+      "author": "Proffen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/proffen",
+      "posted_relative": "for 2 t siden · Endret",
+      "text": "Angående siste melding, så har jeg tenkt litt på hvorfor Hunter nå melder dette… En mulig teori, Hunter kan trolig bestride redelivery og kreve videre leie eller erstatning dersom Mercurias varsel bryter kontrakten.  Betalingsmislighold kan gi ytterligere pressmidler, men gir ikke automatisk Hunter rett til å holde DHTs skip tilbake til Mercuria har gjort opp gjelden. Kilde til lignende sak, selv om dette gjelder en sak som ble reist av skipets eier -> https://www.hilldickinson.com/our-view/articles/shipping-disputes-the-kos-bailment-and-causation/ Det interessante scenarioet er altså at Hunter bestrider Mercurias redelivery-varsel, fortsetter å kreve leie og dermed opprettholder den kommersielle disponeringen av Puma frem til DHT skal ha skipet tilbake. Min vurdering: Dette er absolutt verdt å undersøke, men vi mangler én avgjørende opplysning: Om Hunters avtale med Mercuria gir Hunter rett til å avvise en ugyldig redelivery og kreve at avtalen løper videre frem til DHTs redelivery. Det ville kunne gi Hunter både fortsatt inntjening og et bedre forhandlingskort mot Mercuria. Spennende dager i vente…",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        1
+      ],
+      "links": [
+        "https://www.hilldickinson.com/our-view/articles/shipping-disputes-the-kos-bailment-and-causation/"
+      ],
+      "char_count": 1117,
+      "has_link": true
+    },
+    {
+      "key": "16de60a6616a0242",
+      "author": "Triumph1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/triumph1",
+      "posted_relative": "for 1 t siden",
+      "text": "Hunter Group har krav på hele 3 måneder tapt leieinntekt i forbindelse med for tidlig tilbakelevering av DHT Puma DHT Puma er utleid til 31.3 Kan Hunter ha funnet en åpning i kontrakten som tilsier dette? Mye tyder på det. Hunter Group ved Morten Astrup motsetter seg ikke levering om de ikke har krav på det. Les nøye notis fra DN i går kveld. https://www.dn.no/investor/nyhetsstudio/181508 Jeg hadde vært svett i shortsen",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6
+      ],
+      "links": [
+        "https://www.dn.no/investor/nyhetsstudio/181508"
+      ],
+      "char_count": 423,
+      "has_link": true
+    },
+    {
+      "key": "2bd90fdf0c1a3503",
+      "author": "Proffen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/proffen",
+      "posted_relative": "for 2 t siden",
+      "text": "Hunter, kort oppsummert for en nybegynner. Hunter har historisk tjent penger på å utnytte forskjellen mellom faste leiekostnader og variable markedsbaserte tankrater.  I 2026 har selskapet hatt svært høy inntjening, men også en stor betalingskonflikt med Mercuria.  Businessmodellen i dag Hunter har hatt to treårige såkalte back-to-back-avtaler for moderne VLCC-skip: - Hunter leier skipene inn til en fast dagsrate. - Hunter leier dem videre ut til en flytende, markedsindeksert rate knyttet til tankmarkedet. - Forskjellen mellom inntekten og den faste leiekostnaden, fratrukket provisjon, utgjør Hunters inntjening. Det betyr at Hunter kan tjene svært godt når tankratene stiger, uten å måtte eie skipene. Men modellen gir også risiko: Avtalene har begrenset løpetid, og selskapet er avhengig av at motpartene oppfyller betalingsforpliktelsene sine.  Nå er Hunter i ferd med å endre karakter gjennom oppkjøpet av Jacktel og offshoreplattformen Haven. Det viktigste fremover er om Hunter klarer å erstatte den tidsbegrensede tankinntjeningen med en langsiktig og lønnsom offshore- og shippingvirksomhet – samtidig som selskapet får avklart Mercuria-kravet på rundt USD 110 millioner pluss renter og kostnader. ￼",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        10
+      ],
+      "links": [],
+      "char_count": 1214,
+      "has_link": false
+    },
+    {
+      "key": "c058eec3054bb568",
+      "author": "alfur-",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alfur-1",
+      "posted_relative": "for 10 min siden · Endret",
+      "text": "Jeg skjønner ikke hvordan noen klarer å fremsette at de regner seg frem til at aksjekurser under 30 kr nå er riktig / full verdi for Hunter ved seier mot Mercuria (som nå er 99,5% sikkert) og utløsning av opsjoner for videre leieperioder til store verdier som man nå ser er i ferd med å utspille seg. Da må det være mange regnefeil og logiske brister. Om man ikke skal radbrekke Hunter Group og deres nyervervede boligrigg fra Jacktel som nå tjener penger til Hunter og har svært gode utsikter for vesentlig bedre inntjening allerede om et drøyt år fra nå, så viser utregning at aksjekurser under 31 kr er svært vanskelig å konstruere. Man fikk ved oppkjøpet av Jacktel en stor skattefordel på mer enn 5kr per aksje.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 716,
+      "has_link": false
+    },
+    {
+      "key": "6e6a707de551024a",
+      "author": "Triumph1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/triumph1",
+      "posted_relative": "for 14 min siden",
+      "text": "Ref. Astrup sine kommentarar i går, så har Mercuria ingen skrupler. Foreslår at du leser nøye gjennom disse.  Her er det nok en feil i kontrakt eller saksbehandling. Mener du virkelig at Hunter/ Astrup motsetter seg tilbakelevering om de ikke har en god sak? Men vi får helt sikkert en avklaring i løpet av dagen, jeg ville heller bekymret meg mer for om vi skal legge til 2 eller 6kr til kursmålet😉",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 399,
+      "has_link": false
+    },
+    {
+      "key": "d38a26a1842cf4f4",
       "author": "ks1977",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
-      "posted_relative": "for 4 t siden",
-      "text": "De omtaler Jacktel-kjøpet som første byggestein så da er det nærliggende å tro at det kanskje kommer noe etter hvert - muligens ikke før etter at voldgiften mot Mercuria er avgjort? Et kjøp vil faktisk kunne gi synergieffekter for aksjekursen. Jeg mener i hvert fall at å kun ha en asset (Haven) med begrenset visibilitet (ut   i 2028) skal ha en rabatt mot FCF sammenlignet med peers (og man kan let finne \"peers\" på Oslo Børs som har rundt 20% direkteavkastning). Har man derimot flere bein å stå på så faller mye av usikkerheten bort og rabatten bør gå ned (gitt at det ikke blir for forskjellig sektor slik at de straffes for det). En ny kontrakt for Haven kan også være en liten kursdriver (være seg for selve raten den inngås på, eller bare den økte visibiliteten)",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 770,
-      "has_link": false
-    },
-    {
-      "key": "0c6ba345976a65c8",
-      "author": "Baretap12",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/baretap12",
-      "posted_relative": "for 3 t siden · Endret",
-      "text": "Oj oj oj Interessekonflikt ja. Her har nok traderene kjørt aksjen ´minst ´ en tier for høyt Prisingen pdd er bare helt innsiden ute av rekkene av reelle verdier Dummeste rally på Oslo børs i manns minne, etter 2020 bulk",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        6
-      ],
-      "links": [],
-      "char_count": 219,
-      "has_link": false
-    },
-    {
-      "key": "1b4e2b718c8d8533",
-      "author": "Kjernekar",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kjernekar",
-      "posted_relative": "for 24 min siden",
-      "text": "Tipper faktisk ned, fordi nå vil DHT ha tilbake Puma den 31 desember…… Hunter varslet rettssak. Det vil skape støy og usikkerhet. Noe skal det tydeligvis være hrle tiden 🤷‍♂️",
+      "posted_relative": "for 56 min siden",
+      "text": "Hunt svarer vel bare med samme mynt; dersom Mercuria skal forsøke seg på en ufin finte, så skal Hunt i hvert fall ikke gi ved dørene. Hadde vært fint om de hadde skrevet noe i pressemeldingen på hvor mange dager det er snakk om (les: er det 01.01 og ikke 31.12 de ser for seg? fristet til å si at de ikke ville gjort noe ut av bare en dag, men med 700kUSD pr dag så er det kanskje verdt det)",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 174,
+      "char_count": 391,
       "has_link": false
     },
     {
-      "key": "896ac78ffc812ff5",
-      "author": "Marbella1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/marbella1",
-      "posted_relative": "for 3 t siden",
-      "text": "De håper å kunne trekke det til 31/1  Det blir nok ikke hele første kvartal. DN har jo kun en liten notis om saken.",
+      "key": "9cb3ddc9da267092",
+      "author": "EnsomUlv",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ensomulv",
+      "posted_relative": "for 6 min siden",
+      "text": "Jeg ser bare optimistiske poster der de fleste ikke er særlig begrunnet. Blir vel full panikk når kursen stagnerer litt av slikt..",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 115,
+      "char_count": 130,
       "has_link": false
     },
     {
-      "key": "de25b3fa67786463",
-      "author": "Rattus",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rattus",
-      "posted_relative": "for 5 t siden · Endret",
-      "text": "Hva tenkes om åpningen i morgen.. opp eller ned ved åpning🤔",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        6
-      ],
-      "links": [],
-      "char_count": 59,
-      "has_link": false
-    },
-    {
-      "key": "9f28d97c173f3dbc",
-      "author": "@Baretap12",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/baretap12",
-      "posted_relative": null,
-      "text": ",  McCarthy-prosessen mot Jensen har gjort meg kynisk..",
+      "key": "52bee3936d3acc86",
+      "author": "001390",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/001390",
+      "posted_relative": "for 5 min siden",
+      "text": "Vis meg regnestykket ditt.  Jeg lander på ca 26, da med litt godvilje og vind i seilene.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 55,
-      "has_link": false
-    },
-    {
-      "key": "b439cae52ceaa071",
-      "author": "Blue2",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/blue2",
-      "posted_relative": "for 3 t siden",
-      "text": "Beklager at jeg ikke ser humoren lenger",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 39,
+      "char_count": 88,
       "has_link": false
     }
   ]

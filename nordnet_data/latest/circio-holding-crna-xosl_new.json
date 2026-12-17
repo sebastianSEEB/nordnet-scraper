@@ -1,40 +1,71 @@
 {
   "slug": "circio-holding-crna-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/circio-holding-crna-xosl",
-  "scraped_at": "2026-12-17T02:02:48.733672+00:00",
+  "scraped_at": "2026-12-17T08:06:20.387844+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 2,
+  "new_posts_count": 4,
   "posts": [
     {
-      "key": "f8c3ceb3fefe3d65",
-      "author": "GreatReset",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/greatreset",
-      "posted_relative": "for 4 t siden",
-      "text": "Vær obs på NanoVation. De har spennende alternativ leveringsteknologi - lcLNP for CAR-T prosjektet. \"Venn\" av Circio. http://www.nanovationtx.com/",
+      "key": "994069002d7f961c",
+      "author": "balilovina",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/balilovina",
+      "posted_relative": "for 25 min siden",
+      "text": "Den er fjernet om 20 min, og vi starter på 9,10",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 47,
+      "has_link": false
+    },
+    {
+      "key": "90389e83456187e4",
+      "author": "DonY",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dony",
+      "posted_relative": "for 29 min siden",
+      "text": "Står salg på 7,90 hva skjer ?",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        5,
-        1
+        1,
+        4
       ],
-      "links": [
-        "http://www.nanovationtx.com/"
-      ],
-      "char_count": 146,
-      "has_link": true
+      "links": [],
+      "char_count": 29,
+      "has_link": false
     },
     {
-      "key": "19148a62eb7b3c09",
-      "author": "stortro",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stortro",
-      "posted_relative": "for 1 t siden",
-      "text": "Ikke konkurrenter men kan dra nytte av hverandre  Det interessante er at selskapene arbeider med forskjellige deler av utfordringen knyttet til RNA-basert behandling: hvordan RNA leveres til cellene, og hvordan man oppnår effektiv og langvarig proteinproduksjon inne i cellene. Forskjellen mellom selskapene Circio NanoVation Teknologi circVec lcLNP Hovedoppgave Langvarig genuttrykk Levering av genetisk materiale Spesialitet Sirkulært RNA produsert inne i cellene Lipidnanopartikler CAR-T Langvarig CAR-uttrykk Potensiell levering til immunceller Forhold Teknologiutvikler Potensiell leveringspartner NanoVations teknologi er utviklet for å levere genetisk materiale til blant annet benmarg, immunceller og svulster, også utenfor leveren.",
+      "key": "c1fb48f6923181ca",
+      "author": "aspeløv",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aspelv",
+      "posted_relative": "for 26 min siden",
+      "text": "børsen åpner kl 9",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        1
+      ],
       "links": [],
-      "char_count": 740,
+      "char_count": 17,
+      "has_link": false
+    },
+    {
+      "key": "fcd7517458a25e87",
+      "author": "Aakilpit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aakilpit",
+      "posted_relative": "for 27 min siden",
+      "text": "· oi oi🙉🙉😂",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [],
+      "char_count": 10,
       "has_link": false
     }
   ]

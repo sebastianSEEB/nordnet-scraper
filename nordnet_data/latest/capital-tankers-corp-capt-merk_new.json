@@ -1,9 +1,25 @@
 {
   "slug": "capital-tankers-corp-capt-merk",
   "url": "https://www.nordnet.no/aksjer/kurser/capital-tankers-corp-capt-merk",
-  "scraped_at": "2026-12-17T01:59:23.466374+00:00",
+  "scraped_at": "2026-12-17T08:02:46.499260+00:00",
   "first_run": false,
   "total_posts_on_page": 5,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "a8fb29b6c68e25cf",
+      "author": "CamillaSky",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/camillasky",
+      "posted_relative": "for 40 min siden",
+      "text": "Uttalelsen fra DNB Carnegie:)",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 29,
+      "has_link": false
+    }
+  ]
 }

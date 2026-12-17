@@ -1,9 +1,40 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-17T02:01:39.892402+00:00",
+  "scraped_at": "2026-12-17T08:05:08.792723+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "6053e56bf131c87e",
+      "author": "OnklSkrue",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/onklskrue",
+      "posted_relative": "for 1 t siden",
+      "text": "Suser videre opp i dag regner jeg med. Angrer ikke lenger på mine siste kjøp på 12,5 som virket talentløse tilbake i tid.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 121,
+      "has_link": false
+    },
+    {
+      "key": "58b83fb0e17a7437",
+      "author": "fallinknife",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fallinknife",
+      "posted_relative": "for 1 t siden",
+      "text": "· I dag bryter vi 18! God jul🎅🏽",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 31,
+      "has_link": false
+    }
+  ]
 }

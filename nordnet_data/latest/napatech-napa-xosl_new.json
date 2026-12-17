@@ -1,9 +1,41 @@
 {
   "slug": "napatech-napa-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/napatech-napa-xosl",
-  "scraped_at": "2026-12-17T02:00:46.744792+00:00",
+  "scraped_at": "2026-12-17T08:04:13.842276+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "6c9ef216de4cacd0",
+      "author": "Trekkern",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trekkern",
+      "posted_relative": "for 1 t siden",
+      "text": "Sterk teknologiutvikling i USA og Asia siden vi stengte. Kan bli en hyggelig dag. 😊",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4,
+        1
+      ],
+      "links": [],
+      "char_count": 83,
+      "has_link": false
+    },
+    {
+      "key": "79b73331c451e886",
+      "author": "Polarstjernen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/polarstjernen",
+      "posted_relative": "for 1 t siden",
+      "text": "Lov å håpe på >42 i dag✨",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 24,
+      "has_link": false
+    }
+  ]
 }

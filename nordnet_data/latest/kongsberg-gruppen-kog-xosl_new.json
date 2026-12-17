@@ -1,9 +1,41 @@
 {
   "slug": "kongsberg-gruppen-kog-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-gruppen-kog-xosl",
-  "scraped_at": "2026-12-17T02:02:56.250618+00:00",
+  "scraped_at": "2026-12-17T08:06:27.976148+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "0a03178352895e3e",
+      "author": "Josr",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/josr",
+      "posted_relative": "for 16 t siden",
+      "text": "· Long er betegnelsen for KOG. deaktivert forventer at den tar seg inn imorgen igjen, 2.42% idag var noe overraskende.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4,
+        2
+      ],
+      "links": [],
+      "char_count": 118,
+      "has_link": false
+    },
+    {
+      "key": "8eec15f3af0102ca",
+      "author": "alviniuss",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alviniuss",
+      "posted_relative": "for 47 min siden",
+      "text": "Hvor lenge tenker du å sitte med den?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 37,
+      "has_link": false
+    }
+  ]
 }

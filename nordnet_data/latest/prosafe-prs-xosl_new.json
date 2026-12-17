@@ -1,9 +1,25 @@
 {
   "slug": "prosafe-prs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/prosafe-prs-xosl",
-  "scraped_at": "2026-12-17T02:05:10.696827+00:00",
+  "scraped_at": "2026-12-17T08:08:47.584280+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "27e72563bd23b5de",
+      "author": "trubaduren64",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trubaduren64",
+      "posted_relative": "for 8 min siden",
+      "text": "Går det oppover idag?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 21,
+      "has_link": false
+    }
+  ]
 }

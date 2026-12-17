@@ -1,9 +1,52 @@
 {
   "slug": "envipco-holding-envip-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/envipco-holding-envip-xosl",
-  "scraped_at": "2026-12-17T02:04:42.227216+00:00",
+  "scraped_at": "2026-12-17T08:08:17.971338+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "253778df6e60d1d5",
+      "author": "rpedersen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rpedersen",
+      "posted_relative": "for 1 t siden",
+      "text": "Tomra er vel ordentlig storebror i sammenhengen og er ikke like påvirket av enkeltkontrakter. Ikke sjekket det. Prosentvis blir det jo enda mer avvikende tall.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 159,
+      "has_link": false
+    },
+    {
+      "key": "cf7d82b7bac3ab5a",
+      "author": "kakemonstre",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kakemonstre",
+      "posted_relative": "for 29 min siden",
+      "text": "Hvorfor skulle noen levere falske envipco tilbud? Er noe som ikke stemmer her.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 78,
+      "has_link": false
+    },
+    {
+      "key": "e837bd19671212f7",
+      "author": "Amenemhat",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/amenemhat",
+      "posted_relative": "for 18 t siden",
+      "text": "Envipco dementerer falske rykter angående påståtte pristilbud i Hellas",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7,
+        3
+      ],
+      "links": [],
+      "char_count": 70,
+      "has_link": false
+    }
+  ]
 }
