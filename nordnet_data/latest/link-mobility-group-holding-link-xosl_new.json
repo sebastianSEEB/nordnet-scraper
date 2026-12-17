@@ -1,48 +1,50 @@
 {
   "slug": "link-mobility-group-holding-link-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/link-mobility-group-holding-link-xosl",
-  "scraped_at": "2026-12-17T15:30:14.767139+00:00",
+  "scraped_at": "2026-12-17T20:08:52.175099+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
+  "total_posts_on_page": 8,
   "new_posts_count": 3,
   "posts": [
     {
-      "key": "3e86f6d2892ece9f",
+      "key": "dd89576f8ef03d79",
+      "author": "L00nie",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/l00nie",
+      "posted_relative": "for 42 min siden",
+      "text": "Tja. Hvis de slutter å kjøpe opp selskaper så vil det jo enten være penger til tilbakekjøp av aksjer eller til utbytte.  De har benyttet disse lave kursnivåene til å heller kjøpe tilbake aksjer i år. Men på ett eller annet tidspunkt vil jo det bli unødvendig.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 259,
+      "has_link": false
+    },
+    {
+      "key": "8b49e6db52b76b30",
+      "author": "Lou Macari",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lou-macari",
+      "posted_relative": "for 3 t siden",
+      "text": "Så lenge han er i selskapet, er det en fare... Rakett skjer ikke før han er helt ute",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 84,
+      "has_link": false
+    },
+    {
+      "key": "03356cf89698f57a",
       "author": "Bellmann",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bellmann",
-      "posted_relative": "for 12 min siden",
-      "text": "IIngen fare her. Avgående konsernsjef Thomas Berge, som begynte i selskapet i 2016 og ble konsernsjef i mai 2022, vil bli værende i en overgangsperiode. DNB Carnegie har identifisert selskapet som en potensiell 'nyttårsrakett' på Oslo Børs basert på en kvantitativ strategi for årsslutt.",
+      "posted_relative": "for 1 t siden · Endret",
+      "text": "· DOW  48,845.33  1.94% S&P 500  7,177.68  2.92% NASDAQ  24,374.75  3.95%",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 287,
-      "has_link": false
-    },
-    {
-      "key": "aff673f4045d3641",
-      "author": "Sralom",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sralom",
-      "posted_relative": "for 50 min siden",
-      "text": "Tror dere det kommer til å bli kontantutbytte framover om kursen etablerer seg på et høyere nivå?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 97,
-      "has_link": false
-    },
-    {
-      "key": "2facd94b310a6c51",
-      "author": "syden",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/syden",
-      "posted_relative": "for 34 min siden",
-      "text": "Har ikke selskapet en omsetning på 4,5 milliarder og rundt 2500 ansatte og eiet av stort fond",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 93,
+      "char_count": 73,
       "has_link": false
     }
   ]

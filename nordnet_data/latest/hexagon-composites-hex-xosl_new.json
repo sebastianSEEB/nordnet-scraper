@@ -1,9 +1,39 @@
 {
   "slug": "hexagon-composites-hex-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hexagon-composites-hex-xosl",
-  "scraped_at": "2026-12-17T15:32:43.004137+00:00",
+  "scraped_at": "2026-12-17T20:11:17.973305+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "4156e0a589551e4c",
+      "author": "Santa01",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/santa01",
+      "posted_relative": "for 2 t siden",
+      "text": "US kraftig opp. Fredag 18 🚀🚀🚀",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        2
+      ],
+      "links": [],
+      "char_count": 29,
+      "has_link": false
+    },
+    {
+      "key": "ff20e5f2fbdef52d",
+      "author": "LarsEInvest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/larseinvest",
+      "posted_relative": "for 1 t siden",
+      "text": "Kommentaren er slettet.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 23,
+      "has_link": false
+    }
+  ]
 }

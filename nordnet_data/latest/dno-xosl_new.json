@@ -1,9 +1,39 @@
 {
   "slug": "dno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dno-xosl",
-  "scraped_at": "2026-12-17T15:32:20.135995+00:00",
+  "scraped_at": "2026-12-17T20:10:55.544327+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "969f21bb6ddacced",
+      "author": "Huskis56",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/huskis56",
+      "posted_relative": "for 39 min siden",
+      "text": "Ja, du har rett. Men stort sett er det jo de samme vi har hatt drømmer om - forhåpninger om - og tro på som tidligere. Og ingen kan spå hvordan situasjonen er /blir i Midtøstenen i fremtiden. Hverken på kort eller lang sikt. Og i tillegg uroen i Europa.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 253,
+      "has_link": false
+    },
+    {
+      "key": "0865733c2d0b1dcd",
+      "author": "Moment",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/moment",
+      "posted_relative": "for 1 døgn siden",
+      "text": "Oljeprisen lukter på en oppgang i dag på ca. 3 % og $ kursen  på rekordnivåer- DNO kursen ser ikke ut for å ha fått med seg dette- derfor mye å gå på  - ser vi 20% opp før jul ?? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4,
+        2
+      ],
+      "links": [],
+      "char_count": 198,
+      "has_link": false
+    }
+  ]
 }
