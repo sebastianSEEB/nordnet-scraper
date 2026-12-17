@@ -1,9 +1,69 @@
 {
   "slug": "elkem-elk-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/elkem-elk-xosl",
-  "scraped_at": "2026-12-17T08:03:43.332674+00:00",
+  "scraped_at": "2026-12-17T13:46:59.688560+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "7a52b55965888a09",
+      "author": "364",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/364",
+      "posted_relative": "for 4 t siden",
+      "text": "Er en relativt liten post til og sitte som styremedlem, ser ikke ut til at selskapet eier fra tidligere. Har sittet i denne en periode og ser den som god post på lengere sikt.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 175,
+      "has_link": false
+    },
+    {
+      "key": "e60bf75977f54f55",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": "for 1 t siden",
+      "text": "Håper på litt mer fart i ELK til vinteren i takt med økende silisiumspriser. Kommer da lett over kurs 37-38 tenker jeg.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 119,
+      "has_link": false
+    },
+    {
+      "key": "5d434fa2d719b783",
+      "author": "Jallaprinsen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jallaprinsen",
+      "posted_relative": "for 5 t siden",
+      "text": "Folk har begynt å pynte til jul og dette er en julekule. :)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6
+      ],
+      "links": [],
+      "char_count": 59,
+      "has_link": false
+    },
+    {
+      "key": "0a5d16164f3c44e9",
+      "author": "Batty",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/batty-2",
+      "posted_relative": "for 5 t siden",
+      "text": "Hva er grunnen til dagens fine oppgang?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 39,
+      "has_link": false
+    }
+  ]
 }

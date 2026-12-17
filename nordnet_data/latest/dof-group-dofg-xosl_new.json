@@ -1,9 +1,43 @@
 {
   "slug": "dof-group-dofg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dof-group-dofg-xosl",
-  "scraped_at": "2026-12-17T08:03:24.777761+00:00",
+  "scraped_at": "2026-12-17T13:46:40.592693+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "a79067c15b1e9b03",
+      "author": "Metallian",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/metallian",
+      "posted_relative": "for 47 min siden",
+      "text": "Dof med spennende investering og offensiv holdning til Surf-2 fremover: https://osvnyheter.no/offshore-nyheter-2026-uke-51",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [
+        "https://osvnyheter.no/offshore-nyheter-2026-uke-51"
+      ],
+      "char_count": 122,
+      "has_link": true
+    },
+    {
+      "key": "8f3e58fbf9992125",
+      "author": "neeskens",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/neeskens",
+      "posted_relative": "for 14 min siden",
+      "text": "Spruter Cash og og enorm ordrebok",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 33,
+      "has_link": false
+    }
+  ]
 }

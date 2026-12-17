@@ -1,22 +1,95 @@
 {
   "slug": "norsk-hydro-nhy-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norsk-hydro-nhy-xosl",
-  "scraped_at": "2026-12-17T08:06:39.529460+00:00",
+  "scraped_at": "2026-12-17T13:50:07.535858+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 1,
+  "total_posts_on_page": 10,
+  "new_posts_count": 6,
   "posts": [
     {
-      "key": "5f4adb15d4057117",
+      "key": "ef8950fa6260393f",
       "author": "tospann",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tospann",
-      "posted_relative": "for 23 min siden",
-      "text": "HYDRO: PRODUSERT FØRSTE ALUMINIUM VED TORIJA-ANLEGGET Close i dag kl. 08:04 ∙ TDN Finans",
+      "posted_relative": "for 5 t siden · Endret",
+      "text": "HYDRO: PRODUSERT FØRSTE ALUMINIUM VED TORIJA-ANLEGGET Close i dag kl. 08:04 ∙ TDN Finans Oslo (Infront TDN Direkt): Norsk Hydro har produsert det første metallet ved sitt nye gjenvinningsanlegg for aluminium i Torija i Spania, som har en kapasitet på 120.000 tonn.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        11,
+        3
+      ],
+      "links": [],
+      "char_count": 264,
+      "has_link": false
+    },
+    {
+      "key": "60742a25aa9ba327",
+      "author": "tospann",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tospann",
+      "posted_relative": "for 2 t siden",
+      "text": "Virker som Alupris bunna ut sammen med Nhy Opp 2-3% Usa og Europa Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [],
+      "char_count": 85,
+      "has_link": false
+    },
+    {
+      "key": "0bb02328b79e130e",
+      "author": "Cronic",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cronic",
+      "posted_relative": "for 11 min siden",
+      "text": "Opp 0% på Oslo børs i dag!",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 88,
+      "char_count": 26,
+      "has_link": false
+    },
+    {
+      "key": "33a07a81cd78fcd7",
+      "author": "Raudnord",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/raudnord",
+      "posted_relative": "for 2 t siden",
+      "text": "Blir bra til slutt Cronic",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 25,
+      "has_link": false
+    },
+    {
+      "key": "4aa8c180494d2715",
+      "author": "Raudnord",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/raudnord",
+      "posted_relative": "for 1 t siden",
+      "text": "Innlegget er slettet.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        9
+      ],
+      "links": [],
+      "char_count": 21,
+      "has_link": false
+    },
+    {
+      "key": "62e38997d359a91f",
+      "author": "HFalck",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hfalck",
+      "posted_relative": "for 2 t siden",
+      "text": "Ble å fylle på litt",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 19,
       "has_link": false
     }
   ]

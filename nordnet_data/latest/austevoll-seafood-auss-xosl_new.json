@@ -1,9 +1,23 @@
 {
   "slug": "austevoll-seafood-auss-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/austevoll-seafood-auss-xosl",
-  "scraped_at": "2026-12-17T08:04:32.554336+00:00",
+  "scraped_at": "2026-12-17T13:47:51.508110+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "bd8681f984c6278a",
+      "author": "m1ster anonym",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/m1ster-anonym",
+      "posted_relative": "for 1 t siden",
+      "text": "Hva er tankene deres rundt neste års utbytte?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 45,
+      "has_link": false
+    }
+  ]
 }

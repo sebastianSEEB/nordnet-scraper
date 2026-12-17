@@ -1,9 +1,23 @@
 {
   "slug": "okea-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/okea-xosl",
-  "scraped_at": "2026-12-17T08:05:32.373324+00:00",
+  "scraped_at": "2026-12-17T13:48:55.822389+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "58f1c2ab2346621b",
+      "author": "kattenkatt",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kattenkatt",
+      "posted_relative": "for 3 t siden",
+      "text": "· Her er det nok bare oppgang fremover....",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 42,
+      "has_link": false
+    }
+  ]
 }

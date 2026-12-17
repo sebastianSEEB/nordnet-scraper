@@ -1,9 +1,42 @@
 {
   "slug": "cmb0tech-nv-cmbto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/cmb0tech-nv-cmbto-xosl",
-  "scraped_at": "2026-12-17T08:02:42.676241+00:00",
+  "scraped_at": "2026-12-17T13:45:55.867099+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "fe50457e3619ac34",
+      "author": "Fred1906",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fred1906",
+      "posted_relative": null,
+      "text": "13. des. https://www.finansavisen.no/shipping/2026/12/13/8402748/full-gass-i-capesize",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [
+        "https://www.finansavisen.no/shipping/2026/12/13/8402748/full-gass-i-capesize"
+      ],
+      "char_count": 85,
+      "has_link": true
+    },
+    {
+      "key": "46c2d57a56202ab0",
+      "author": "Dennis00",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dennis00",
+      "posted_relative": null,
+      "text": "13. des. · Endret Ser nå at Mineral China ble levert 7 desember, da har den begynt å generere inntekter for CMB Tech.💰",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 118,
+      "has_link": false
+    }
+  ]
 }

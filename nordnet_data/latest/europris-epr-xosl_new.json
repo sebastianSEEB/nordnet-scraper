@@ -1,9 +1,36 @@
 {
   "slug": "europris-epr-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/europris-epr-xosl",
-  "scraped_at": "2026-12-17T08:04:25.165558+00:00",
+  "scraped_at": "2026-12-17T13:47:43.792070+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "b2db3ac869a96421",
+      "author": "Megselv",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/megselv",
+      "posted_relative": "for 1 t siden",
+      "text": "Enig, jeg liker konseptet men ÖB er usikkert så langt. Det jeg har troen på er hvis de klarer å ta flere markedsandeler fra dagligvarebransjen fordi det vil øke omsetningen vesentlig. Jeg har vært av og på i denne aksjen over mange år og vurderer nå ny inngang, de leverer ikke så store utbytter men de er veldig stabil.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 320,
+      "has_link": false
+    },
+    {
+      "key": "e1a0675df4e79609",
+      "author": "Megselv",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/megselv",
+      "posted_relative": "for 2 t siden",
+      "text": "Det ser ut som den bare har gått ned siden 9. Desember, så det ser ikke ut for noen Desembertur så langt (dessverre)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 116,
+      "has_link": false
+    }
+  ]
 }

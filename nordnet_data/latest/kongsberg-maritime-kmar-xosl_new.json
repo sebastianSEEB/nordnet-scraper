@@ -1,9 +1,53 @@
 {
   "slug": "kongsberg-maritime-kmar-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-maritime-kmar-xosl",
-  "scraped_at": "2026-12-17T08:05:16.743614+00:00",
+  "scraped_at": "2026-12-17T13:48:39.205970+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "55ba23ad8c7189ee",
+      "author": "Wulf",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/wulf",
+      "posted_relative": "for 3 t siden",
+      "text": "· https://www.youtube.com/shorts/WVqbso3kZ1Q kult",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [
+        "https://www.youtube.com/shorts/WVqbso3kZ1Q"
+      ],
+      "char_count": 49,
+      "has_link": true
+    },
+    {
+      "key": "36a07223333cd53e",
+      "author": "Torsjan",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/torsjan",
+      "posted_relative": "for 1 t siden",
+      "text": "Nå må ledelsen informere oss om hva lånene skal brukes til snart.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 65,
+      "has_link": false
+    },
+    {
+      "key": "536d46384c72e591",
+      "author": "brattinvest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/brattinvest",
+      "posted_relative": "for 1 t siden",
+      "text": "Tror dere vi skal ned igjen en tur mot 56-57?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 45,
+      "has_link": false
+    }
+  ]
 }

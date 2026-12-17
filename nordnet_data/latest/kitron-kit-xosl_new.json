@@ -1,9 +1,38 @@
 {
   "slug": "kitron-kit-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kitron-kit-xosl",
-  "scraped_at": "2026-12-17T08:03:13.488808+00:00",
+  "scraped_at": "2026-12-17T13:46:28.215404+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "496061eee8c787aa",
+      "author": "hb15336",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hb15336",
+      "posted_relative": "for 5 t siden",
+      "text": "Med litt drahjelp fra over dammen (hvor en plutslig kan handle SP500 med forward P/E omkring 17, hvilket i hvertfall ikke er dyrt sett siste 20 år), går nok denne over 100 nokså fort.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        14
+      ],
+      "links": [],
+      "char_count": 183,
+      "has_link": false
+    },
+    {
+      "key": "50950c414b12c2e2",
+      "author": "elvisp8",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/elvisp8",
+      "posted_relative": "for 40 min siden",
+      "text": "Gå inn på forum til Norbit. Han skriver lignende innlegg der også.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 66,
+      "has_link": false
+    }
+  ]
 }

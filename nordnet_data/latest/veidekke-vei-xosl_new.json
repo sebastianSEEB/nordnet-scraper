@@ -1,9 +1,38 @@
 {
   "slug": "veidekke-vei-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/veidekke-vei-xosl",
-  "scraped_at": "2026-12-17T08:04:43.503333+00:00",
+  "scraped_at": "2026-12-17T13:48:03.559817+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "fd36022b27617a75",
+      "author": "AlloNo",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/allono",
+      "posted_relative": "for 4 t siden",
+      "text": "aldri feil å ta gevinst, men denne kan gå mye mer i tilllegg til gode utbytter",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 78,
+      "has_link": false
+    },
+    {
+      "key": "f1641fb028c91ea0",
+      "author": "AlloNo",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/allono",
+      "posted_relative": "for 4 t siden",
+      "text": "lavkonjunktur skiller klinten fra hveten. Godt marked for solide Veidekke",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 73,
+      "has_link": false
+    }
+  ]
 }

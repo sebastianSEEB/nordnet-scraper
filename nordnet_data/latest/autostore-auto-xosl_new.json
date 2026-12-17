@@ -1,39 +1,51 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-17T08:05:08.792723+00:00",
+  "scraped_at": "2026-12-17T13:48:30.985243+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 2,
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "6053e56bf131c87e",
-      "author": "OnklSkrue",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/onklskrue",
-      "posted_relative": "for 1 t siden",
-      "text": "Suser videre opp i dag regner jeg med. Angrer ikke lenger på mine siste kjøp på 12,5 som virket talentløse tilbake i tid.",
+      "key": "065721f926dbc12f",
+      "author": "Bragr",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bragr",
+      "posted_relative": "for 3 t siden",
+      "text": "Har hatt denne aksjen siden børsnotering. Mye skuffelse men ser ut som det snur nå :) forhåpentligvis Vis 1 kommentar til",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        2
+        6,
+        4
       ],
       "links": [],
       "char_count": 121,
       "has_link": false
     },
     {
-      "key": "58b83fb0e17a7437",
-      "author": "fallinknife",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fallinknife",
-      "posted_relative": "for 1 t siden",
-      "text": "· I dag bryter vi 18! God jul🎅🏽",
+      "key": "fd1cdf4747b51ac6",
+      "author": "mepot",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mepot",
+      "posted_relative": "for 2 t siden",
+      "text": "Et under å sitte stille med aksjene når kursen gikk ned til 4-tallet",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 68,
+      "has_link": false
+    },
+    {
+      "key": "fc135616a68f9f9a",
+      "author": "Bypaxx",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bypaxx",
+      "posted_relative": "for 4 t siden",
+      "text": "jo, Den som flyr høyt, kan falle dypt",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
+      "engagement_numbers": [],
       "links": [],
-      "char_count": 31,
+      "char_count": 37,
       "has_link": false
     }
   ]

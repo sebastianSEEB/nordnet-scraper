@@ -1,9 +1,40 @@
 {
   "slug": "kongsberg-automotive-koa-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-automotive-koa-xosl",
-  "scraped_at": "2026-12-17T08:08:55.225147+00:00",
+  "scraped_at": "2026-12-17T13:52:26.922053+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "268790b1d8ec1e64",
+      "author": "OnTarget",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ontarget",
+      "posted_relative": "for 1 t siden",
+      "text": "Blir spennende å se hvordan dette vil slå ut når det blir tilgjengelig for alle: https://nordnetab.com/press_release/nordnet-forst-i-norden-med-a-gjore-autonom-aksjehandel-mulig-via-ai-apner-betatest-for-kunder/",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [
+        "https://nordnetab.com/press_release/nordnet-forst-i-norden-med-a-gjore-autonom-aksjehandel-mulig-via-ai-apner-betatest-for-kunder/"
+      ],
+      "char_count": 211,
+      "has_link": true
+    },
+    {
+      "key": "36f5f3c232596bb1",
+      "author": "Kattefar",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kattefar",
+      "posted_relative": "for 3 t siden",
+      "text": "· Har sett flere ganger i år god handel >2.00 NOK men så fulgt av tilbakefall. Håp er ikke en strategi, men la oss håpe at markedet ser lyset, at KOA er et godt kjøp både her og på høyere nivåer.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 195,
+      "has_link": false
+    }
+  ]
 }
