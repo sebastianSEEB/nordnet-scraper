@@ -1,9 +1,36 @@
 {
   "slug": "protector-forsikring-prot-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/protector-forsikring-prot-xosl",
-  "scraped_at": "2026-12-17T13:46:44.655265+00:00",
+  "scraped_at": "2026-12-17T15:30:42.353973+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "c5c269ffc65c8cee",
+      "author": "Styreleder",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/styreleder",
+      "posted_relative": "for 1 t siden",
+      "text": "Det var den toppen\" Håper vi ikke må helt ned til kr 400,- igjen!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 65,
+      "has_link": false
+    },
+    {
+      "key": "22d98cbe15bda8f9",
+      "author": "Inbestor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/inbestor",
+      "posted_relative": "for 25 min siden",
+      "text": "hva skjer... den drog rett gjennom støtte på 503 ??",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 51,
+      "has_link": false
+    }
+  ]
 }

@@ -1,22 +1,50 @@
 {
   "slug": "moreld-morld-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/moreld-morld-xosl",
-  "scraped_at": "2026-12-17T13:48:11.323197+00:00",
+  "scraped_at": "2026-12-17T15:32:04.622444+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 1,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "2eba2c36a5280643",
-      "author": "laetho",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/laetho",
-      "posted_relative": "for 1 t siden",
-      "text": "· En del er det da, 5 mill",
+      "key": "a6df27d3e87e2431",
+      "author": "Reder",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/reder",
+      "posted_relative": "for 5 min siden",
+      "text": "Høyt volum. Noen som vet noe vi andre ikke vet?",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 26,
+      "char_count": 47,
+      "has_link": false
+    },
+    {
+      "key": "5fff37106a47404c",
+      "author": "VITO44",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vito44",
+      "posted_relative": "for 17 min siden",
+      "text": "Hva er i ferd med å skje, raser…",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 32,
+      "has_link": false
+    },
+    {
+      "key": "9411d039ba1e89a5",
+      "author": "Elon2",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/elon2",
+      "posted_relative": "for 15 min siden",
+      "text": "Shortsalg !",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 11,
       "has_link": false
     }
   ]

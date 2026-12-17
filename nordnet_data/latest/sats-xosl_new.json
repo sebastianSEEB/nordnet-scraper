@@ -1,9 +1,23 @@
 {
   "slug": "sats-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sats-xosl",
-  "scraped_at": "2026-12-17T13:48:59.936179+00:00",
+  "scraped_at": "2026-12-17T15:32:50.114608+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "cf19b65820a0a6f3",
+      "author": "Michi13",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/michi13",
+      "posted_relative": "for 27 min siden",
+      "text": "Med 16 nye sentere burde den snart komme ordentlig i gang. Ledelsen har virkelig gjort sitt her.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 96,
+      "has_link": false
+    }
+  ]
 }
