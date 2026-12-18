@@ -1,9 +1,25 @@
 {
   "slug": "hexagon-composites-hex-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hexagon-composites-hex-xosl",
-  "scraped_at": "2026-12-18T00:03:46.303592+00:00",
+  "scraped_at": "2026-12-18T04:22:33.354813+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "c7e0516a085d7c26",
+      "author": "MVR invest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mvr-invest",
+      "posted_relative": "for 2 t siden · Endret",
+      "text": "Ingen direkte nyhet for Hexagone men veien går riktig  🙌 https://stockanalysis.com/news/ferc-approves-oracle-openai-new-mexico-pipeline/",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://stockanalysis.com/news/ferc-approves-oracle-openai-new-mexico-pipeline/"
+      ],
+      "char_count": 136,
+      "has_link": true
+    }
+  ]
 }
