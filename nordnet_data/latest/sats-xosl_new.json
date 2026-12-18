@@ -1,9 +1,23 @@
 {
   "slug": "sats-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sats-xosl",
-  "scraped_at": "2026-12-17T20:11:25.656886+00:00",
+  "scraped_at": "2026-12-18T00:03:54.096596+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "bb8f6ed5f13e7636",
+      "author": "Theodorbr",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/theodorbr",
+      "posted_relative": "for 1 t siden",
+      "text": "Hva tenker dere er lurt fremover her a",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 38,
+      "has_link": false
+    }
+  ]
 }

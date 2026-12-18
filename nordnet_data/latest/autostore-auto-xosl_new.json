@@ -1,9 +1,41 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-17T20:10:59.779291+00:00",
+  "scraped_at": "2026-12-18T00:03:26.982296+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "51546095649137e9",
+      "author": "kardan01234",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kardan01234",
+      "posted_relative": "for 3 t siden",
+      "text": "· Var også med fra start og fikk kjøpt litt etter hvert som den falt Jeg var også lei meg for at jeg ikke fikk kjøpt mer på bunnen, men nå er jeg ute av mørket",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 159,
+      "has_link": false
+    },
+    {
+      "key": "abe429950e878008",
+      "author": "Bragr",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bragr",
+      "posted_relative": "for 13 t siden",
+      "text": "Har hatt denne aksjen siden børsnotering. Mye skuffelse men ser ut som det snur nå :) forhåpentligvis",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        5
+      ],
+      "links": [],
+      "char_count": 101,
+      "has_link": false
+    }
+  ]
 }
