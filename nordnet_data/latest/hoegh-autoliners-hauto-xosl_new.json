@@ -1,9 +1,36 @@
 {
   "slug": "hoegh-autoliners-hauto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hoegh-autoliners-hauto-xosl",
-  "scraped_at": "2026-12-18T16:33:06.146680+00:00",
+  "scraped_at": "2026-12-18T20:53:41.208653+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "7c125c13c53969b7",
+      "author": "Miga-invest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/miga-invest",
+      "posted_relative": null,
+      "text": "14. des. Angående rater og q-3. Det ble i denne tråden antydet før q-3 rapporten at topplinjen kom til å bli bra.  Høegh melder selv i q-3 rapport - \"Highest recorded quarterly revenue on the back of improving surcharges and net rates\" Noe høyere ebitda forventes med lavere oljepris og full BAF. Noe skuffende med HH i siste marked-update som påvirker fraktraten.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 364,
+      "has_link": false
+    },
+    {
+      "key": "ab13ffb0a8e028d7",
+      "author": "Miga-invest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/miga-invest",
+      "posted_relative": null,
+      "text": "14. des. Hvis du tenker på denne for å logge hauto kursen bør du heller følge shipping indexen som påvirker shipping aksjene sterkt. Som du sikkert har sett så henviser hauto selv i sine rapporter til - PCTC 6,500 CEU 1Y time-charter index.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 240,
+      "has_link": false
+    }
+  ]
 }
