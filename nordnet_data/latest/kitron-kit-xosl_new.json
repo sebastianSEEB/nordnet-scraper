@@ -1,9 +1,23 @@
 {
   "slug": "kitron-kit-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kitron-kit-xosl",
-  "scraped_at": "2026-12-18T10:54:03.477509+00:00",
+  "scraped_at": "2026-12-18T13:22:11.391901+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "257a08c553c1821f",
+      "author": "Gnien sunnmøre",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gnien-sunnmre",
+      "posted_relative": "for 36 min siden",
+      "text": "Hva skjer,skjer vel ingen ting?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 31,
+      "has_link": false
+    }
+  ]
 }

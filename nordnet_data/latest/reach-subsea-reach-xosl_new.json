@@ -1,9 +1,27 @@
 {
   "slug": "reach-subsea-reach-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/reach-subsea-reach-xosl",
-  "scraped_at": "2026-12-18T10:59:42.097539+00:00",
+  "scraped_at": "2026-12-18T13:27:44.250097+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "e8cbbb462ef70f22",
+      "author": "h3nk1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/h3nk1",
+      "posted_relative": "for 1 t siden",
+      "text": "· Reach Subseas fartøyer Reach Remote 1 og 2 har blitt tildelt DNVs første klassifikasjoner for autonome og fjernstyrte skip (AROS). AROS-rammeverket gir en fleksibel vei for å trygt bringe teknologier for autonome og fjernstyrte fartøy fra konsept til drift. https://reachsubsea.com/newsroom/reach-remote-1-and-2-awarded-dnvs-first-aros-class-notations/",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [
+        "https://reachsubsea.com/newsroom/reach-remote-1-and-2-awarded-dnvs-first-aros-class-notations/"
+      ],
+      "char_count": 354,
+      "has_link": true
+    }
+  ]
 }

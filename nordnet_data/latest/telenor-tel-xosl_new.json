@@ -1,37 +1,67 @@
 {
   "slug": "telenor-tel-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/telenor-tel-xosl",
-  "scraped_at": "2026-12-18T10:57:34.211201+00:00",
+  "scraped_at": "2026-12-18T13:25:36.511432+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 2,
+  "new_posts_count": 4,
   "posts": [
     {
-      "key": "95e6ab92166ac4d3",
+      "key": "782b76f704f91cfa",
       "author": "Upsideheaveninvesting",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/upsideheaveninvesting",
-      "posted_relative": "for 1 t siden",
-      "text": "Regjeringen må forby STARLINK  i Norge ellers taper TELENOR for mye markedsandeler. Senker ikke TELENOR prisene sine blir det isåfall lette valg for folk flest å velge STARLINK, om STARLINK blir lovlig i Norge over en lengre periode Vis 1 kommentar til",
+      "posted_relative": "for 4 t siden",
+      "text": "Regjeringen må forby STARLINK  i Norge ellers taper TELENOR for mye markedsandeler. Senker ikke TELENOR prisene sine blir det isåfall lette valg for folk flest å velge STARLINK, om STARLINK blir lovlig i Norge over en lengre periode",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        2
+        1,
+        3
       ],
       "links": [],
-      "char_count": 252,
+      "char_count": 232,
       "has_link": false
     },
     {
-      "key": "8c08b1ec68780f1f",
-      "author": "Irfan1108",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/irfan1108",
-      "posted_relative": "for 49 min siden",
-      "text": "· Eyy bror, du tror virkelig signaler kan slå lys. I både styrke og effektivitet.",
+      "key": "d59b5b7ec3f3ca63",
+      "author": "Tema3",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tema3",
+      "posted_relative": null,
+      "text": "14. des. Hvorfor skal den opp før nyttår, og er det til et nivå den vil holde seg på mener du?",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 81,
+      "char_count": 94,
+      "has_link": false
+    },
+    {
+      "key": "d3cad63c4582aa2f",
+      "author": "Tinnegutt",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tinnegutt",
+      "posted_relative": "for 56 min siden",
+      "text": "Jeg vil velge et produkt som kan fikse på land enn i verdensrommet i tillfelle teknisk issue.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 93,
+      "has_link": false
+    },
+    {
+      "key": "edbaeb7e39b906a7",
+      "author": "WHK",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/whk",
+      "posted_relative": null,
+      "text": "14. des. Er ikke denne sterkt truet av starlink?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        4
+      ],
+      "links": [],
+      "char_count": 48,
       "has_link": false
     }
   ]

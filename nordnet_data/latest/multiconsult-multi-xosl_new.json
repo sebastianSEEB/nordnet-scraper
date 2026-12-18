@@ -1,9 +1,23 @@
 {
   "slug": "multiconsult-multi-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/multiconsult-multi-xosl",
-  "scraped_at": "2026-12-18T10:58:57.335714+00:00",
+  "scraped_at": "2026-12-18T13:26:59.382973+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "d8a1daeda818ef56",
+      "author": "Terskeltrening",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/terskeltrening",
+      "posted_relative": "for 1 t siden",
+      "text": "· Hvor langt ned skal vi, folkens?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 34,
+      "has_link": false
+    }
+  ]
 }

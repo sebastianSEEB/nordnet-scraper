@@ -1,9 +1,36 @@
 {
   "slug": "protector-forsikring-prot-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/protector-forsikring-prot-xosl",
-  "scraped_at": "2026-12-18T10:54:19.225419+00:00",
+  "scraped_at": "2026-12-18T13:22:27.914291+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "b1e844e51d5995d7",
+      "author": "Birkemann",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/birkemann",
+      "posted_relative": "for 1 t siden",
+      "text": "Hvorfor ikke? Fin inngang det.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 30,
+      "has_link": false
+    },
+    {
+      "key": "be14360e80073c5a",
+      "author": "A20",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/a20",
+      "posted_relative": "for 40 min siden",
+      "text": "Skal den ned igjen mot 500?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 27,
+      "has_link": false
+    }
+  ]
 }
