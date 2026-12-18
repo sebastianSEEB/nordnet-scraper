@@ -1,9 +1,83 @@
 {
   "slug": "2020-bulkers-2020-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/2020-bulkers-2020-xosl",
-  "scraped_at": "2026-12-18T04:19:10.172083+00:00",
+  "scraped_at": "2026-12-18T10:52:44.373613+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 5,
+  "posts": [
+    {
+      "key": "3eb6649593af6a58",
+      "author": "jaså",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jasa-2",
+      "posted_relative": "for 16 min siden",
+      "text": "Aksjen blir veldig mye mer likvid, så det er vel lite som tyder på at mønsteret vil opprettholdes. Nå er kursen preget av spekulativ trading, etter at de unoterte aksjene er omsettelige på børs vil det i mye større grad være fundamentale forhold som styrer kursutvikling.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 271,
+      "has_link": false
+    },
+    {
+      "key": "644dcd771ff7d4ed",
+      "author": "aframvi",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aframvi",
+      "posted_relative": "for 2 t siden",
+      "text": "Har vi glemt at den handles for 3.50 kr og her går den for 15 kr. Det skal bli spennende å se hvordan sammenslåingen ender.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 123,
+      "has_link": false
+    },
+    {
+      "key": "17c44aef02f5f61c",
+      "author": "KingKong75",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kingkong75",
+      "posted_relative": "for 2 t siden",
+      "text": "Hvorfor kjøper ikke flere unoterte når det kan være vill handel selv etter sammenslåingen Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        2
+      ],
+      "links": [],
+      "char_count": 109,
+      "has_link": false
+    },
+    {
+      "key": "a1e0b2567eb9ee8e",
+      "author": "JohBj",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/johbj",
+      "posted_relative": "for 2 t siden",
+      "text": "det nevnes vel i hvert innlegg her. Så nei jeg tror ikke vi har glemt det..",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 75,
+      "has_link": false
+    },
+    {
+      "key": "347fa948e40021a4",
+      "author": "Fi_Bo007",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fi_bo007",
+      "posted_relative": "for 6 min siden",
+      "text": "Blir ahtst innløst/notert på børs i 1:1 mot ahts?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 49,
+      "has_link": false
+    }
+  ]
 }

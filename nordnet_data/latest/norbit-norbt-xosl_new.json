@@ -1,9 +1,40 @@
 {
   "slug": "norbit-norbt-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norbit-norbt-xosl",
-  "scraped_at": "2026-12-18T04:20:45.075666+00:00",
+  "scraped_at": "2026-12-18T10:54:26.537145+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "bb44b791902a3094",
+      "author": "Levon",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/levon",
+      "posted_relative": "for 1 t siden",
+      "text": "Det nylig bruddet opp gjennom 185 kan tyde på motsatte.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 55,
+      "has_link": false
+    },
+    {
+      "key": "53a218f0be32b16f",
+      "author": "Vihaa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vihaa",
+      "posted_relative": "for 2 t siden",
+      "text": "· Nedadgående trender??",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 23,
+      "has_link": false
+    }
+  ]
 }

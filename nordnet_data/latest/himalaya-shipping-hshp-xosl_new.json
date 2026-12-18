@@ -1,9 +1,38 @@
 {
   "slug": "himalaya-shipping-hshp-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/himalaya-shipping-hshp-xosl",
-  "scraped_at": "2026-12-18T04:19:13.773517+00:00",
+  "scraped_at": "2026-12-18T10:52:48.447128+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "e68bc5b90248c98d",
+      "author": "Andy333",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/andy333",
+      "posted_relative": "for 1 t siden",
+      "text": "· Aksjene i Himalaya Shipping Ltd. vil bli handlet på Euronext Oslo Børs eks kontantutbytte US$0,20 fra og med i dag, 18. desember 2026.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 136,
+      "has_link": false
+    },
+    {
+      "key": "af40bf83eca11cf9",
+      "author": "lhording",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lhording",
+      "posted_relative": "for 1 t siden",
+      "text": "Er det ex-dag i dag eller på mandag?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 36,
+      "has_link": false
+    }
+  ]
 }

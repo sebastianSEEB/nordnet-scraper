@@ -1,9 +1,40 @@
 {
   "slug": "hoegh-autoliners-hauto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hoegh-autoliners-hauto-xosl",
-  "scraped_at": "2026-12-18T04:19:25.495374+00:00",
+  "scraped_at": "2026-12-18T10:52:59.963174+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "5a47c50bdd28e16e",
+      "author": "HenrikTJ",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/henriktj",
+      "posted_relative": "for 1 døgn siden",
+      "text": "Vil nyheten om at senatet i USA vil forby kinesiske biler fram til 2042 påvirke her? https://www.finansavisen.no/samfunn/2026/12/17/8404258/nattens-viktigste-nyheter Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [
+        "https://www.finansavisen.no/samfunn/2026/12/17/8404258/nattens-viktigste-nyheter"
+      ],
+      "char_count": 185,
+      "has_link": true
+    },
+    {
+      "key": "a8c7739ba129b4da",
+      "author": "Donrup",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/donrup",
+      "posted_relative": "for 2 t siden",
+      "text": "· Nei. Canada derimot har tillatt import av kinesiske biler.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 60,
+      "has_link": false
+    }
+  ]
 }

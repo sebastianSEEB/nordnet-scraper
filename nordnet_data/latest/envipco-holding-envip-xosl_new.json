@@ -1,9 +1,41 @@
 {
   "slug": "envipco-holding-envip-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/envipco-holding-envip-xosl",
-  "scraped_at": "2026-12-18T04:25:20.406915+00:00",
+  "scraped_at": "2026-12-18T10:59:19.497450+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "603ffa45e11da6f2",
+      "author": "matste",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/matste",
+      "posted_relative": "for 4 t siden · Endret",
+      "text": "https://www.kathimerini.gr/opinion/interviews/564659368/spitakia-anakyklosis-oi-prosfores-poy-foyskosan-tis-times-den-itan-gnisies Litt mer info om Hellas Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [
+        "https://www.kathimerini.gr/opinion/interviews/564659368/spitakia-anakyklosis-oi-prosfores-poy-foyskosan-tis-times-den-itan-gnisies"
+      ],
+      "char_count": 174,
+      "has_link": true
+    },
+    {
+      "key": "dc43fc2fb2bb4e4a",
+      "author": "rpedersen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rpedersen",
+      "posted_relative": "for 3 t siden",
+      "text": "Takk. ingen endring fra det som tidligere er opplyst. Dette kommer til å renne ut i sanden",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 90,
+      "has_link": false
+    }
+  ]
 }

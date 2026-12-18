@@ -1,9 +1,39 @@
 {
   "slug": "europris-epr-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/europris-epr-xosl",
-  "scraped_at": "2026-12-18T04:21:31.847398+00:00",
+  "scraped_at": "2026-12-18T10:55:17.544596+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "ea0d17cf25d23a2a",
+      "author": "Android",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/android",
+      "posted_relative": "for 4 min siden",
+      "text": "Butikkene er litt trasig, men når jeg er innom og kjøper min baconsvor, så ser jeg storfamilier-pusher kolonner av stappfulle handlevogner ut av butikken der en bil har rygget oppå trappa. De får ut varene sine, selv om jeg ikke storhandler der.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 245,
+      "has_link": false
+    },
+    {
+      "key": "554e423ac1a1b2cc",
+      "author": "xxmini",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/xxmini",
+      "posted_relative": null,
+      "text": "11. des. · Endret Denne aksjen gir meg samme følelsen jeg får når jeg går inn på butikkene deres. Selve handelen gjør meg trøtt, å alltid kommer jeg ut med noe treige greier som føles som e dårlig kjøp...",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4,
+        3
+      ],
+      "links": [],
+      "char_count": 204,
+      "has_link": false
+    }
+  ]
 }

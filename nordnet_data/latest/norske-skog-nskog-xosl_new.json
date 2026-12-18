@@ -1,9 +1,25 @@
 {
   "slug": "norske-skog-nskog-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norske-skog-nskog-xosl",
-  "scraped_at": "2026-12-18T04:22:44.474449+00:00",
+  "scraped_at": "2026-12-18T10:56:35.199667+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "7b63a5e60cd00d6c",
+      "author": "safe_heaven",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/safe_heaven",
+      "posted_relative": "for 2 t siden",
+      "text": "Børsbjelle fa 9. NORSKE SKOG: Saugbrugs har sikret seg til sammen 3 TWh kraft for perioden 2027–2033 gjennom avtaler med Statkraft og DNB Carnegie. Prisene styrker fabrikkens konkurranseevne, ifølge selskapet.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 209,
+      "has_link": false
+    }
+  ]
 }

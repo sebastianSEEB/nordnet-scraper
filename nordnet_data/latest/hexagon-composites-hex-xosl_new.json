@@ -1,25 +1,40 @@
 {
   "slug": "hexagon-composites-hex-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hexagon-composites-hex-xosl",
-  "scraped_at": "2026-12-18T04:22:33.354813+00:00",
+  "scraped_at": "2026-12-18T10:56:22.896363+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "c7e0516a085d7c26",
-      "author": "MVR invest",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mvr-invest",
-      "posted_relative": "for 2 t siden · Endret",
-      "text": "Ingen direkte nyhet for Hexagone men veien går riktig  🙌 https://stockanalysis.com/news/ferc-approves-oracle-openai-new-mexico-pipeline/",
+      "key": "183a95939e1af142",
+      "author": "th59",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/th59",
+      "posted_relative": "for 4 t siden",
+      "text": "Når utslippstillatelsen er klar, kan det jo være at de vil starte opp med mobile pipeline, før rørledningen er ferdig. Oracle har benyttet seg av det tidligere, som kjent.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 171,
+      "has_link": false
+    },
+    {
+      "key": "b3a8b7cd4759db6e",
+      "author": "Himalaya734",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/himalaya734",
+      "posted_relative": "for 38 min siden",
+      "text": "Bryter denne 13 i dag er d fri vei opp til 15 📈",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
-      "links": [
-        "https://stockanalysis.com/news/ferc-approves-oracle-openai-new-mexico-pipeline/"
+      "engagement_numbers": [
+        2
       ],
-      "char_count": 136,
-      "has_link": true
+      "links": [],
+      "char_count": 47,
+      "has_link": false
     }
   ]
 }
