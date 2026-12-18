@@ -1,9 +1,26 @@
 {
   "slug": "elkem-elk-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/elkem-elk-xosl",
-  "scraped_at": "2026-12-18T13:22:42.709305+00:00",
+  "scraped_at": "2026-12-18T16:34:39.025698+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "96a7b140d7ebfcac",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": null,
+      "text": "14. des. Styremedlem Marianne Elisabeth Johnsen i Elkem har gjennom sitt selskap, Cascata AS, kjøpt 3.000 aksjer i Elkem til kurs 34,4 kroner pr aksje.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        1
+      ],
+      "links": [],
+      "char_count": 151,
+      "has_link": false
+    }
+  ]
 }

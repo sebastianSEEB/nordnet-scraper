@@ -1,35 +1,24 @@
 {
   "slug": "protector-forsikring-prot-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/protector-forsikring-prot-xosl",
-  "scraped_at": "2026-12-18T13:22:27.914291+00:00",
+  "scraped_at": "2026-12-18T16:34:23.011686+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 2,
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
   "posts": [
     {
-      "key": "b1e844e51d5995d7",
-      "author": "Birkemann",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/birkemann",
+      "key": "b6c2dec619d74dc1",
+      "author": "BudFoxW",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/budfoxw",
       "posted_relative": "for 1 t siden",
-      "text": "Hvorfor ikke? Fin inngang det.",
+      "text": "Nei opp til 600",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        1
+      ],
       "links": [],
-      "char_count": 30,
-      "has_link": false
-    },
-    {
-      "key": "be14360e80073c5a",
-      "author": "A20",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/a20",
-      "posted_relative": "for 40 min siden",
-      "text": "Skal den ned igjen mot 500?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 27,
+      "char_count": 15,
       "has_link": false
     }
   ]

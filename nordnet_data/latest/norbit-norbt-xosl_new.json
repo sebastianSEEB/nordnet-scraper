@@ -1,9 +1,25 @@
 {
   "slug": "norbit-norbt-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norbit-norbt-xosl",
-  "scraped_at": "2026-12-18T13:22:35.592335+00:00",
+  "scraped_at": "2026-12-18T16:34:31.130037+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "b9f5542770a404b8",
+      "author": "BorseBørs",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/borsebrs",
+      "posted_relative": null,
+      "text": "14. des. Norbit har i dag brutt opp igjennom sterk motstand på 183. Neste motstand er 220 så her er det håp om en ordentlig nyttårsrakett!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 138,
+      "has_link": false
+    }
+  ]
 }

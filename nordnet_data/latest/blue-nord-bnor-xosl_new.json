@@ -1,24 +1,38 @@
 {
   "slug": "blue-nord-bnor-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/blue-nord-bnor-xosl",
-  "scraped_at": "2026-12-18T13:21:46.993007+00:00",
+  "scraped_at": "2026-12-18T16:33:43.663572+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "50d6091d32684aaa",
-      "author": "Case1996",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/case1996",
+      "key": "539e7fe27f1f3f0f",
+      "author": "Salmo Salar",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/salmo-salar",
       "posted_relative": null,
-      "text": "14. des. Kjøpte 500 ekstra i dag så nå har jeg god trua på at Vår øker forspranget til BNOR. Med Vår nå på 42,52 blir verdien på BNOR 504 kr mot nåprisen på 491 som gir meg 13 kr ekstra pr BNOR",
+      "text": "14. des. · Endret Akkurat, frieren Vår går opp 1,4%, oljen stiger og dollaren er over 10 kr, men BNOR klarer algoritmehandelen å få ned, ikke verst.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        2
+        1,
+        1
       ],
       "links": [],
-      "char_count": 193,
+      "char_count": 148,
+      "has_link": false
+    },
+    {
+      "key": "a83a591e69808551",
+      "author": "Snøballeffekt",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/snballeffekt",
+      "posted_relative": null,
+      "text": "14. des. Jeg flyttet en del fra Vår hit i dag",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 45,
       "has_link": false
     }
   ]

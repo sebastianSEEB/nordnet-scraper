@@ -1,9 +1,39 @@
 {
   "slug": "kongsberg-automotive-koa-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-automotive-koa-xosl",
-  "scraped_at": "2026-12-18T13:28:00.451361+00:00",
+  "scraped_at": "2026-12-18T16:39:59.500009+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "594c9ab858e0b5bb",
+      "author": "emed",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/emed",
+      "posted_relative": "for 1 t siden",
+      "text": "Utifra historikk, så skal denne tilbake til 2, og kan fort dette ned til 1.9. Setter kjøpsorder der, ingen vits å jage KOA, den kommer alltid tilbake. Mistenker at 2.13 er toppen fremover, i hvertfall til markedsdagene i februar. Selvfølgelig med mindre de kommer med nyheter, men også her, utifra historikk, kommer det ingenting.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 330,
+      "has_link": false
+    },
+    {
+      "key": "84975db0d07d5359",
+      "author": "stratix",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stratix",
+      "posted_relative": "for 2 døgn siden",
+      "text": "Ser ut som KOA begynner å få momentum. Trenden oppover trer tydeligere frem. Det skulle egentlig bare mangle at matematikken vinner til slutt m d de forbedringene som leveres fortløpende. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        23,
+        2
+      ],
+      "links": [],
+      "char_count": 207,
+      "has_link": false
+    }
+  ]
 }

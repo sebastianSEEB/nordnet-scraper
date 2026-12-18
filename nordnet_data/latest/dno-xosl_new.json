@@ -1,9 +1,41 @@
 {
   "slug": "dno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dno-xosl",
-  "scraped_at": "2026-12-18T13:24:04.826632+00:00",
+  "scraped_at": "2026-12-18T16:36:03.443416+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "f1b86a3e6039c9ce",
+      "author": "Moment",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/moment",
+      "posted_relative": "for 7 t siden",
+      "text": "Flere olje- tankskip skadet i Hormuz stredet i går- (4 tankskip ? ) -ser vi ytterligere oppgang i oljeprisen i dag ?? Samt også betydelig oppgang i DNO kursen (bør nå være selgers markeds -pris for de som må selge- med de estimatene som foreligger !!!! God helg !!! Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        2
+      ],
+      "links": [],
+      "char_count": 285,
+      "has_link": false
+    },
+    {
+      "key": "83103e1ec2442131",
+      "author": "focusing",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/focusing",
+      "posted_relative": "for 58 min siden",
+      "text": "Sluttauksjonen utgjorde 74,52 % av dagens handelsvolum:",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 55,
+      "has_link": false
+    }
+  ]
 }
