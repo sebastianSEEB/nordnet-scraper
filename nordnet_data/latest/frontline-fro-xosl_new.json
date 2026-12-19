@@ -1,24 +1,54 @@
 {
   "slug": "frontline-fro-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/frontline-fro-xosl",
-  "scraped_at": "2026-12-19T10:23:30.261594+00:00",
+  "scraped_at": "2026-12-19T15:38:21.288366+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 1,
+  "total_posts_on_page": 7,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "0b1408fa4a2f2d64",
-      "author": "Korona",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/korona",
-      "posted_relative": "for 2 t siden · Endret",
-      "text": "ref. DnB fair price 530 NOK, samt siste DnB analyse (23.11) som har forventning om rundt 150 kroner per aksje i utbytte for perioden tredje kvartal 2026 til andre kvartal 2027. Dette tilsvarer omtrent 34 % av aksjekursen DNB benyttet (442,60) Nå er vi (OSE og NYSE) på god vei opp forbi denne snittkursen og en indikert fordeling av nevnte samle utbytte for denne perioden kan være en stabilisator og økende motivator for fond/ større investorer: Q326 - 23,4 NOK, Ex 8.des Q426 - ca. 70 NOK, Ex mid mars 2027 Q127 - ca. 30 NOK, Ex mid juni Q227 - ca. 25 NOK, Ex mid sept.",
+      "key": "fafa0481bf0345a9",
+      "author": "pryp",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pryp",
+      "posted_relative": "for 2 t siden",
+      "text": "https://x.com/christankerfund/status/2134274721290318180 Rater forrige uke week on week.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        4
+        1
+      ],
+      "links": [
+        "https://x.com/christankerfund/status/2134274721290318180"
+      ],
+      "char_count": 88,
+      "has_link": true
+    },
+    {
+      "key": "5b0d931426b2a95e",
+      "author": "Mona-Liisa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mona-liisa",
+      "posted_relative": "for 39 min siden",
+      "text": "· I dag 19. desember har to oljetankere blitt truffet av et eksplosivt stoff, og mannskapet har forlatt skipene et sted utenfor Hormuz-stredet",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 142,
+      "has_link": false
+    },
+    {
+      "key": "41792e9df19dca6e",
+      "author": "pryp",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pryp",
+      "posted_relative": "for 5 t siden",
+      "text": "Tank var svært sterk i US i går, så det åpner nok grønt. Jeg ville forventet volatilitet fremover uansett..",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
       ],
       "links": [],
-      "char_count": 571,
+      "char_count": 107,
       "has_link": false
     }
   ]

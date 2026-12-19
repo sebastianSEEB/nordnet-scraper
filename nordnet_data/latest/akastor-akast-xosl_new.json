@@ -1,9 +1,26 @@
 {
   "slug": "akastor-akast-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/akastor-akast-xosl",
-  "scraped_at": "2026-12-19T10:28:02.027442+00:00",
+  "scraped_at": "2026-12-19T15:42:52.588574+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "1a34d65999dfe716",
+      "author": "Hjørnet",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hjrnet",
+      "posted_relative": null,
+      "text": "15. des. HMH snudde opp i går, 24 cent, følger Akstor etter? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        3
+      ],
+      "links": [],
+      "char_count": 80,
+      "has_link": false
+    }
+  ]
 }

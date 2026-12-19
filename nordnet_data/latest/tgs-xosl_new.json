@@ -1,28 +1,25 @@
 {
   "slug": "tgs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/tgs-xosl",
-  "scraped_at": "2026-12-19T10:27:21.259212+00:00",
+  "scraped_at": "2026-12-19T15:42:12.370464+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
   "new_posts_count": 1,
   "posts": [
     {
-      "key": "335dd35b8a0e13f3",
-      "author": "Lottokupong",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lottokupong",
+      "key": "4bfa8bb1ad730423",
+      "author": "MadDecent",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/maddecent",
       "posted_relative": null,
-      "text": "15. des. · Enda en kontrakt. https://www.finansavisen.no/tdn/2026/12/15/06624230/tgs-inngatt-avtale-om-prosessering-av-2d-seismikk-i-egypt Vis 1 kommentar til",
-      "reply_count": null,
+      "text": "15. des. Ny kontrakt nytt fall, gjenganger det",
+      "reply_count": 1,
       "is_reply": false,
       "engagement_numbers": [
-        4,
         3
       ],
-      "links": [
-        "https://www.finansavisen.no/tdn/2026/12/15/06624230/tgs-inngatt-avtale-om-prosessering-av-2d-seismikk-i-egypt"
-      ],
-      "char_count": 158,
-      "has_link": true
+      "links": [],
+      "char_count": 46,
+      "has_link": false
     }
   ]
 }
