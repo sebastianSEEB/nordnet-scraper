@@ -1,9 +1,42 @@
 {
   "slug": "hunter-group-hunt-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/hunter-group-hunt-xoas",
-  "scraped_at": "2026-12-19T04:07:40.368057+00:00",
+  "scraped_at": "2026-12-19T10:28:12.795843+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "2bb3edc46d04c6f6",
+      "author": "ks1977",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
+      "posted_relative": "for 2 t siden",
+      "text": "Nå er det riktignok to i styret som har juridisk kompetanse, men de bruker nok eksterne advokater ja.  Her fra note 7 i Q3-rapporten; \"The Company and its legal advisors remain confident that the counterparty has no merit for the reduced payments\" Du kan også se på ordlyden i børsmeldingene om \"legal fees\" https://newsweb.oslobors.no/message/688435 Jeg har derimot ikke fått med meg hvilke(t) advokatfirma de bruker. Hadde vært sensasjonelt om Astrup ikke hadde brukt advokatfirma på en så stor sak.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [
+        "https://newsweb.oslobors.no/message/688435"
+      ],
+      "char_count": 501,
+      "has_link": true
+    },
+    {
+      "key": "81cd81bb3541525d",
+      "author": "Asuntomeklarit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/asuntomeklarit",
+      "posted_relative": "for 1 t siden",
+      "text": "· er dette den beste grafen for å følge rates ? https://www.barchart.com/stocks/quotes/BDTI.BI eller hvilken er det ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.barchart.com/stocks/quotes/BDTI.BI"
+      ],
+      "char_count": 117,
+      "has_link": true
+    }
+  ]
 }

@@ -1,9 +1,51 @@
 {
   "slug": "zaptec-zap-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/zaptec-zap-xosl",
-  "scraped_at": "2026-12-19T04:04:42.775323+00:00",
+  "scraped_at": "2026-12-19T10:25:10.296384+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "a26f9ce62e1789aa",
+      "author": "ASK invest AS",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ask-invest-as",
+      "posted_relative": "for 1 t siden · Endret",
+      "text": "Ser ingen grunn for å selge, har 317% nå. Ingen svakheter i det tekniske bildet i det korte og lange bildet. Aksjen har korte konsoliderings intervaller. Ser at større aktører viser interesse, hvor dette ender er ikke godt å si😎",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 228,
+      "has_link": false
+    },
+    {
+      "key": "dbb19cbd3f83006e",
+      "author": "@tobibron",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tobibron",
+      "posted_relative": null,
+      "text": "I det minste satt du på hendene dine og er fortsatt i pluss! Det kunne ha vært mye verre om du hadde solgt på et eller annet tidspunkt de siste par årene!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 154,
+      "has_link": false
+    },
+    {
+      "key": "7aaa9bdaa4fa2a35",
+      "author": "FINnoob555",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/finnoob555",
+      "posted_relative": "for 1 t siden",
+      "text": "·",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 1,
+      "has_link": false
+    }
+  ]
 }

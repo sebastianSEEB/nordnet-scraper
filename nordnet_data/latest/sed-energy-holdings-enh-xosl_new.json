@@ -1,9 +1,43 @@
 {
   "slug": "sed-energy-holdings-enh-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sed-energy-holdings-enh-xosl",
-  "scraped_at": "2026-12-19T04:05:51.220677+00:00",
+  "scraped_at": "2026-12-19T10:26:22.191567+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 11,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "c232a277ea9a522c",
+      "author": "ks1977",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
+      "posted_relative": "for 1 t siden",
+      "text": "Jeg tror det er et fornuftig og realistisk estimat, spesielt dersom vi vender blikket mot 2028, men jeg tror at vi - på nåværende tidspunkt - må legge lista lavere dersom vi snakker om konservativt estimat for 2027.  KONSERVATIVT (vel, mer worst case) I SED sin Q&A Q3 har jeg notert at de mener at det er for tidlig å si noe om størrelsen på utbytter fra det kombinerte selskapet, men at SED alene ser for seg å ha samme utbyttekapasitet som tidligere (90-110MUSD/år) De snakker om at årets utbytter blir \"forsinket\", men jeg klarer ikke å bli klok på at det betyr at utbyttene neste år faktisk blir 2x25MUSD større. Er de ikke alltid på \"etterskudd\" med utbyttene sine, dvs at to av utbyttene for 2027 også vil bli \"forsinket\" inn i 2028? (er ikke to av utbyttene som ble betalt i år, for 2025?) SED har ca 731M aksjer i dag og indikerer 605M aksjer for Ventura (lenke i bunn). Da er vi på 1318M aksjer Ventura har tidligere snakket om å dele ut \"100% of its free cash flow as dividend to its shareholders starting from 2027\", men jeg har tolket det som \"i løpet av 2027\" og ikke \"fra 01.01.2027\" (fusjonen er vel noe som kan fremskynde dette en god del). Tar vi en konservativ (vel, worst case) tilnærming så tror jeg vi må ta de 90-110MUSD fra SED og dele på de 1318M aksjene i det samlede selskapet. Med 90MUSD og USDNOK 9,0 så snakker vi om 0,61 kr pr aksje, mens 110M og USDNOK 10 gir 0,83 Selskapet bør ha kapasitet til langt mer, men snakker vi om et konservativt estimat så vil jeg legge 0,6-0,85 kr/aksje til grunn p.t. dvs ca 10-13% direkteavkastning worst case for 2027. Så håper og tror jeg at Ventura også vil bidra, men når i 2027 og hvor mye? Fusjonen er vel det som vil fremskynde Ventura sin mulighet, men vil det kombinerte selskapet være ivrig på å dele ut mer før SED har fått enda flere kontrakter? REALISTISK case For et forhåpentligvis REALISTISK scenario så tror jeg du er ganske spot on - og ser vi mot 2028 så tror jeg tallene er konservative I pressemeldingen for fusjonsplanene så har de tre scenario på utbyttekapasitet basert på ulike ratescenario.  Low case Tender 70k Semi 100k 6G 250k SBX 50k = FCF 1,4kr. Dette er spot on ditt scenario Medium case Tender 90k Semi 120k 6G 300k SBX 55k = FCF 1,7kr. Det er vel ca her vi ligger  nå? High case Tender 150k Semi 180k 6G 350k SBX 70k = FCF 2,6kr. Så har vi noe å drømme om :) For 2026 vil jeg derfor (p.t.) legge til grunn 0,60-0,85kr (10-13%), men med håp (eller forventning) om at vi fort kan se 1,4kr slik som du har (og da 25%) For 2027 tror jeg at vi (p.t.) kan legge 1,4kr til grunn som base case, og så kan vi ta en fot i bakken når SED får fylt på med flere kontrakter. Kanskje blir det for mye hvitt i kalenderen og vi må justere litt ned, men forhåpentligvis så kan vi heller vurdere om vi skal over eller under 1,7kr :) https://www.energyholdings.cy/news/2026/energy-holdings-and-ventura-offshore-to-combine-creating-a-larger-platform-for-cash-generation-shareholder-distributions-and-growth/ https://ventura […avkuttet, sannsynlig parsingfeil]",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [
+        "https://ventura",
+        "https://www.energyholdings.cy/news/2026/energy-holdings-and-ventura-offshore-to-combine-creating-a-larger-platform-for-cash-generation-shareholder-distributions-and-growth/"
+      ],
+      "char_count": 3036,
+      "has_link": true
+    },
+    {
+      "key": "6e4d52a253d26ef0",
+      "author": "ks1977",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
+      "posted_relative": "for 2 t siden",
+      "text": "Det er allerede bekreftet at det ikke kommer flere utbytter fra SED før fusjonen. Dette fremgår både av Q&A i Q3 og av selve Q3-rapporten. Her er sitat fra side 4; \"Under the LoI, no further shareholder distributions may be made before completion of the transaction; the company will update the market on H2 distributions following closing\" For bytteforholdet så er det, overraskende nok, KUN knyttet til risiko på Ventura sin side (les: den kan ikke gjøres dårligere for SED sin del). Her sitat fra side 6 på 11.09-presentasjonen (lenke under) \"The Indicative Exchange Ratio will be adjusted for material cost overruns (the “Rig Cost Adjustment”) and/or delays (the “Delay Adjustment”) relating to the capex programmes and mobilization of SSV Victoria and DS Carolina on new Petrobras contracts\" https://www.energyholdings.cy/files/presentations/2026/energy-holdings-and-ventura-offshore-to-combine-creating-a-larger-platform-for-updated.pdf",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.energyholdings.cy/files/presentations/2026/energy-holdings-and-ventura-offshore-to-combine-creating-a-larger-platform-for-updated.pdf"
+      ],
+      "char_count": 942,
+      "has_link": true
+    }
+  ]
 }

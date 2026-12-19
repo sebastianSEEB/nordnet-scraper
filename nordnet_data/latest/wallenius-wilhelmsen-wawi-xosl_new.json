@@ -1,9 +1,40 @@
 {
   "slug": "wallenius-wilhelmsen-wawi-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/wallenius-wilhelmsen-wawi-xosl",
-  "scraped_at": "2026-12-19T04:03:51.525989+00:00",
+  "scraped_at": "2026-12-19T10:24:17.482757+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "b3c9af6d767659dd",
+      "author": "Marc1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/marc1",
+      "posted_relative": null,
+      "text": "15. des. WaWi fornyer flåten og posisjonerer seg sterkt for neste vekstbølge! 🌊 https://www.finansavisen.no/shipping/2026/12/15/8403547/wallenius-wilhelmsen-med-milliardhandel",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        9
+      ],
+      "links": [
+        "https://www.finansavisen.no/shipping/2026/12/15/8403547/wallenius-wilhelmsen-med-milliardhandel"
+      ],
+      "char_count": 175,
+      "has_link": true
+    },
+    {
+      "key": "d262b634b81507d0",
+      "author": "Cool Hand",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cool-hand",
+      "posted_relative": null,
+      "text": "15. des. · Man kan se opplysninger om ratenivåer i deres kvartalspresentasjoner. Noen ganger mer, noen ganger mindre. Men oftest ikke overdrevet detaljert. De kjører med lengre avtaler med individuelle forhold, så det gir ikke egentlig mening å følge ratene dag for dag.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 270,
+      "has_link": false
+    }
+  ]
 }

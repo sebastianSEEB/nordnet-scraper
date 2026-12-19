@@ -1,9 +1,25 @@
 {
   "slug": "norconsult-norco-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norconsult-norco-xosl",
-  "scraped_at": "2026-12-19T04:05:37.020912+00:00",
+  "scraped_at": "2026-12-19T10:26:07.129017+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "15764aab9da5fa7d",
+      "author": "Sasha15",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sasha15",
+      "posted_relative": null,
+      "text": "15. des. Oslo (Infront TDN Direkt): DNB Carnegie trekker frem Bakkafrost, Borregaard, Link Mobility, Norconsult, Norsk Hydro, Norwegian Air Shuttle, Photocure, Thor Medical, Tomra og Vend som potensielle nyttårsraketter på Oslo Børs.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        12
+      ],
+      "links": [],
+      "char_count": 233,
+      "has_link": false
+    }
+  ]
 }
