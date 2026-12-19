@@ -1,22 +1,24 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-19T15:43:15.495940+00:00",
+  "scraped_at": "2026-12-19T19:29:51.424037+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
+  "total_posts_on_page": 8,
   "new_posts_count": 1,
   "posts": [
     {
-      "key": "51acebccf6157992",
-      "author": "AlfN",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alfn",
-      "posted_relative": "for 3 t siden",
-      "text": "· P/E på 11🤔",
+      "key": "f6b26aa373b8cad7",
+      "author": "Porteføljebyggeren",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/portefljebyggeren",
+      "posted_relative": "for 1 t siden",
+      "text": "P/E på 11 fremstår absolutt interessant 🙂 Med DNBs solide markedsposisjon, gode kapitaldekning og utbyttekapasitet er det også verdt å se på egenkapitalavkastningen (ROE) opp mot P/B 🙂Spørsmålet er hvor mye markedet har priset inn av lavere rentemarginer og fremtidig inntjeningsvekst.",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        1
+      ],
       "links": [],
-      "char_count": 12,
+      "char_count": 285,
       "has_link": false
     }
   ]

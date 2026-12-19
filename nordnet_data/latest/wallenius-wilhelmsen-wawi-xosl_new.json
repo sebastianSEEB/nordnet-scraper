@@ -1,9 +1,53 @@
 {
   "slug": "wallenius-wilhelmsen-wawi-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/wallenius-wilhelmsen-wawi-xosl",
-  "scraped_at": "2026-12-19T15:39:09.532775+00:00",
+  "scraped_at": "2026-12-19T19:25:49.774829+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "5a47c50bdd28e16e",
+      "author": "HenrikTJ",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/henriktj",
+      "posted_relative": "for 2 døgn siden",
+      "text": "Vil nyheten om at senatet i USA vil forby kinesiske biler fram til 2042 påvirke her? https://www.finansavisen.no/samfunn/2026/12/17/8404258/nattens-viktigste-nyheter Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [
+        "https://www.finansavisen.no/samfunn/2026/12/17/8404258/nattens-viktigste-nyheter"
+      ],
+      "char_count": 185,
+      "has_link": true
+    },
+    {
+      "key": "ddb64a7d23785821",
+      "author": "Gnx",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gnx",
+      "posted_relative": "for 2 t siden",
+      "text": "Det er en god stund siden det har vært eksport av kinesiske biler til USA pga av 100 % toll. I praksis vil forbudet ikke bety noe for fraktvolumet. Personlig tror jeg dette er priset inn, men en kortvarig psykologisk effekt på aksjekursen blir det jo ofte like vel.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 265,
+      "has_link": false
+    },
+    {
+      "key": "12e8ad4414d32cef",
+      "author": "pompingen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pompingen",
+      "posted_relative": "for 2 t siden",
+      "text": "Grønn mandag i sikte🎄",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 21,
+      "has_link": false
+    }
+  ]
 }

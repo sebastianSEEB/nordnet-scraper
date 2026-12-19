@@ -1,51 +1,56 @@
 {
   "slug": "hunter-group-hunt-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/hunter-group-hunt-xoas",
-  "scraped_at": "2026-12-19T15:43:03.748845+00:00",
+  "scraped_at": "2026-12-19T19:29:39.481017+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
+  "total_posts_on_page": 10,
   "new_posts_count": 3,
   "posts": [
     {
-      "key": "168701f0dd2a781f",
-      "author": "Triumph1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/triumph1",
-      "posted_relative": "for 23 min siden · Endret",
-      "text": "Monologen fortsetter. Viser til ny notis fra Dn, vedlagt. Usikker, men jeg tolker disse notisene fra dn som litt lekkasjer/ mer enn oppsummering av børsmelding Nøkkelpunkter: -DHT Holdings  -Tirsdag fremholdt Hunter i en børsmelding av charterkontrakter for skipet går ut første kvartal 2027. Vet vi når utløp av kontrakt mellom DHT og Mercuria er? Mener jeg har lest 31.3? Kan det være avtalen mellom DHT og Mercuria, kan de mene at også dennr må være opphørt på tidspunkt? Ville spekulasjoner sikkert, men DHT Holdings er ikke nevnt i børsmeldingene……",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 553,
-      "has_link": false
-    },
-    {
-      "key": "41c9a435a08f3914",
-      "author": "Rattus",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rattus",
-      "posted_relative": "for 1 t siden",
-      "text": "Hva tror dere nå ang. mandagen, gjorde Hunt fra seg nedgangen ut fra nyhetene som kom på fredag eller skal vi videre nedover?",
+      "key": "97cc8a57ac0b8751",
+      "author": "phor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/phor",
+      "posted_relative": "for 2 t siden",
+      "text": "BDTI gir et greit bilde av tankmarkedet generelt, men for Hunter sin del er det TD3C TCE (AG–China) du bør følge. Det er denne referanseraten inntektene fra VLCC-ene er knyttet til. Peter Lindström på X publiserer stort sett daglig mellom 17.15-18.00 på både spotratene og FFA. Anders Sjåstad deler også ofte TD3C-rater for VLCC. https://x.com/plmlindstroem https://x.com/AndersSjastad Her har du også en gratis graf med historiske TD3C-rater i USD per dag, som oppdateres hver fredag: https://data4thepeople.github.io/VLCC/dist/index.html",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        1,
+        1
+      ],
+      "links": [
+        "https://data4thepeople.github.io/VLCC/dist/index.html",
+        "https://x.com/AndersSjastad",
+        "https://x.com/plmlindstroem"
+      ],
+      "char_count": 539,
+      "has_link": true
+    },
+    {
+      "key": "b369e9e73f0cde74",
+      "author": "Binga",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/binga",
+      "posted_relative": "for 1 t siden · Endret",
+      "text": "Har du sjekka uken samlet? Blir sittende veldig konfortabelt her. Mange skrev her på forumet at man burde selge ved både 10 og  20 kr! Hva skjedde så? Heldigvis ble jeg sittende :-) Shippingannalytiker som jeg forøvrig leser med stor interesse, har jo opptil flere ganger kommentert at han har vært ut og inn den siste tiden og atpåtil shortet. Mulig han har tjent på det, men jeg har i hvert fall tjent på å bli sittende fra 2 kr og oppover og blir sittende videre. Eventuelt selger jeg noe på nyåret for ikke å være alt for mye eksponert i Hunter pga. verdistigningen :-)",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [
         1
       ],
       "links": [],
-      "char_count": 125,
+      "char_count": 573,
       "has_link": false
     },
     {
-      "key": "cd2eb0b511e8dee1",
-      "author": "Leroen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/leroen",
-      "posted_relative": "for 37 min siden",
-      "text": "Zoom ut 1 måned",
+      "key": "4fd59beb7b7add5e",
+      "author": "Triumph1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/triumph1",
+      "posted_relative": "for 2 t siden",
+      "text": "Jeg synes iallefall dette er snodige «feil» av en så erfaren journalist",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 15,
+      "char_count": 71,
       "has_link": false
     }
   ]
