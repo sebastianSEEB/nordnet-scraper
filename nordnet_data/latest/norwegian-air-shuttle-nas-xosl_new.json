@@ -1,9 +1,39 @@
 {
   "slug": "norwegian-air-shuttle-nas-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norwegian-air-shuttle-nas-xosl",
-  "scraped_at": "2026-12-20T18:04:34.541418+00:00",
+  "scraped_at": "2026-12-20T22:01:34.716172+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "a8e70e0415cf7a92",
+      "author": "arse",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/arse",
+      "posted_relative": "for 2 døgn siden",
+      "text": "Hei alle i menigheten Oljen vil falle og alle vet hva som da vil skje . Ha  litt is i  magen og legg blikket litt vekk fra kursen . Kun snk om tid før vi knekker 14.50 . Vi kommer tilbake . God helg 😀👍 Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        2
+      ],
+      "links": [],
+      "char_count": 221,
+      "has_link": false
+    },
+    {
+      "key": "2073d5d4bb7780c7",
+      "author": "rpedersen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rpedersen",
+      "posted_relative": "for 2 t siden",
+      "text": "Jeg sitter. Venter på at stillheten senker seg over Hormuz igjen",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 64,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,23 @@
 {
   "slug": "stolt-nielsen-sni-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/stolt-nielsen-sni-xosl",
-  "scraped_at": "2026-12-20T18:03:17.698691+00:00",
+  "scraped_at": "2026-12-20T22:00:21.886532+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "5bd15782ec141222",
+      "author": "lafse",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lafse",
+      "posted_relative": null,
+      "text": "16. des. Er det planlagt en oppsplitting av SNI?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 48,
+      "has_link": false
+    }
+  ]
 }
