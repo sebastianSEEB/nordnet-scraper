@@ -1,9 +1,23 @@
 {
   "slug": "frontline-fro-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/frontline-fro-xosl",
-  "scraped_at": "2026-12-19T22:38:43.522409+00:00",
+  "scraped_at": "2026-12-20T01:32:27.652889+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 6,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "56189b773c80adda",
+      "author": "MrRokke",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrrokke",
+      "posted_relative": "for 2 t siden",
+      "text": "Kan noen fortelke meg hvordan stop loss fungerer? Hvis kjøper en aksje til 30 kr, og setter in salg på 28kr, at den blir solgt før den detter ned med flere prosent. Må jeg gjøre det som stop loss der jeg huker av for det, eller kan jeg med en gang sette en salgspris under kjøpspris.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 283,
+      "has_link": false
+    }
+  ]
 }
