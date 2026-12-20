@@ -1,22 +1,39 @@
 {
   "slug": "circio-holding-crna-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/circio-holding-crna-xosl",
-  "scraped_at": "2026-12-20T01:37:13.178048+00:00",
+  "scraped_at": "2026-12-20T07:24:45.618309+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 1,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "153ab400f9e54232",
-      "author": "lumings favourite",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lumings-favourite",
-      "posted_relative": "for 2 t siden",
-      "text": "Interessant lesing.Bra jobba",
+      "key": "edfc195d7db1bd54",
+      "author": "CGN7",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cgn7",
+      "posted_relative": "for 15 min siden",
+      "text": "· https://www.linkedin.com/posts/chunyanhe_genassist-and-circio-jointly-announce-gene-activity-7467167590805569538-7SzH Fikk denne fra min AI-overvåking",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [
+        "https://www.linkedin.com/posts/chunyanhe_genassist-and-circio-jointly-announce-gene-activity-7467167590805569538-7SzH"
+      ],
+      "char_count": 152,
+      "has_link": true
+    },
+    {
+      "key": "10a4df09519582d2",
+      "author": "CGN7",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cgn7",
+      "posted_relative": "for 4 min siden",
+      "text": "· Et nylig funnet LinkedIn-innlegg fra GenAssists direktør 1. juni 2026 viser at selskapene planla å kombinere kapsidet LD-8S09 med Circios circVec-teknologi. Det interessante er at GenAssist 12. november offentliggjorde positive hjertedata med nettopp LD-8S09. Funnet styrker dermed den teknologiske forbindelsen til Circio, men det er ennå ikke dokumentert at circVec var en del av novemberforsøket.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 28,
+      "char_count": 401,
       "has_link": false
     }
   ]

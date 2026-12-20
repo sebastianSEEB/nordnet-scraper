@@ -1,9 +1,23 @@
 {
   "slug": "kongsberg-gruppen-kog-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-gruppen-kog-xosl",
-  "scraped_at": "2026-12-20T01:37:20.916643+00:00",
+  "scraped_at": "2026-12-20T07:24:53.470148+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "6eb88aaaaf5b4f9c",
+      "author": "Max Rothweiler",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/max-rothweiler",
+      "posted_relative": "for 3 t siden",
+      "text": "Jeg sier ikke at man blindt skal stole på analytikere, men helt idioter er de da ikke.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 86,
+      "has_link": false
+    }
+  ]
 }
