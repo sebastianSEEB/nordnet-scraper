@@ -1,9 +1,23 @@
 {
   "slug": "nordic-semiconductor-nod-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/nordic-semiconductor-nod-xosl",
-  "scraped_at": "2026-12-20T07:21:24.375014+00:00",
+  "scraped_at": "2026-12-20T13:56:51.740838+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "5a5854b9a3addf7a",
+      "author": "Tankefull",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tankefull",
+      "posted_relative": "for 4 t siden",
+      "text": "· Er det synspunkter på økningen i shortposisjonene den siste tiden?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 68,
+      "has_link": false
+    }
+  ]
 }

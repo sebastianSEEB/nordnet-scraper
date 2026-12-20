@@ -1,9 +1,23 @@
 {
   "slug": "elkem-elk-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/elkem-elk-xosl",
-  "scraped_at": "2026-12-20T07:22:11.603349+00:00",
+  "scraped_at": "2026-12-20T13:57:40.700289+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "a9cc2aa79caf2933",
+      "author": "satelitt",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/satelitt",
+      "posted_relative": "for 4 t siden",
+      "text": "Burde bli utbytte dette året. Siste utbytte 2.mai 25..",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 54,
+      "has_link": false
+    }
+  ]
 }

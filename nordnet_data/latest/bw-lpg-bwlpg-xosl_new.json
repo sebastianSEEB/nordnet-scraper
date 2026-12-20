@@ -1,9 +1,36 @@
 {
   "slug": "bw-lpg-bwlpg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/bw-lpg-bwlpg-xosl",
-  "scraped_at": "2026-12-20T07:20:17.081576+00:00",
+  "scraped_at": "2026-12-20T13:55:42.291977+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "3a412a1eb50ada17",
+      "author": "lundeljung",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lundeljung",
+      "posted_relative": null,
+      "text": "16. des. · Takk for informasjonen, så håper jeg bare at aksjekursen kan stige litt igjen også",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 93,
+      "has_link": false
+    },
+    {
+      "key": "dd821cec9439d62f",
+      "author": "Mona-Liisa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mona-liisa",
+      "posted_relative": "for 42 min siden",
+      "text": "· Nä",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 4,
+      "has_link": false
+    }
+  ]
 }

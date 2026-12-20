@@ -1,9 +1,152 @@
 {
   "slug": "hunter-group-hunt-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/hunter-group-hunt-xoas",
-  "scraped_at": "2026-12-20T07:24:38.214911+00:00",
+  "scraped_at": "2026-12-20T14:00:16.566137+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 10,
+  "posts": [
+    {
+      "key": "525c09a9c05fda74",
+      "author": "alfur-",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alfur-1",
+      "posted_relative": "for 1 t siden · Endret",
+      "text": "Det klabber ser veldig for deg når du prøver å regne inn verdien av Jacktel, @FinnHans  Har du noen gang hørt uttrykket å kjøpe ei krone for en 50-øring? Det er dette Astrup gjorde her. 1,6 mrd NOK var et varp for Jacktel, og som man kunne få med seg av stemningen på den forumtråden var det mange småaksjonærer som følte seg snytt for at de klarte å presse gjennom kjøpet til en så lav pris. I tillegg var det genialt i form av at skattefordelen kommer til full utnyttelse for Hunter. Dvs man kan først trekke fra skattesats på netto inntjent fra Hunter, og så \"tilbakeføre\" 5,4 kr på Hunters aksjekurs. Du må ikke redusere aksjekursen til Hunter for kjøpet av Jacktel, tvert imot bør du heller øke den iom det var et kupp. Så la disse 1,6 mrd få være som de er, eller legg på en 10% eller mer som man mener ble underbetalt til Jacktelaksjonærene ift EV for Haven. Man skal lytte til Astrup som er lyrisk til hvor bra denne riggen er, og at det er å forvente en sterk økning i dagraten denne leies ut for når kontrakten skal reforhandles og vil gjøre seg gjeldende allerede i 2028. I Aker har man Røkkerabatten, fordi markedet ikke stoler på den slimålen og at han klarer å gi tilbake like mye til sine medaksjonærer, men at det hele tiden er risiko for at han skal stjele fra kaka til seg sjøl om han får muligheten til det. I Hunter Group er det motsatt; her har vi Astrup-effekten, som er positiv forventning om at fremtidige byggeklosser for Astrup sin visjon av det som skal skapes på hovedlisten fra Q1 og videre fremover vil bli svært lukrativt og i økende grad så, for alle medaksjonærer - store som små. Så i et slikt positivt vekstselskap må du legge til mye/lite på kursen for dette, utover de kronene du klarer å regne deg frem til at Hunter har tjent inn og med sikkerhet vil tjene inn frem til Q2. Du må også ta med inntjeningen til Haven fra Q3 og fremover. Rentebetingelsene vil snart bli reforhandlet til det bedre - dette arbeidet pågår. Du må gjerne regne og regne og sitte med negative forventinger og forutsetning for fremtiden til Hunter, men jeg synes det skal godt gjøres å være så negativ og pessimistisk at man kommer frem til at aksjekurser under 30 kr nå skal være riktig. Og videre fremstår det for meg rett ut dumt å legge seg short på 26kr pga dette regnestykket og subjektive synet. Det hadde klart seg i massevis å unngå å være investert long. Og jeg skjønner godt du er lei flokkmentaliteten til alle de andre som ser at selskapet fortsatt er kraftig underpriset og anser veien til 33 kr eller høyere for å være innen rekkevidde ila svært kort tid. Mens flokkmentaliteten passet svært godt da man fortsatt prøvde å fremsnakke kursen til nye høyder. Håper du får kommet deg ut av shorten før du blør for mye. Det koster jo til og med renter for å ligge slik feil vei. Og antagelig både dårlig søvn og frustrasjon. + 137 mUSD Q3 + 200 mUSD Q4 + 48 mUSD Q1 + X mUSD ved evt utleie av Eagle Victoria i Q2 + X mUSD ved ytterligere leie/erstatning i Q1 for Puma pga Mercu […avkuttet, sannsynlig parsingfeil]",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        3
+      ],
+      "links": [],
+      "char_count": 3036,
+      "has_link": false
+    },
+    {
+      "key": "de6ec1f272dd873a",
+      "author": "FinnHans",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/finnhans",
+      "posted_relative": "for 1 t siden",
+      "text": "Min verdsettelse av Hunter Group – 20.12.2026 Dette blir et langt innlegg, men jeg håper spesielt superbullene her inne tar seg tid til å lese gjennom og utfordre regnestykket mitt. Jeg har selv vært tilnærmet fullastet i Hunter store deler av året, men sitter nå short. AI er benyttet til oppsett, kildeinnhenting og kontroll av beregningene. Jeg legger til grunn full betaling fra Mercuria og full nominell utnyttelse av skattefordelen fra Jacktel. Jeg benytter fredagens sluttkurs på 27,95 kr, USD/NOK på 9,9963 og 134 825 243 aksjer. Alle beløp er i MUSD med mindre annet er oppgitt. **Utgangspunktet fra Q3** Bokført egenkapital: 180,141   − Bokført verdi av TC-kontraktene: 55,125   + Tilhørende utsatt skatt: 12,127   = **137,143 MUSD** Dette samsvarer med rapportert cash og working capital. Jeg trekker ut TC-kontraktene fordi jeg beregner gjenværende inntjening separat. Tidligere vedtatte utbytter, kundefordringer og 41,185 MUSD i betalbar skatt er allerede hensyntatt. **FFA og gjenværende tankinntjening** Jeg benytter følgende regresjon fra Excel-modellen min for å konvertere FFA fra USD/tonn til TCE i USD/dag: TCE = 9 118,73 + 5 444,20 × FFA − 70,2294 × VLSFO Med oppdaterte FFA- og bunkerpriser fra 18. desember får jeg følgende estimerte TD3C-rater: Desember: 867 669 USD/dag   Resterende desember (BALMO): 698 197 USD/dag   Januar: 692 325 USD/dag   Februar: 612 122 USD/dag   Mars: 542 144 USD/dag Regresjonen bygger på et begrenset historisk datagrunnlag, så omregningen er ikke eksakt. Mars er utledet fra Q1-FFA, og desember benytter siste tilgjengelige VLSFO-spotpris. Jeg legger til grunn 50k i daglig ECO-/scrubberpremie, 1 % meglerprovisjon og TC-in på 52,5k for Puma og 51k for Eagle Victoria. **Q4 2026** Hunter har allerede rapportert netto TC-inntjening på 82,888 MUSD i oktober og 69,076 MUSD i november. For desember legger jeg til grunn tilbakelevering av Puma 25. desember, i henhold til fredagens børsmelding. Hunter bestrider tilbakeleveringsstedet og skipets lastetilstand, men bekrefter at datoen er innenfor tilbakeleveringsvinduet. Hele desember med begge skip: ((867 669 + 50 000) × 0,99 − 51 750) × 62 = 53,118 MUSD Fratrekk for Pumas seks siste dager basert på BALMO: ((698 197 + 50 000) × 0,99 − 52 500) × 6 = 4,129 MUSD Samlet Q4: 82,888 + 69,076 + 53,118 − 4,129 = **200,953 MUSD før skatt og øvrige selskapskostnader.** **Q1 2027** Eagle Victoria ble levert 18. mars 2024 på en treårskontrakt. Jeg benytter derfor 18. mars 2027 som utgangspunkt, tilsvarende 77 skipsdager. Med de ovennevnte ratene, inklusive premie og fratrukket innleie og provisjon, får jeg: Januar: 21,201 MUSD   Februar: 16,926 MUSD   Mars: 9,634 MUSD Totalt **47,761 MUSD før skatt**, basert på en vektet gjennomsnittlig TD3C på 628k USD/dag. **Mercuria** Per 30. november var det utestående kravet på 109,766 MUSD, tilsvarende 8,14 kr per Hunter-aksje før skatt. Jeg forutsetter fullt oppgjør. Kravet kan imidlertid ikke legges på toppen av regnestykket, ettersom fordringene a […avkuttet, sannsynlig parsingfeil]",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 3036,
+      "has_link": false
+    },
+    {
+      "key": "36a3c242ce7c5a15",
+      "author": "FinnHans",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/finnhans",
+      "posted_relative": "for 1 t siden",
+      "text": "2. Dersom Hunter benytter underskuddet mot tankinntjeningen, må fremtidig kontantstrøm fra Jacktel også reflektere at skattefordelen er brukt opp. Samlet verdsettelse Cash og WC Q3: 137,143 Tankinntjening Q4: +200,953 Tankinntjening 2027: +47,761 Øvrige selskapskostnader: −3,041 Ordinær skatt: −54,048 Skattefordel: +72,600 Kjøpesum Jacktel: −165,200 Egenkapitalverdi Jacktel: +113,626 Samlet egenkapitalverdi = 349,794 MUSD 349,794 × 9,9963 / 134,825243 = 25,93 kr per aksje. Dette inkluderer det foreslåtte utbyttet på 1,50 kr. Etter utbytte blir tilsvarende verdi 24,43 kr. Ved fredagens sluttkurs på 27,95 kr handles Hunter dermed 7,8 % over min estimerte verdi, tilsvarende en premie på ca. 272 MNOK. Hva dersom ratene blir høyere? Endrer vi gjennomsnittlig TD3C i 2027 og holder øvrige forutsetninger konstante, får vi følgende verdier: 250k → 24,27 kr 400k → 24,93 kr 500k → 25,37 kr 628k → 25,93 kr 716k → 26,32 kr 850k → 26,91 kr 1 000k → 27,57 kr 1 200k → 28,46 kr Hver økning på 100k USD/dag tilfører ca. 0,44 kr per aksje etter skatt. For å forsvare fredagens sluttkurs utelukkende gjennom høyere tankrater kreves en gjennomsnittlig TD3C på ca. 1,085 MUSD/dag frem til 18. mars. Hva dersom vi beholder skipene lenger? Med FFA-utledede rater for de aktuelle periodene får jeg følgende merverdi etter skatt: Puma 26.–31. desember: +0,24 kr Puma hele januar: +1,22 kr Eagle Victoria 19.–31. mars: +0,40 kr Eagle Victoria 1.–17. april: +0,34 kr Dersom Puma beholdes ut januar og Eagle Victoria frem til 17. april, øker samlet verdi til 28,14 kr per aksje. Jeg synes imidlertid det er vanskelig å legge samtlige ekstra dager til grunn uten dokumentasjon på at kontraktene gir Hunter rett til denne inntjeningen. Hva dersom Jacktel er verdt mer? Dette er etter min mening den mest interessante diskusjonen. Med 42 MUSD i årlig EBITDA og estimert nettogjeld på 46,5 MUSD får vi følgende HUNT-verdier ved ulike EV/EBITDA-multipler: 4,0x → 26,52 kr 4,5x → 28,08 kr 5,0x → 29,63 kr 6,0x → 32,75 kr 7,0x → 35,86 kr Her erstatter jeg NAV-verdsettelsen med en multippelbasert verdsettelse. Skattefordelen er fortsatt inkludert separat. Jacktel har én rigg, et obligasjonslån med 10 % kupong og fast kontrakt frem til rundt Q1 2028, med ytterligere fire måneders opsjoner. Ved Q3 var fast EBITDA-backlog 56 MUSD, eller 75 MUSD inklusive opsjoner. 42 MUSD er omtrent på nivå med annualisert Q3-EBITDA. Hvor representativt dette er for normalisert inntjening gjennom riggens gjenværende levetid, er jeg mer usikker på. Jeg vil derfor gjerne se hvordan dere som mener 6–7x EBITDA er forsvarlig, begrunner dette gjennom sammenlignbare selskaper eller en DCF som hensyntar fremtidige rater, utnyttelsesgrad, CAPEX og avkastningskrav. Hva kreves for å forsvare 30–35 kr? Med øvrige forutsetninger uendret må Jacktel verdsettes til følgende egenkapitalverdier eksklusive skattefordelen: 27,95 kr → 141 MUSD / 4,46x EBITDA 30,00 kr → 168 MUSD / 5,12x EBITDA 33,00 kr → 209 MUSD / 6,08x EBITDA 35,00 kr → 236 M […avkuttet, sannsynlig parsingfeil]",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 3036,
+      "has_link": false
+    },
+    {
+      "key": "5e88e7f8bbe5940d",
+      "author": "FinnHans",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/finnhans",
+      "posted_relative": "for 2 t siden",
+      "text": "Begynner å bli ganske lei av flokkmentaliteten her inne, hvor enkelte ukritisk hyller hverandres innlegg så lenge konklusjonen er at Hunter skal opp. Kvaliteten på argumentasjonen virker å være fullstendig underordnet så lenge den bekrefter det man selv ønsker å høre. Samtidig blir de som faktisk bruker tid på å utarbeide verdsettelser, presentere regnestykker og utfordre etablerte oppfatninger, beskyldt for å snakke ned kursen eller skape usikkerhet. Det burde være i alles interesse å utfordre egne forutsetninger, uavhengig av om man sitter long, short eller på sidelinjen. Personlig vil jeg heller bli motbevist med gode argumenter enn å få bekreftelse fra ti personer som deler min oppfatning. Det er ingenting galt med å være bullish, men det er forskjell på velbegrunnet optimisme og ukritisk haussing. Det samme gjelder selvfølgelig pessimisme og baissing. Et aksjeforum burde være en arena for kritisk og konstruktiv diskusjon, ikke et ekkokammer hvor man først og fremst søker bekreftelse på egne investeringsbeslutninger.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 1036,
+      "has_link": false
+    },
+    {
+      "key": "fbdcdd1cab986313",
+      "author": "@FinnHans",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/finnhans",
+      "posted_relative": null,
+      "text": ". Det er satt X iom det er åpent og subjektivt hva man vil legge inn av forventinger her. Men om du kun tar beløpene jeg/du har ført opp 137+200+48 * 0,78 + 72,6 m = 28 kr per aksje. Så sier du at du har tillagt ytterligere positivt bidrag til kursen for at kjøpet av Jacktel egentlig var et kupp, og at det skal være lagt inn beløp også for de andre forholdene som nevnes. Hvordan kommer du da ut med en så lav aksjekurs at det kan forsvare ikke bare å stå utenfor, men å holde på å shorte selskapet? Uforståelig for meg. Ser du shortet på lavere kurser enn 29 også. Ville heller gått kraftig long igjen om jeg var deg og vil hente tilbake noe av det tapte. Bli med på oppturen med Astrup og resten av flokken ;)",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 713,
+      "has_link": false
+    },
+    {
+      "key": "2d94c910a8f8e191",
+      "author": "Triumph1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/triumph1",
+      "posted_relative": "for 1 t siden",
+      "text": "Hei Finn Hans, Fine utregninger. Det du har glemt er dessverre; -backwardation av kurven -nye innvannende oppkjøp -nye krav mot Mercuria -utvidet leieperiode for eagle -opplisting på hovedlisten -saftige utbytter -multippelprising Jeg hadde sovet dårlig selv",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        15
+      ],
+      "links": [],
+      "char_count": 258,
+      "has_link": false
+    },
+    {
+      "key": "0f5da81d5b88f920",
+      "author": "Asuntomeklarit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/asuntomeklarit",
+      "posted_relative": "for 1 t siden",
+      "text": "· hvor mange skip leier hunter group ? og når utløper leieavtalene ? jeg antar de vil prøve å få til nye avtaler ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 114,
+      "has_link": false
+    },
+    {
+      "key": "f5e14732a0c051a5",
+      "author": "Asuntomeklarit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/asuntomeklarit",
+      "posted_relative": "for 1 t siden",
+      "text": "· puma, EAGLE VICTORIA ? hvor mange flere skip leier de ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 57,
+      "has_link": false
+    },
+    {
+      "key": "fa1aa8650e944c25",
+      "author": "Asuntomeklarit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/asuntomeklarit",
+      "posted_relative": "for 1 t siden",
+      "text": "· er FinnHans short på hunter ?",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 31,
+      "has_link": false
+    },
+    {
+      "key": "98bf74e687a9c03f",
+      "author": "alfur-",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alfur-1",
+      "posted_relative": "for 40 min siden",
+      "text": "Kun velmente råd herfra",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 23,
+      "has_link": false
+    }
+  ]
 }

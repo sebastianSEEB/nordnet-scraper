@@ -1,9 +1,40 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-20T07:24:49.807419+00:00",
+  "scraped_at": "2026-12-20T14:00:29.273439+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "f5a8226186370af6",
+      "author": "ahb1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ahb1",
+      "posted_relative": null,
+      "text": "16. des. Grunnen til at den går ned , er på grunn av at DNB fonden har kjøpt Nvidia som nå er på 120 dollar per kurs Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 136,
+      "has_link": false
+    },
+    {
+      "key": "2dfa8d961cf5f8f4",
+      "author": "Gullfisk_1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gullfisk_1",
+      "posted_relative": null,
+      "text": "16. des. Før jul er DnB aksjen over 320 igjen, tenker jeg.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 58,
+      "has_link": false
+    }
+  ]
 }

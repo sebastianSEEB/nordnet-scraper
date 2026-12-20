@@ -1,9 +1,40 @@
 {
   "slug": "grieg-seafood-gsf-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/grieg-seafood-gsf-xosl",
-  "scraped_at": "2026-12-20T07:23:21.040669+00:00",
+  "scraped_at": "2026-12-20T13:58:54.499608+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "1e1ac2e8bcb24322",
+      "author": "Jadevadeja",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jadevadeja",
+      "posted_relative": null,
+      "text": "16. des. · Eksportprisen for fersk laks gikk opp med 5,46 kroner fra uke 49 til uke 50 i 2026. https://fisk.no/oppdrett/8042-lakseprisen-opp-5-46-kroner-i-veke-50",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        9
+      ],
+      "links": [
+        "https://fisk.no/oppdrett/8042-lakseprisen-opp-5-46-kroner-i-veke-50"
+      ],
+      "char_count": 162,
+      "has_link": true
+    },
+    {
+      "key": "ca667167e670ff26",
+      "author": "Jadevadeja",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jadevadeja",
+      "posted_relative": null,
+      "text": "16. des. De skal jo ha penger til mat de også. Hva er realismen?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 64,
+      "has_link": false
+    }
+  ]
 }

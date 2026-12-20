@@ -1,9 +1,26 @@
 {
   "slug": "b2-impact-b2i-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/b2-impact-b2i-xosl",
-  "scraped_at": "2026-12-20T07:22:26.678940+00:00",
+  "scraped_at": "2026-12-20T13:57:56.922287+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "44f62e75ac502481",
+      "author": "Maggan1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/maggan1",
+      "posted_relative": null,
+      "text": "16. des. Fin pris nå, blir å fylle på",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [],
+      "char_count": 37,
+      "has_link": false
+    }
+  ]
 }

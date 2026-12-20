@@ -1,9 +1,26 @@
 {
   "slug": "salmon-evolution-salme-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/salmon-evolution-salme-xosl",
-  "scraped_at": "2026-12-20T07:27:08.618008+00:00",
+  "scraped_at": "2026-12-20T14:02:54.729989+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "2f4cf8ae56255438",
+      "author": "aframvi",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aframvi",
+      "posted_relative": null,
+      "text": "16. des. En blokade på 2.310 når den er borte så er veien fri. 🚀",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        3
+      ],
+      "links": [],
+      "char_count": 64,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,25 @@
 {
   "slug": "okea-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/okea-xosl",
-  "scraped_at": "2026-12-20T07:23:58.116319+00:00",
+  "scraped_at": "2026-12-20T13:59:33.877503+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "bbe531d70bd6e7d9",
+      "author": "PriiceX",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/priicex",
+      "posted_relative": null,
+      "text": "16. des. Særdeles gunstig dollarkursutvikling mot den norske krona den siste tiden. Gir oss gode ekstrainntekter i norske kroner uten at selskapet merker det i sin økonomi.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7
+      ],
+      "links": [],
+      "char_count": 172,
+      "has_link": false
+    }
+  ]
 }

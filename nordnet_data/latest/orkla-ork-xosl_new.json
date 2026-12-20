@@ -1,9 +1,23 @@
 {
   "slug": "orkla-ork-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/orkla-ork-xosl",
-  "scraped_at": "2026-12-20T07:25:19.463857+00:00",
+  "scraped_at": "2026-12-20T14:01:01.818066+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "3832f35caa4b9801",
+      "author": "Særping",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/srping",
+      "posted_relative": null,
+      "text": "16. des. Synes du det ser smart ut?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 35,
+      "has_link": false
+    }
+  ]
 }
