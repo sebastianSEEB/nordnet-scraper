@@ -1,9 +1,41 @@
 {
   "slug": "himalaya-shipping-hshp-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/himalaya-shipping-hshp-xosl",
-  "scraped_at": "2026-12-20T13:55:59.520800+00:00",
+  "scraped_at": "2026-12-20T18:03:37.002357+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "1fad7f46eb45a17d",
+      "author": "JJ007",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jj007",
+      "posted_relative": null,
+      "text": "16. des. ALLE MED SKJULT PORTEFØLJE OVER OG UT",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        5
+      ],
+      "links": [],
+      "char_count": 46,
+      "has_link": false
+    },
+    {
+      "key": "832d88be206aa321",
+      "author": "Buttersideup",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/buttersideup",
+      "posted_relative": null,
+      "text": "16. des. · Dere har begge helt rett:)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 37,
+      "has_link": false
+    }
+  ]
 }
