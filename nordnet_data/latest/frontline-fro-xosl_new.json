@@ -1,9 +1,51 @@
 {
   "slug": "frontline-fro-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/frontline-fro-xosl",
-  "scraped_at": "2026-12-21T00:57:52.060861+00:00",
+  "scraped_at": "2026-12-21T06:48:58.791568+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "3a8d7dbb95a04ae7",
+      "author": "Fattiglusa5",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fattiglusa5",
+      "posted_relative": "for 35 min siden",
+      "text": "To handelsskip ble truffet av ukjente prosjektiler i Hormuzstredet i natt (natt til mandag 21. desember 2026), og det brøt ut brann om bord i begge fartøyene.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 158,
+      "has_link": false
+    },
+    {
+      "key": "89631a94757a8e89",
+      "author": "Chickentripy",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/chickentripy",
+      "posted_relative": "for 20 min siden",
+      "text": "Noen andre som ikke fikk utbytte selv om dere kjøpte før EX dato?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 65,
+      "has_link": false
+    },
+    {
+      "key": "d421603abd6304ff",
+      "author": "Kannerud",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kannerud",
+      "posted_relative": "for 5 min siden",
+      "text": "· Fro",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 5,
+      "has_link": false
+    }
+  ]
 }

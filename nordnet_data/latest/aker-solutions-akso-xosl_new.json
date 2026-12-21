@@ -1,9 +1,38 @@
 {
   "slug": "aker-solutions-akso-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/aker-solutions-akso-xosl",
-  "scraped_at": "2026-12-21T01:00:13.990650+00:00",
+  "scraped_at": "2026-12-21T06:51:20.507764+00:00",
   "first_run": false,
   "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "89abc92009f45230",
+      "author": "HenrikTJ",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/henriktj",
+      "posted_relative": null,
+      "text": "17. des. Nye kontrakter er en glad-melding ja, men ikke noe som nødvendigvis øker pris på en aksje kortsiktig. Når AKSO  først leverer på disse kontraktene vil begynne å se økning her.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 184,
+      "has_link": false
+    },
+    {
+      "key": "a8742888f4c3cefa",
+      "author": "HenrikTJ",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/henriktj",
+      "posted_relative": "for 1 t siden · Endret",
+      "text": "Ned til 35kr innen 09:30 kjenner jeg AKSO rett",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 46,
+      "has_link": false
+    }
+  ]
 }
