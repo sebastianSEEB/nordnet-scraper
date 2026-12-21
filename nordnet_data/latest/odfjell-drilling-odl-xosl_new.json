@@ -1,9 +1,51 @@
 {
   "slug": "odfjell-drilling-odl-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/odfjell-drilling-odl-xosl",
-  "scraped_at": "2026-12-21T16:28:38.279822+00:00",
+  "scraped_at": "2026-12-21T23:23:42.071448+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "8bda7492544ecd58",
+      "author": "Bjolas82",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bjolas82",
+      "posted_relative": "for 10 t siden",
+      "text": "hvor kan man finne aksjonæroversikt i ODL, utenom selskapets hjemmesider? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 93,
+      "has_link": false
+    },
+    {
+      "key": "1789b39c5af2cf23",
+      "author": "Rentesrente",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rentesrente",
+      "posted_relative": "for 5 t siden",
+      "text": "Takk, nyttig informasjon.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 25,
+      "has_link": false
+    },
+    {
+      "key": "1c9e178049623e41",
+      "author": "Mona-Liisa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mona-liisa",
+      "posted_relative": "for 6 t siden",
+      "text": "· Enig 👍🏻",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 9,
+      "has_link": false
+    }
+  ]
 }

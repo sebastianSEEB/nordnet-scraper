@@ -1,9 +1,25 @@
 {
   "slug": "okea-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/okea-xosl",
-  "scraped_at": "2026-12-21T16:30:19.661248+00:00",
+  "scraped_at": "2026-12-21T23:25:29.509663+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "b90a6db9ed4d7ca8",
+      "author": "Haraldisius",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/haraldisius",
+      "posted_relative": null,
+      "text": "17. des. Når det gjelder utbytte for 2027 så estimerers det inne på nordnet analyse verktøyet en utbetaling på 9,76 kr pr aksje.  Utbetaling/antall aksjer = 9,76 kr Estimeres vesentlig mindre i 2028. Er 9,76 realistisk tenker dere?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7
+      ],
+      "links": [],
+      "char_count": 231,
+      "has_link": false
+    }
+  ]
 }

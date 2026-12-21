@@ -1,9 +1,67 @@
 {
   "slug": "blue-nord-bnor-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/blue-nord-bnor-xosl",
-  "scraped_at": "2026-12-21T16:27:43.415138+00:00",
+  "scraped_at": "2026-12-21T23:22:41.689660+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "e8f4c08d915a959e",
+      "author": "BBBTRH",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bbbtrh",
+      "posted_relative": "for 1 t siden",
+      "text": "Det mest sannsynlige nå er tidlig i februar. Ved Q4 presentasjonen.  Sammen med utbytte, det tilbakeholdte utbyttet fra Q3, ekstraordinært utbytte og kontantoppgjøret.  Blir nesten litt svimmel 🥴",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 195,
+      "has_link": false
+    },
+    {
+      "key": "17ec61117d0f182e",
+      "author": "Asuntomeklarit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/asuntomeklarit",
+      "posted_relative": "for 7 t siden",
+      "text": "· godt nytt år alle sammen, hvorfor var Q3 så svakt ? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 73,
+      "has_link": false
+    },
+    {
+      "key": "78d89012bfc1ae77",
+      "author": "HrBrunner",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hrbrunner",
+      "posted_relative": "for 10 t siden",
+      "text": "Når skjer sammenslåingen med Vår? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [],
+      "char_count": 53,
+      "has_link": false
+    },
+    {
+      "key": "73cbc7f5b543dd3a",
+      "author": "Pasjo",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pasjo",
+      "posted_relative": "for 5 t siden",
+      "text": "Q3 er uten betydning blir konvertert til Vår energi👍",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 52,
+      "has_link": false
+    }
+  ]
 }

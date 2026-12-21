@@ -1,9 +1,41 @@
 {
   "slug": "cmb0tech-nv-cmbto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/cmb0tech-nv-cmbto-xosl",
-  "scraped_at": "2026-12-21T16:27:35.916520+00:00",
+  "scraped_at": "2026-12-21T23:22:32.877218+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "d03243811ec190dd",
+      "author": "Capiche",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/capiche",
+      "posted_relative": "for 4 t siden",
+      "text": "Går så det suser nå. Teknisk ser det ut som vi kan komme opp i 210 ca. Så kommer utbytte i morgen også, ikke feil det heller :)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 127,
+      "has_link": false
+    },
+    {
+      "key": "eee9c39deb406377",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": "for 3 døgn siden",
+      "text": "Der var den pokker meg over 190-tallet (smilefjes). Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        2
+      ],
+      "links": [],
+      "char_count": 71,
+      "has_link": false
+    }
+  ]
 }
