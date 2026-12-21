@@ -1,9 +1,38 @@
 {
   "slug": "elopak-elo-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/elopak-elo-xosl",
-  "scraped_at": "2026-12-21T06:52:13.373257+00:00",
+  "scraped_at": "2026-12-21T16:14:30.917962+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "fc45a629c7ddaed0",
+      "author": "hengslet",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hengslet",
+      "posted_relative": "for 8 t siden",
+      "text": "Pløyd gjennom det meste ved hjelp av KI når det gjelder forventet (mulig ) utvikling i USA .Konklusjon : Solen skinner :) Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 141,
+      "has_link": false
+    },
+    {
+      "key": "b76e030fc8442623",
+      "author": "saksbehandleren",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/saksbehandleren",
+      "posted_relative": "for 7 t siden",
+      "text": "Det blir fint å legge 2026 bak seg.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 35,
+      "has_link": false
+    }
+  ]
 }

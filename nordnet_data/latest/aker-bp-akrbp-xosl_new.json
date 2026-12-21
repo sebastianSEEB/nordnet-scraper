@@ -1,9 +1,53 @@
 {
   "slug": "aker-bp-akrbp-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/aker-bp-akrbp-xosl",
-  "scraped_at": "2026-12-21T06:53:56.761139+00:00",
+  "scraped_at": "2026-12-21T16:16:23.541727+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "3604c5a13e6d4525",
+      "author": "safe_heaven",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/safe_heaven",
+      "posted_relative": "for 6 t siden",
+      "text": "Alt er mulig moa, enten ned til 213 eller opp til 640, om en ser bort ifra alt fundamentalt. Også har en nivåer mellom der hvor det tidligere har møtt litt motstand / støtter.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 175,
+      "has_link": false
+    },
+    {
+      "key": "04faa77c16f88f33",
+      "author": "utbytteinvestor88",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/utbytteinvestor88",
+      "posted_relative": null,
+      "text": "17. des. I dag kan lundin familien selge videre. Spendt på om det blir noe salg eller om de beholder resten",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7
+      ],
+      "links": [],
+      "char_count": 107,
+      "has_link": false
+    },
+    {
+      "key": "ef64397f8d0346d8",
+      "author": "Relax",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/relax",
+      "posted_relative": "for 3 t siden",
+      "text": "· Kom igjen nå med et lite julerally. Nå drar vi 😄",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 50,
+      "has_link": false
+    }
+  ]
 }

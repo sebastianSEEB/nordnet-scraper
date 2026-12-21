@@ -1,9 +1,81 @@
 {
   "slug": "norsk-hydro-nhy-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norsk-hydro-nhy-xosl",
-  "scraped_at": "2026-12-21T06:54:03.937969+00:00",
+  "scraped_at": "2026-12-21T16:16:31.778948+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 5,
+  "posts": [
+    {
+      "key": "ba74b602ddb63b09",
+      "author": "CVS1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cvs1",
+      "posted_relative": "for 3 døgn siden",
+      "text": "For et flott kjøp om dagen. Eneste aksjen jeg finner bra priset i Norge om dagen. Ja takk.  Kjøpt , og lagt i porteføljen Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4,
+        3
+      ],
+      "links": [],
+      "char_count": 141,
+      "has_link": false
+    },
+    {
+      "key": "8e7989c98a439f87",
+      "author": "Cronic",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cronic",
+      "posted_relative": "for 7 t siden",
+      "text": "Hvitsnippen tryler Nhy ut nå og tar tap før nyttår. Får jo 38% på det.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        7
+      ],
+      "links": [],
+      "char_count": 70,
+      "has_link": false
+    },
+    {
+      "key": "92bce3c47708fb3a",
+      "author": "neeskens",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/neeskens",
+      "posted_relative": "for 16 min siden",
+      "text": "Historisk sett skal alu prisen opp. Bør bety NHY opp",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 52,
+      "has_link": false
+    },
+    {
+      "key": "9a4c0feb550b4aff",
+      "author": "OAST",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/oast",
+      "posted_relative": "for 6 t siden",
+      "text": "kjøp og legg i skuffen denne?",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 29,
+      "has_link": false
+    },
+    {
+      "key": "2057d6569e5c7a31",
+      "author": "Raudnord",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/raudnord",
+      "posted_relative": "for 3 t siden",
+      "text": "· Ok",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 4,
+      "has_link": false
+    }
+  ]
 }

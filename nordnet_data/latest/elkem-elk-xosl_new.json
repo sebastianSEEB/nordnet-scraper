@@ -1,9 +1,98 @@
 {
   "slug": "elkem-elk-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/elkem-elk-xosl",
-  "scraped_at": "2026-12-21T06:51:09.596037+00:00",
+  "scraped_at": "2026-12-21T16:13:22.904092+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 6,
+  "posts": [
+    {
+      "key": "d6902c264e38f501",
+      "author": "364",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/364",
+      "posted_relative": null,
+      "text": "17. des. Er en relativt liten post til og sitte som styremedlem, ser ikke ut til at selskapet eier fra tidligere. Har sittet i denne en periode og ser den som god post på lengere sikt.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 184,
+      "has_link": false
+    },
+    {
+      "key": "28891f2ca7f528bf",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": "for 2 t siden",
+      "text": "I FA idag; DNB Carnegies anbefalte portefølje består nå av følgende aksjer: Mowi, B2 Impact, SalMar, Nordic Semiconductor, Elkem, Kongsberg, Kitron, Vår Energi og Paratus.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 171,
+      "has_link": false
+    },
+    {
+      "key": "5f64f898d0fa71fe",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": null,
+      "text": "17. des. Håper på litt mer fart i ELK til vinteren i takt med økende silisiumspriser. Kommer da lett over kurs 37-38 tenker jeg.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [],
+      "char_count": 128,
+      "has_link": false
+    },
+    {
+      "key": "43491c2dbe3a4346",
+      "author": "Jallaprinsen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jallaprinsen",
+      "posted_relative": null,
+      "text": "17. des. Folk har begynt å pynte til jul og dette er en julekule. :)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7
+      ],
+      "links": [],
+      "char_count": 68,
+      "has_link": false
+    },
+    {
+      "key": "e9849379468aa8ff",
+      "author": "Batty",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/batty-2",
+      "posted_relative": null,
+      "text": "17. des. hvor finner man graf over silisumpriser",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 48,
+      "has_link": false
+    },
+    {
+      "key": "cccf72a030cd2012",
+      "author": "Batty",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/batty-2",
+      "posted_relative": null,
+      "text": "17. des. Hva er grunnen til dagens fine oppgang?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 48,
+      "has_link": false
+    }
+  ]
 }

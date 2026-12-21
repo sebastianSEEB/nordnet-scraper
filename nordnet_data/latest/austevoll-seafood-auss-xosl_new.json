@@ -1,9 +1,87 @@
 {
   "slug": "austevoll-seafood-auss-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/austevoll-seafood-auss-xosl",
-  "scraped_at": "2026-12-21T06:51:58.909045+00:00",
+  "scraped_at": "2026-12-21T16:14:15.119879+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 5,
+  "posts": [
+    {
+      "key": "c57bb1f627a5f441",
+      "author": "Renteisten",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/renteisten",
+      "posted_relative": "for 6 t siden",
+      "text": "Da var prisene over 80 kr!! https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks/artikler/laksepris",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        2
+      ],
+      "links": [
+        "https://www.ssb.no/utenriksokonomi/utenrikshandel/statistikk/eksport-av-laks/artikler/laksepris"
+      ],
+      "char_count": 123,
+      "has_link": true
+    },
+    {
+      "key": "293c4104b47da7c6",
+      "author": "CarefulInvest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/carefulinvest",
+      "posted_relative": null,
+      "text": "17. des. Basert på siste kvartalsrapport så er det grunn til å vente at det gode utbyttet opprettholdes. De gjentar følgende setning flere ganger rundt den finansielle strategien og outlook fremover: The Group has consistently maintained, currently maintains, and must continue to uphold a strong level of financial flexibility to enable further organic growth, strategic acquisitions, and support the company’s dividend policy. Jeg finner ikke så mye i tall og rapport som tilsier at utbyttet skal ned. Det måtte i så fall være i forbindelse med et oppkjøp, men det vil i så fall kunne være gunstig for aksjen på andre måter.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 626,
+      "has_link": false
+    },
+    {
+      "key": "7cb161f413947c18",
+      "author": "Renteisten",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/renteisten",
+      "posted_relative": "for 6 t siden",
+      "text": "Hvis dere ikke kan matte, og bare ser på kurs....Utbytte og renters rente slår børsen historisk!!!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 98,
+      "has_link": false
+    },
+    {
+      "key": "b1e67230ba65a275",
+      "author": "m1ster anonym",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/m1ster-anonym",
+      "posted_relative": null,
+      "text": "17. des. Hva er tankene deres rundt neste års utbytte?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 54,
+      "has_link": false
+    },
+    {
+      "key": "bd5386965fa0cffc",
+      "author": "HFalck",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hfalck",
+      "posted_relative": "for 2 t siden",
+      "text": "Vi er snart på 90 igjen litt under der den burde være",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 53,
+      "has_link": false
+    }
+  ]
 }

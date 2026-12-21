@@ -1,9 +1,54 @@
 {
   "slug": "vend-marketplaces-vend-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/vend-marketplaces-vend-xosl",
-  "scraped_at": "2026-12-21T06:50:33.167322+00:00",
+  "scraped_at": "2026-12-21T16:12:42.122682+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "493ff8197e38dadc",
+      "author": "RoKri",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rokri",
+      "posted_relative": "for 1 t siden",
+      "text": "Spennende å se om den klarer å bryte 200 dagers gjennomsnitt. Det vil være et klart positivt signal.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [],
+      "char_count": 100,
+      "has_link": false
+    },
+    {
+      "key": "633e587fe48f2247",
+      "author": "Forsiktig aksjehandler",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/forsiktig-aksjehandler",
+      "posted_relative": "for 6 t siden",
+      "text": "Juhu, ute av Investtechs taperportefølje hva nå er det bidrar eller ikke er støy lenger🌞",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 88,
+      "has_link": false
+    },
+    {
+      "key": "2039780fe0a4b04f",
+      "author": "BudFoxW",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/budfoxw",
+      "posted_relative": "for 43 min siden",
+      "text": "Denne skal mye opp",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 18,
+      "has_link": false
+    }
+  ]
 }

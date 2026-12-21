@@ -1,9 +1,57 @@
 {
   "slug": "kongsberg-automotive-koa-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-automotive-koa-xosl",
-  "scraped_at": "2026-12-21T06:56:16.930151+00:00",
+  "scraped_at": "2026-12-21T16:18:52.310699+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "3b71f82dab1308b2",
+      "author": "OnTarget",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ontarget",
+      "posted_relative": null,
+      "text": "17. des. Blir spennende å se hvordan dette vil slå ut når det blir tilgjengelig for alle: https://nordnetab.com/press_release/nordnet-forst-i-norden-med-a-gjore-autonom-aksjehandel-mulig-via-ai-apner-betatest-for-kunder/",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        5
+      ],
+      "links": [
+        "https://nordnetab.com/press_release/nordnet-forst-i-norden-med-a-gjore-autonom-aksjehandel-mulig-via-ai-apner-betatest-for-kunder/"
+      ],
+      "char_count": 220,
+      "has_link": true
+    },
+    {
+      "key": "8a7c2820a22a35fa",
+      "author": "Furuan",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/furuan",
+      "posted_relative": "for 5 t siden",
+      "text": "Da er det bare 12999 nordnet aksjonærer igjen...",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7,
+        5
+      ],
+      "links": [],
+      "char_count": 48,
+      "has_link": false
+    },
+    {
+      "key": "db45c6b6628faeef",
+      "author": "007.",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/007-2",
+      "posted_relative": "for 55 min siden",
+      "text": "Godjul flokken",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 14,
+      "has_link": false
+    }
+  ]
 }

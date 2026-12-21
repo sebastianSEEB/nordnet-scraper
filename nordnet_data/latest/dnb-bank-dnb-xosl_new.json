@@ -1,9 +1,25 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-21T06:53:49.477332+00:00",
+  "scraped_at": "2026-12-21T16:16:15.413903+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "a4dd8422c715591a",
+      "author": "Tordendahl",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tordendahl",
+      "posted_relative": "for 8 t siden",
+      "text": "Kommentaren er slettet.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 23,
+      "has_link": false
+    }
+  ]
 }

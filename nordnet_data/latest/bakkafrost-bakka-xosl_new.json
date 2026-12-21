@@ -1,9 +1,25 @@
 {
   "slug": "bakkafrost-bakka-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/bakkafrost-bakka-xosl",
-  "scraped_at": "2026-12-21T06:51:28.944739+00:00",
+  "scraped_at": "2026-12-21T16:13:43.445574+00:00",
   "first_run": false,
   "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "4839277cb4d25e5d",
+      "author": "Edvin70",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/edvin70",
+      "posted_relative": null,
+      "text": "17. des. For min del har jeg benyttet anledningen til å senke GAV:-)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 68,
+      "has_link": false
+    }
+  ]
 }

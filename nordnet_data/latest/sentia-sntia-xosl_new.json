@@ -1,9 +1,56 @@
 {
   "slug": "sentia-sntia-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sentia-sntia-xosl",
-  "scraped_at": "2026-12-21T06:54:40.060368+00:00",
+  "scraped_at": "2026-12-21T16:17:10.635854+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "be7e478269744df1",
+      "author": "mohalj",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mohalj",
+      "posted_relative": "for 40 min siden",
+      "text": "https://www.bygg.no/entreprenorer-hent-naeringsliv/sentia-sjefen-om-2027-aret-hvor-vi-for-alvor-beveger-oss-fra-utproving/2983317?utm_medium=Social&utm_source=LinkedIn#Echobox=1797689804-1 Noen med tilgang til denne?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.bygg.no/entreprenorer-hent-naeringsliv/sentia-sjefen-om-2027-aret-hvor-vi-for-alvor-beveger-oss-fra-utproving/2983317?utm_medium=Social&utm_source=LinkedIn#Echobox=1797689804-1"
+      ],
+      "char_count": 216,
+      "has_link": true
+    },
+    {
+      "key": "333621002eb949b5",
+      "author": "Cheapo",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cheapo",
+      "posted_relative": null,
+      "text": "17. des. · SB1 Markets i går (16.12): \"SNTIA: Kunngjort ordreinngang står på imponerende 8,6 mrd. NOK, med tunge bidrag fra fase 2-kontrakter på både NRK og Equinors nye hovedkontor. Vi anslår total Q4-ordreinngang til 10,5 mrd. NOK, noe som vil bringe ordrereserven ved årsskiftet til 25,8 mrd. NOK, opp 43 % (!) YoY. Foreløpig anslår våre estimater en vekst på 8%/5% i 2027/28, noe som er klart for lavt. Vi venter å heve dette vesentlig ved vår neste oppdatering.\"",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7,
+        1
+      ],
+      "links": [],
+      "char_count": 467,
+      "has_link": false
+    },
+    {
+      "key": "2cf432b687cd77ef",
+      "author": "Chargestream",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/chargestream",
+      "posted_relative": null,
+      "text": "17. des. Må komme nye kursmål her snart.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 40,
+      "has_link": false
+    }
+  ]
 }

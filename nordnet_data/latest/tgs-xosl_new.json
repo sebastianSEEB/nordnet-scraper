@@ -1,9 +1,38 @@
 {
   "slug": "tgs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/tgs-xosl",
-  "scraped_at": "2026-12-21T06:52:46.663342+00:00",
+  "scraped_at": "2026-12-21T16:15:07.153946+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "2a49e9b64f4b0230",
+      "author": "Lind2",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lind2",
+      "posted_relative": null,
+      "text": "17. des. · Endret · TGS sikrer seg nye kontrakter og programvare i dag kl. 07:47 ∙ Nyhetsoversikt (AI) TGS har styrket sine operasjonelle kapasiteter og globale rekkevidde gjennom flere nye avtaler. Selskapet sikret seg en viktig kontrakt om marin seismisk datainnsamling i Nord-Europa og en avtale om databehandling i Egypt. I tillegg konsoliderer TGS sin programvareinfrastruktur etter nylige oppkjøp og standardiserer sine marine seismiske aktiviteter på en enkelt plattform for å forbedre effektiviteten. TGS ble tildelt en kontrakt om 4D streamer-seismisk datainnsamling i Nord-Europa for sommeren 2027, med en anslått verdi på 8 til 12 millioner dollar. Selskapet inngikk et partnerskap med Ardiseis og Ganope om å behandle 5.233 kilometer 2D landseismiske data i Egypt, med endelige resultater forventet i 2. kvartal 2027. TGS signerte en treårig kontrakt med Viridien om å standardisere sin marine seismiske programvare og konsolidere eldre systemer fra de oppkjøpte selskapene PGS og Magseis Fairfield.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        8
+      ],
+      "links": [],
+      "char_count": 1011,
+      "has_link": false
+    },
+    {
+      "key": "a704952f4ed532e2",
+      "author": "Spartak",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/spartak",
+      "posted_relative": null,
+      "text": "17. des. Det hjelper ikke, siste 6 månader svinger kursen mellom 120 og 150kr.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 78,
+      "has_link": false
+    }
+  ]
 }

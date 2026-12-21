@@ -1,9 +1,36 @@
 {
   "slug": "pexip-holding-pexip-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/pexip-holding-pexip-xosl",
-  "scraped_at": "2026-12-21T06:52:24.810836+00:00",
+  "scraped_at": "2026-12-21T16:14:43.095332+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "0bce421ac7a64402",
+      "author": "Matuod",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/matuod",
+      "posted_relative": "for 9 t siden",
+      "text": "Og Lund Svindal selger. Hva ser han som andre ikke ser eller hjelper de hverandre.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 82,
+      "has_link": false
+    },
+    {
+      "key": "a8fe5ad4e7cad10f",
+      "author": "mr.mouse",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrmouse",
+      "posted_relative": "for 4 t siden",
+      "text": "Spår at denne ender over +2 prosent i dag😁",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 42,
+      "has_link": false
+    }
+  ]
 }

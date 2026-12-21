@@ -1,9 +1,39 @@
 {
   "slug": "norbit-norbt-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norbit-norbt-xosl",
-  "scraped_at": "2026-12-21T06:51:02.358532+00:00",
+  "scraped_at": "2026-12-21T16:13:14.522252+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "a343e74a78127ab0",
+      "author": "Yamarin64dc",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/yamarin64dc",
+      "posted_relative": null,
+      "text": "15. des. · Endret Gratulerer alle tålmodige Norbit-aksjonærer! Teknisk har vi snudd til opptrend. Dette blir en fin nyttårs-gave!💰💰💰",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        37,
+        4
+      ],
+      "links": [],
+      "char_count": 132,
+      "has_link": false
+    },
+    {
+      "key": "7a7cfc9be2339789",
+      "author": "Startskudd",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/startskudd",
+      "posted_relative": "for 4 t siden",
+      "text": "Gøy å være i pluss for første gang med denne aksjen",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 51,
+      "has_link": false
+    }
+  ]
 }
