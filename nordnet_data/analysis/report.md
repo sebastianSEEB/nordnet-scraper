@@ -1,18 +1,18 @@
 # Forum-sentiment mot avkastning
 
-Generert 2026-12-17 19:58 UTC · 45,830 scorede innlegg · 5,314 aksje-dager · 115 aksjer · 2026-08-27 → 2026-12-16 (80 handelsdager) · marked: OSEBX
+Generert 2026-12-21 22:52 UTC · 47,208 scorede innlegg · 5,463 aksje-dager · 115 aksjer · 2026-08-27 → 2026-12-18 (82 handelsdager) · marked: OSEBX
 
 ## Konklusjon
 
-Sentimentet henger mye tettere sammen med samme dags kurs (0.115) enn neste dags (0.018) – forumet reagerer mest på bevegelser som allerede har skjedd. Neste-dags-sammenhengen (IC 0.020) er ikke statistisk skillbar fra flaks (p = 0.157). Ingen modell slår «gjett 0» på ukjente data ennå – det vanligste utfallet med lite data. Med 80 handelsdager er alt dette foreløpig; ca. 6–12 måneder data trengs før konklusjonene blir solide.
+Sentimentet henger mye tettere sammen med samme dags kurs (0.112) enn neste dags (0.017) – forumet reagerer mest på bevegelser som allerede har skjedd. Neste-dags-sammenhengen (IC 0.018) er ikke statistisk skillbar fra flaks (p = 0.179). Ingen modell slår «gjett 0» på ukjente data ennå – det vanligste utfallet med lite data. Med 82 handelsdager er alt dette foreløpig; ca. 6–12 måneder data trengs før konklusjonene blir solide.
 
 ## 1. Reagerer forumet, eller forutsier det?
 
 | Sammenheng | Korrelasjon (Spearman) | p-verdi | n |
 |---|---|---|---|
-| Sentiment ↔ meravkastning samme dag | 0.115 | 0.000 | 5,310 |
-| Sentiment → meravkastning neste dag | 0.018 | 0.195 | 5,314 |
-| Sentiment → meravkastning neste 5 dager* | 0.007 | 0.593 | 5,080 |
+| Sentiment ↔ meravkastning samme dag | 0.112 | 0.000 | 5,459 |
+| Sentiment → meravkastning neste dag | 0.017 | 0.219 | 5,463 |
+| Sentiment → meravkastning neste 5 dager* | 0.008 | 0.553 | 5,199 |
 
 *5-dagers vinduer overlapper, så p-verdien der er for optimistisk.
 
@@ -20,8 +20,8 @@ Sentimentet henger mye tettere sammen med samme dags kurs (0.115) enn neste dags
 
 ## 2. Tverrsnitts-IC og tilfeldighetstest
 
-Snitt daglig IC: **0.020** (t = 1.57, 80 dager, positiv 57 % av dagene).
-Tilfeldighetstest (2000 stokkinger): p = **0.157**. Stokkede data gir |IC| over 0.028 i 5 % av tilfellene.
+Snitt daglig IC: **0.018** (t = 1.43, 82 dager, positiv 57 % av dagene).
+Tilfeldighetstest (2000 stokkinger): p = **0.179**. Stokkede data gir |IC| over 0.027 i 5 % av tilfellene.
 
 IC over 0,02–0,03 som holder seg over tid regnes som interessant i kvant-verdenen. p under 0,05 betyr at sammenhengen sjelden oppstår av ren flaks.
 
@@ -31,11 +31,11 @@ IC over 0,02–0,03 som holder seg over tid regnes som interessant i kvant-verde
 
 | Modell | MAE | RMSE | R² mot «gjett 0» | Treff på retning | IC | Long–short per dag |
 |---|---|---|---|---|---|---|
-| Gjett 0 (nullmodell) | 1.73 % | 2.98 % | 0.0000 | – | – | – |
-| Gjett snittet | 1.73 % | 2.98 % | -0.0008 | 50.2 % | – | – |
-| Lineær: kun snitt-sentiment | 1.73 % | 2.98 % | -0.0010 | 50.1 % | -0.013 | -0.064 % |
-| Ridge: alle features | 1.74 % | 3.00 % | -0.0135 | 49.1 % | -0.020 | -0.262 % |
-| Gradient boosting (grunne trær) | 1.76 % | 3.02 % | -0.0289 | 49.8 % | 0.002 | -0.082 % |
+| Gjett 0 (nullmodell) | 1.72 % | 2.96 % | 0.0000 | – | – | – |
+| Gjett snittet | 1.72 % | 2.96 % | -0.0008 | 49.8 % | – | – |
+| Lineær: kun snitt-sentiment | 1.72 % | 2.96 % | -0.0011 | 49.7 % | -0.014 | -0.056 % |
+| Ridge: alle features | 1.73 % | 2.98 % | -0.0133 | 49.3 % | -0.018 | -0.254 % |
+| Gradient boosting (grunne trær) | 1.75 % | 3.01 % | -0.0305 | 49.7 % | -0.000 | -0.101 % |
 
 R² over 0 betyr at modellen bommer mindre enn å bare gjette 0 % meravkastning. Med daglige aksjeavkastninger er selv 0,005 bra – de fleste ekte signaler er svake.
 
@@ -45,9 +45,9 @@ R² over 0 betyr at modellen bommer mindre enn å bare gjette 0 % meravkastning.
 
 | Modell | R² på treningsdata | R² ut-av-utvalget |
 |---|---|---|
-| Lineær: kun snitt-sentiment | 0.0001 | -0.0010 |
-| Ridge: alle features | 0.0009 | -0.0135 |
-| Gradient boosting (grunne trær) | 0.0717 | -0.0289 |
+| Lineær: kun snitt-sentiment | 0.0001 | -0.0011 |
+| Ridge: alle features | 0.0008 | -0.0133 |
+| Gradient boosting (grunne trær) | 0.0729 | -0.0305 |
 
 Stort gap = modellen har lært støy i treningsdataene som ikke gjentar seg.
 
