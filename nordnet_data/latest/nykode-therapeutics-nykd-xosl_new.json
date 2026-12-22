@@ -1,98 +1,27 @@
 {
   "slug": "nykode-therapeutics-nykd-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/nykode-therapeutics-nykd-xosl",
-  "scraped_at": "2026-12-22T12:23:02.968455+00:00",
+  "scraped_at": "2026-12-22T14:41:09.582949+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 6,
+  "total_posts_on_page": 10,
+  "new_posts_count": 1,
   "posts": [
     {
-      "key": "953383507617fcfc",
-      "author": "TradesDone",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tradesdone",
+      "key": "c5cc8903c502273f",
+      "author": "DrEvil",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/drevil",
       "posted_relative": "for 1 t siden",
-      "text": "den er ned 24% siste 3 måneder så her trengs det et rykk",
+      "text": "https://www.skatteetaten.no/deling/aksjonarregisteret/",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         1
       ],
-      "links": [],
-      "char_count": 56,
-      "has_link": false
-    },
-    {
-      "key": "dcc61fb3346e6c44",
-      "author": "TAKST 1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/takst-1",
-      "posted_relative": "for 1 t siden",
-      "text": "Stordalen er frimurer og kjenner folket på innsiden.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 52,
-      "has_link": false
-    },
-    {
-      "key": "ab79210658e251a3",
-      "author": "Uggenlaks",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/uggenlaks",
-      "posted_relative": "for 55 min siden",
-      "text": "noen som har en oppdatert aksjonærliste?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 40,
-      "has_link": false
-    },
-    {
-      "key": "1797e4c4e22664b1",
-      "author": "omvo",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/omvo",
-      "posted_relative": "for 23 t siden",
-      "text": "Teknisk bør den sette kursen mot 3,9 nå.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        11,
-        3
+      "links": [
+        "https://www.skatteetaten.no/deling/aksjonarregisteret/"
       ],
-      "links": [],
-      "char_count": 40,
-      "has_link": false
-    },
-    {
-      "key": "5b76c7454e496853",
-      "author": "crazydevill",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/crazydevill",
-      "posted_relative": "for 2 t siden",
-      "text": "Bra oppgang i det siste😊",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2,
-        1
-      ],
-      "links": [],
-      "char_count": 24,
-      "has_link": false
-    },
-    {
-      "key": "ccd2c5eaf4a31867",
-      "author": "TradesDone",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tradesdone",
-      "posted_relative": "for 3 t siden",
-      "text": "Bryter fort igjennom nå.",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 24,
-      "has_link": false
+      "char_count": 54,
+      "has_link": true
     }
   ]
 }
