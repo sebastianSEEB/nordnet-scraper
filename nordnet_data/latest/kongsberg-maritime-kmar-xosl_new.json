@@ -1,42 +1,84 @@
 {
   "slug": "kongsberg-maritime-kmar-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-maritime-kmar-xosl",
-  "scraped_at": "2026-12-22T14:40:09.515355+00:00",
+  "scraped_at": "2026-12-22T19:48:55.310358+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 2,
+  "new_posts_count": 5,
   "posts": [
     {
-      "key": "dfb50ad43e9889f4",
-      "author": "AliceInWonderland",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aliceinwonderland",
-      "posted_relative": "for 51 min siden · Endret",
-      "text": "· https://www.facebook.com/share/v/19PJobRLMd/?mibextid=wwXIfr Julehilsen fra KMARs CEO",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [
-        "https://www.facebook.com/share/v/19PJobRLMd/?mibextid=wwXIfr"
-      ],
-      "char_count": 87,
-      "has_link": true
-    },
-    {
-      "key": "37bb8e0c57e2706b",
-      "author": "Odyssey",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/odyssey",
+      "key": "f5f53c1f08dcf794",
+      "author": "Nerevs",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nerevs",
       "posted_relative": null,
-      "text": "18. des. FOMO... SMA50 kysser FMA200 Vis 1 kommentar til",
+      "text": "18. des. Fint volum og nice close 😍 Triple witching i dag.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        14,
-        5
+        23,
+        1
       ],
       "links": [],
-      "char_count": 56,
+      "char_count": 58,
+      "has_link": false
+    },
+    {
+      "key": "532f6ffb076d933b",
+      "author": "Egiherm",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/egiherm",
+      "posted_relative": null,
+      "text": "18. des. Her er det bare å vente på melding",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        19,
+        3
+      ],
+      "links": [],
+      "char_count": 43,
+      "has_link": false
+    },
+    {
+      "key": "7efca7a2c37debed",
+      "author": "mocro",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mocro",
+      "posted_relative": "for 53 min siden",
+      "text": "Vi alle tror noe alle andre ikke vet",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 36,
+      "has_link": false
+    },
+    {
+      "key": "dd9055d2cf8684a9",
+      "author": "Steinvarp",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/steinvarp",
+      "posted_relative": "for 4 t siden",
+      "text": "Hvem vet noe som ikke andre vet?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 32,
+      "has_link": false
+    },
+    {
+      "key": "07855a16b88f8b27",
+      "author": "Edvin70",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/edvin70",
+      "posted_relative": null,
+      "text": "18. des. Om ikke Q witching!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 28,
       "has_link": false
     }
   ]

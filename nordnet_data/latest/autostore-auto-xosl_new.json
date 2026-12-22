@@ -1,9 +1,23 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-22T14:40:02.347825+00:00",
+  "scraped_at": "2026-12-22T19:48:47.462892+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "68e815067b32b2e1",
+      "author": "talentlos",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/talentlos",
+      "posted_relative": "for 3 t siden",
+      "text": "Slik jeg har forstått, driver Autostore og selger, jeg kaller det Hardware løsninger. Men den store utfordringen etterpå er og sette opp sytemet, altså software løsninger slik at det kommer til å fungere. Og da lurer jeg på noen som vet, hvem setter opp dette.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 260,
+      "has_link": false
+    }
+  ]
 }

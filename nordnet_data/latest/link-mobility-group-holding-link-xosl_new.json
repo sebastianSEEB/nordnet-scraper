@@ -1,9 +1,25 @@
 {
   "slug": "link-mobility-group-holding-link-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/link-mobility-group-holding-link-xosl",
-  "scraped_at": "2026-12-22T14:37:53.125294+00:00",
+  "scraped_at": "2026-12-22T19:46:36.228703+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "41626c75d039062b",
+      "author": "nieto",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nieto",
+      "posted_relative": "for 5 t siden",
+      "text": "Ser av dagens short oversikt at Two Sigma benytter de lave kursene til å redusere shortbeholdningen. Ikke helt ulogisk det.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 123,
+      "has_link": false
+    }
+  ]
 }

@@ -1,109 +1,84 @@
 {
   "slug": "var-energi-var-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/var-energi-var-xosl",
-  "scraped_at": "2026-12-22T14:41:41.301274+00:00",
+  "scraped_at": "2026-12-22T19:50:30.688593+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 7,
+  "total_posts_on_page": 8,
+  "new_posts_count": 5,
   "posts": [
     {
-      "key": "9c67bd66d1e14096",
-      "author": "tesk",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tesk",
-      "posted_relative": "for 13 min siden",
-      "text": "Helt merkelig kursutvikling igjen, gjelder forøvrig alle oljeselskaper. Olja over 93, gassen i 70EUR, burde jo tatt helt av Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [],
-      "char_count": 143,
-      "has_link": false
-    },
-    {
-      "key": "e90e74dabc5958b2",
-      "author": "MagnusFB",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/magnusfb",
-      "posted_relative": "for 1 t siden",
-      "text": "Fire slike i løpet av året summerer til over 13%. Det må en jo kunne si at er ganske bra😊",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 89,
-      "has_link": false
-    },
-    {
-      "key": "1811f0a24f3f419c",
-      "author": "Fastfive20",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fastfive20",
-      "posted_relative": "for 6 min siden",
-      "text": "mønsteret viser seg: selg før amerika våkner, kjøp igjen en liten stund etter dumpet😅",
+      "key": "63aaf7356bd68844",
+      "author": "nopetter",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nopetter",
+      "posted_relative": "for 2 t siden · Endret",
+      "text": "Vår Energi eier 30% i  Skavl og Snøfonn Aibel tildelt Skavl- og Snøfonn-kontrakt av Equinor Leverandøren skal prosjektere ombyggingen som gjør at Johan Castberg kan ta imot olje og gass fra to funn i Barentshavet. Funnene Skavl og Snøfonn planlegges bygget ut som en havbunnsutbygging (tie-back) knyttet opp mot produksjonsskipet på Johan Castberg. Equinor tildelte forprosjekteringskontrakten (FEED) for ombyggingen på Johan Castberg til Aibel, med planlagt investeringsbeslutning for prosjektet i andre kvartal 2027. https://energiwatch.no/nyheter/olje_gass/article19949900.ece",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
-      "links": [],
-      "char_count": 85,
-      "has_link": false
+      "links": [
+        "https://energiwatch.no/nyheter/olje_gass/article19949900.ece"
+      ],
+      "char_count": 579,
+      "has_link": true
     },
     {
-      "key": "954fb55a6ef28113",
-      "author": "Wangerang",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/wangerang",
-      "posted_relative": "for 1 t siden",
-      "text": "Blir gøy hvis shorten på 1.7mrd dekkes inn 🤓 Vis 1 kommentar til",
+      "key": "728f0dd6c2f8ec7b",
+      "author": "DezHK",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dezhk",
+      "posted_relative": "for 4 t siden",
+      "text": "Kun desember og reservene har ikke vært så lave siden 90 tallet…",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        3,
-        2
+        5,
+        1
       ],
       "links": [],
       "char_count": 64,
       "has_link": false
     },
     {
-      "key": "0fc113928057857d",
-      "author": "Biskop",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/biskop",
-      "posted_relative": "for 2 t siden",
-      "text": "Er det varslet om hvor stort utbytte blir for neste kvartal",
+      "key": "a601e291516a6ec4",
+      "author": "Salmo Salar",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/salmo-salar",
+      "posted_relative": "for 6 t siden",
+      "text": "De som tør å sitte short over jul og nyttår er harde i hodet.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        8
+        6
       ],
       "links": [],
-      "char_count": 59,
+      "char_count": 61,
       "has_link": false
     },
     {
-      "key": "52f13bb19d60aa62",
-      "author": "Kjernekar",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kjernekar",
-      "posted_relative": "for 4 min siden",
-      "text": "….. eller falt på hodet ved fødsel.",
+      "key": "1765b09f64e8a6db",
+      "author": "Wangerang",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/wangerang",
+      "posted_relative": "for 6 t siden",
+      "text": "Blir gøy hvis shorten på 1.7mrd dekkes inn 🤓",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        1
+      ],
+      "links": [],
+      "char_count": 44,
+      "has_link": false
+    },
+    {
+      "key": "08f1aa6ba06e582a",
+      "author": "Mortey",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mortey",
+      "posted_relative": "for 4 t siden",
+      "text": "· tilbake på sporet :)",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 35,
-      "has_link": false
-    },
-    {
-      "key": "a6dd54591fd61709",
-      "author": "Kjernekar",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kjernekar",
-      "posted_relative": "for 5 min siden",
-      "text": "Bare vent til olja bikke 95 igjen!",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 34,
+      "char_count": 22,
       "has_link": false
     }
   ]
