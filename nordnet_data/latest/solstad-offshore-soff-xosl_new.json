@@ -1,9 +1,42 @@
 {
   "slug": "solstad-offshore-soff-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/solstad-offshore-soff-xosl",
-  "scraped_at": "2026-12-22T04:47:34.545888+00:00",
+  "scraped_at": "2026-12-22T12:19:03.851827+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "fd6180934fe24156",
+      "author": "Metallian",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/metallian",
+      "posted_relative": "for 1 t siden",
+      "text": "SOFF refinansierer og har finansene på plass til Maximus-kjøpet: https://osvnyheter.no/offshore-nyheter-2026-uke-52",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [
+        "https://osvnyheter.no/offshore-nyheter-2026-uke-52"
+      ],
+      "char_count": 115,
+      "has_link": true
+    },
+    {
+      "key": "880ac77a24a9d1df",
+      "author": "hd28vs",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hd28vs",
+      "posted_relative": "for 4 t siden",
+      "text": "Det kom et lite tilbakeslag i forrige uke. Men nå er vi i fint driv. 76kr nå og 80 i  sikte!!  God Jul",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 102,
+      "has_link": false
+    }
+  ]
 }

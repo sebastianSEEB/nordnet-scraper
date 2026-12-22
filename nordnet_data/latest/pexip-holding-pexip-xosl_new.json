@@ -1,9 +1,25 @@
 {
   "slug": "pexip-holding-pexip-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/pexip-holding-pexip-xosl",
-  "scraped_at": "2026-12-22T04:50:01.805529+00:00",
+  "scraped_at": "2026-12-22T12:21:41.282098+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "bc9eeb98441fa091",
+      "author": "mr.mouse",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrmouse",
+      "posted_relative": null,
+      "text": "18. des. Tar dette som et julesalg🎅🏼",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 36,
+      "has_link": false
+    }
+  ]
 }

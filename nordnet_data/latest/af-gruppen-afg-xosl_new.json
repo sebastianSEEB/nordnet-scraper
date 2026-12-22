@@ -1,9 +1,53 @@
 {
   "slug": "af-gruppen-afg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/af-gruppen-afg-xosl",
-  "scraped_at": "2026-12-22T04:52:03.525026+00:00",
+  "scraped_at": "2026-12-22T12:23:51.781458+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "bc92399da827c0e5",
+      "author": "MinaBM",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/minabm",
+      "posted_relative": "for 51 min siden",
+      "text": "book/bill på 0,57 var ikke spesielt imponerende i Q3. Ordreinngangen falt 34 %. Ser man bort fra den enorme skipstunnelen, var ordrereserven 10 % mindre enn samme tid i fjor, vel.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 179,
+      "has_link": false
+    },
+    {
+      "key": "61cdecf13cd2561c",
+      "author": "Varpen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/varpen",
+      "posted_relative": "for 1 t siden",
+      "text": "Hvorfor går den så bra om dagen? Ser jo temmelig mørkt ut med prosjekter framover ? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 103,
+      "has_link": false
+    },
+    {
+      "key": "84f9d2fc0b3bc693",
+      "author": "Willern",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/willern",
+      "posted_relative": "for 1 t siden",
+      "text": "Er så King denne aksjen",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 23,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,100 @@
 {
   "slug": "prosafe-prs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/prosafe-prs-xosl",
-  "scraped_at": "2026-12-22T04:53:48.852810+00:00",
+  "scraped_at": "2026-12-22T12:25:41.398450+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 6,
+  "posts": [
+    {
+      "key": "e635f3bee241f7da",
+      "author": "Sting65",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sting65",
+      "posted_relative": "for 2 t siden",
+      "text": "Nå ser det bra ut teknisk. Den nedadgående trenden er brutt etter en høyere bunn. Da e eg med igjen. etter å ha vært ute i 4 måneder.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        23,
+        7
+      ],
+      "links": [],
+      "char_count": 133,
+      "has_link": false
+    },
+    {
+      "key": "ca6decca5b4dc9b4",
+      "author": "VonAnd123",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vonand123",
+      "posted_relative": "for 35 min siden",
+      "text": "· Er det mulighet for en Solstad-historie her? Solstad er imidlertid et sunt og godt ledet selskap. Vet ikke om Prosafe er det samme?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 133,
+      "has_link": false
+    },
+    {
+      "key": "8c42e7b4f88dd0ba",
+      "author": "KFKF",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kfkf",
+      "posted_relative": "for 3 t siden",
+      "text": "Robothandel vil ha den nedover. De mener tydeligvis at det er rette rettningen! Hmmmm",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        3
+      ],
+      "links": [],
+      "char_count": 85,
+      "has_link": false
+    },
+    {
+      "key": "2863713b6b73f8ad",
+      "author": "EmilMathias",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/emilmathias",
+      "posted_relative": "for 12 min siden",
+      "text": "Blir bare lykke fremover, ha en strålende dag gutter 😊",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 54,
+      "has_link": false
+    },
+    {
+      "key": "23ef8ea18dc99c6f",
+      "author": "Isklump",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/isklump",
+      "posted_relative": "for 2 t siden",
+      "text": "Om de klarer det tror jeg det bare blir midlertidig.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 52,
+      "has_link": false
+    },
+    {
+      "key": "e2bfec690fd88fa0",
+      "author": "høiby",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hiby",
+      "posted_relative": "for 4 min siden",
+      "text": "Er det nyhet om kontrakt som kommer snart?🤔",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 43,
+      "has_link": false
+    }
+  ]
 }

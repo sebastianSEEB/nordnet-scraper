@@ -1,9 +1,85 @@
 {
   "slug": "dof-group-dofg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dof-group-dofg-xosl",
-  "scraped_at": "2026-12-22T04:48:30.045433+00:00",
+  "scraped_at": "2026-12-22T12:20:04.148316+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 5,
+  "posts": [
+    {
+      "key": "129ef36da02760c0",
+      "author": "neeskens",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/neeskens",
+      "posted_relative": "for 5 t siden",
+      "text": "Vi solgte oss ut av bw lpg alt for tidlig rundt kr 148. Gjør ikke samme tabben igjen. Stoler på regnestykket.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        9
+      ],
+      "links": [],
+      "char_count": 109,
+      "has_link": false
+    },
+    {
+      "key": "3d75bd94275f9cc0",
+      "author": "neeskens",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/neeskens",
+      "posted_relative": "for 3 t siden",
+      "text": "Ekstremt rimelig på yield og p/e og backlog. Men hvordan kursen utvikler seg er aldri lett å si.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 96,
+      "has_link": false
+    },
+    {
+      "key": "a3c29e3b289a9b02",
+      "author": "Vinzen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vinzen",
+      "posted_relative": "for 2 t siden",
+      "text": "Med den info du kreve vil det koste deg 165,- når det komme ut 😊",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 64,
+      "has_link": false
+    },
+    {
+      "key": "b9a91b748fb3e678",
+      "author": "neeskens",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/neeskens",
+      "posted_relative": "for 3 t siden",
+      "text": "Petrobas skal ut med mye oppdrag. Da vet vi hvor det kommer 👍",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        8,
+        4
+      ],
+      "links": [],
+      "char_count": 61,
+      "has_link": false
+    },
+    {
+      "key": "3b3a97c4ce04b885",
+      "author": "Wangerang",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/wangerang",
+      "posted_relative": "for 4 t siden",
+      "text": "· 150!!!!!!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        17,
+        2
+      ],
+      "links": [],
+      "char_count": 11,
+      "has_link": false
+    }
+  ]
 }

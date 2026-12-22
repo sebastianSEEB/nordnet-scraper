@@ -1,9 +1,65 @@
 {
   "slug": "napatech-napa-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/napatech-napa-xosl",
-  "scraped_at": "2026-12-22T04:49:18.275521+00:00",
+  "scraped_at": "2026-12-22T12:20:55.200856+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "0f536a5734a83f51",
+      "author": "Polarstjernen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/polarstjernen",
+      "posted_relative": null,
+      "text": "18. des. Det skrives i Napatråden hos Finansavisen at «Silicom er oppe næsten 15% på Nasdaq i går aftes. Tegner lovende».  Kan vel både være lovende og ikke-lovende. Bra at markedet beveger seg i den retningen (les etterspørsel), men viser vel også at konkurransen er stor.  Silicom er vel å betrakte som en konkurrent til Napatech, og noen spekulerer til og med i at Silicom har inngått avtale med D-Matrix, blant annet fordi Store amerikanske skyleverandører (Tier-1 hyperscalers) krever «Dual Sourcing»: en leverandør nummer to (Silicom) for å unngå flaskehalser i forsyningskjeden.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 585,
+      "has_link": false
+    },
+    {
+      "key": "8df067b438d8ec7e",
+      "author": "LilleAleks",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lillealeks",
+      "posted_relative": null,
+      "text": "18. des. · Endret Folk snakker så mye om ordre og ditt og datt? Er dt bekreftet at det kommer ordre? Eller er dt speskulasjon? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [],
+      "char_count": 146,
+      "has_link": false
+    },
+    {
+      "key": "a6685d549a425f12",
+      "author": "vistien",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vistien",
+      "posted_relative": "for 4 t siden",
+      "text": "Hvis du isolert sett ser på året i sin helhet, hvordan tolker du det da?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 72,
+      "has_link": false
+    },
+    {
+      "key": "da08455ea3ac7987",
+      "author": "Runemann08",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/runemann08",
+      "posted_relative": "for 2 t siden",
+      "text": "Året er ikke omme enda, jeg håper noe skjer",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 43,
+      "has_link": false
+    }
+  ]
 }

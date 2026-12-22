@@ -1,9 +1,70 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-22T04:51:26.173928+00:00",
+  "scraped_at": "2026-12-22T12:23:11.547810+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "3e0803deb03b2e90",
+      "author": "MajorN",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/majorn",
+      "posted_relative": null,
+      "text": "18. des. https://e24.no/boers-og-finans/i/3B6pQd/oeyelege-laster-opp-i-dnb",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [
+        "https://e24.no/boers-og-finans/i/3B6pQd/oeyelege-laster-opp-i-dnb"
+      ],
+      "char_count": 74,
+      "has_link": true
+    },
+    {
+      "key": "68a03e0a63cec9c1",
+      "author": "MagnusFB",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/magnusfb",
+      "posted_relative": "for 16 min siden",
+      "text": "Du får redusert formuesverdien med 20%, dvs du sparer ca 200 kr i formuesskatt pr 100.000 kr, litt avhengig av hvor mye formue du har.  Du risikerer fort at aksjekursen endrer seg mer enn det, men det kan jo slå begge veier.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 224,
+      "has_link": false
+    },
+    {
+      "key": "2937ac622ea2643d",
+      "author": "Lavpanne",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lavpanne",
+      "posted_relative": "for 48 min siden",
+      "text": "Hvor fornuftig ift formueskatt er det å kjøpe dnb for nesten hele kontantbeholdningen nå og avhende dette delvis eller helt primo januar",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 136,
+      "has_link": false
+    },
+    {
+      "key": "c6feed8fda1f8711",
+      "author": "aksjebavian",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aksjebavian",
+      "posted_relative": null,
+      "text": "18. des. Ja da forsetter vi vår reise opp over!  jeg har eid DNB i mange mange år, og den stopper aldri å gi. En bunnsolid pengemaskin.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        22
+      ],
+      "links": [],
+      "char_count": 135,
+      "has_link": false
+    }
+  ]
 }

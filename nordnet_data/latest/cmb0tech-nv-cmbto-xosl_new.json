@@ -1,9 +1,82 @@
 {
   "slug": "cmb0tech-nv-cmbto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/cmb0tech-nv-cmbto-xosl",
-  "scraped_at": "2026-12-22T04:47:49.256461+00:00",
+  "scraped_at": "2026-12-22T12:19:19.461765+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 5,
+  "posts": [
+    {
+      "key": "a38b299ff9a6877b",
+      "author": "Svantesvoken",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/svantesvoken",
+      "posted_relative": "for 4 t siden · Endret",
+      "text": "Litt blandede følelser å trimme på limit når pilene peker rett opp, men sånn er det når man skal forvalte etter regler og ikke følelser. Jeg får heller tenke at det aldri er feil å sikre gevinst 💪🏼",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 197,
+      "has_link": false
+    },
+    {
+      "key": "575d75fc83df3d2e",
+      "author": "Eieren",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/eieren",
+      "posted_relative": "for 1 t siden",
+      "text": "Helt enig! Jeg har hatt den på selg 200kr siden forrige gang kursen var der. Men herlig å sikre gevinsten",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 105,
+      "has_link": false
+    },
+    {
+      "key": "04a236a0aa2a89a2",
+      "author": "kariusogbaktus",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kariusogbaktus",
+      "posted_relative": "for 4 t siden",
+      "text": "Er det ulike datoer for utbytte som blir utbetalt?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        9
+      ],
+      "links": [],
+      "char_count": 50,
+      "has_link": false
+    },
+    {
+      "key": "85716061d57e9172",
+      "author": "Optimus prime 7",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/optimus-prime-7",
+      "posted_relative": "for 4 t siden",
+      "text": "Blir det Jul i år og 😁",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 22,
+      "has_link": false
+    },
+    {
+      "key": "41f2a57455387c2b",
+      "author": "vetikke4",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vetikke4",
+      "posted_relative": "for 41 min siden",
+      "text": "Hvorfor får man 2?",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 18,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,38 @@
 {
   "slug": "hoegh-autoliners-hauto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hoegh-autoliners-hauto-xosl",
-  "scraped_at": "2026-12-22T04:47:19.793962+00:00",
+  "scraped_at": "2026-12-22T12:18:48.175914+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "942365bdf9d51d15",
+      "author": "Miga-invest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/miga-invest",
+      "posted_relative": "for 1 t siden",
+      "text": "Og dagen oppsummert: Sluttkurs NOK 165.40 er 1.36% over den gjennomsnittlige sluttkursen basert på de siste 10 handelsdager på NOK 163.18. Handelsvolumet på 173.2k aksjer er 51.39% under det gjennomsnittlig volumet basert på de siste 10 handelsdager på 356.4k aksjer Basert på siste sluttkurs 21/12/2026",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 303,
+      "has_link": false
+    },
+    {
+      "key": "6b2040b997b56906",
+      "author": "Donrup",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/donrup",
+      "posted_relative": null,
+      "text": "18. des. · Nei. Canada derimot har tillatt import av kinesiske biler.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 69,
+      "has_link": false
+    }
+  ]
 }

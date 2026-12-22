@@ -1,9 +1,41 @@
 {
   "slug": "klaveness-combination-carriers-kcc-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/klaveness-combination-carriers-kcc-xosl",
-  "scraped_at": "2026-12-22T04:47:00.942581+00:00",
+  "scraped_at": "2026-12-22T12:18:28.190684+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "e9820fbc15ad064f",
+      "author": "Linjemannen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/linjemannen",
+      "posted_relative": null,
+      "text": "18. des. Synes da den beveger seg nordover på en stillferdig og tilforlatelig måte?  😊",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [],
+      "char_count": 86,
+      "has_link": false
+    },
+    {
+      "key": "285dd3f37e6e4733",
+      "author": "Jallaprinsen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jallaprinsen",
+      "posted_relative": null,
+      "text": "18. des. Nå ser vi oss ikke tilbake!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 36,
+      "has_link": false
+    }
+  ]
 }
