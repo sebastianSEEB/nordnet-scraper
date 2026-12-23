@@ -1,130 +1,86 @@
 {
   "slug": "hunter-group-hunt-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/hunter-group-hunt-xoas",
-  "scraped_at": "2026-12-22T19:49:52.994471+00:00",
+  "scraped_at": "2026-12-23T00:07:01.970627+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 8,
+  "total_posts_on_page": 9,
+  "new_posts_count": 5,
   "posts": [
     {
-      "key": "c2684a5eb0e79fad",
+      "key": "80b56267d232e4d0",
       "author": "ks1977",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
+      "posted_relative": "for 3 t siden",
+      "text": "Iran fortsetter eskaleringen (riktignok mot LPG denne gang) https://www.tradewindsnews.com/tankers/iran-targets-ship-to-ship-as-attack-tempo-increases/2-1-2092877",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [
+        "https://www.tradewindsnews.com/tankers/iran-targets-ship-to-ship-as-attack-tempo-increases/2-1-2092877"
+      ],
+      "char_count": 162,
+      "has_link": true
+    },
+    {
+      "key": "be2e1181c4506e24",
+      "author": "alfur-",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alfur-1",
+      "posted_relative": "for 1 t siden · Endret",
+      "text": "Skal man regne forenklet på verdien til boligriggen Haven med ansatte, som var det Hunter fikk ved kjøpet av Jacktel (ved dollarkurs 10 NOK), så tar man EV = Cash for oppkjøpet + gjelda som ble med = ca kr 2.170 mill. Ser man på om denne prisen er høy eller lav så deler man EV på EBITDA. For 2027 er EBITDA guidet å skulle bli kr 420 millioner (fast kontrakt med AkerBP og ca $190 k/døgn i leie). EV/EBITDA = 2170 / 420 = 5,2 Multippelen for sammenlignbare selskaper ligger kanskje i området 5-8 så Jacktel ble solgt helt i den lave enden. Haven er en boligrigg som ble produsert i 2011 og som gjennomgikk omfattende oppgraderinger i 2017, og hadde sist SPS i 2024. Altså helt grei. Omregnet i aksjeverdi ble altså EV for Jacktel ca 16 kr per aksje: Kr 2.170 mill / 135 mill aksjer. Dette var hva HG betalte for å kjøpe. Så kan man se på hva man fikk. Det er mye som tilsier at lån- og rentebetingelsene vil kunne bedre seg ganske raskt etter å ha kommet over til Hunter. Jacktel har selv meldt at det kunne tenkes dette ville skje allerede når man kommer lavere enn kr 500 mill i lån. I så fall bør det kunne forsvare en høyere multippel enn 5,2. Man må også se på hva EBITDA vil bli etter 2027. Det snakkes om at markedet er i konsolidering og står foran en reprising med vekst i ratene. Haven har tidligere vært utleid for rundt $300 k/døgn og $350 k/døgn mot andre motparter enn AkerBP. Det er således ikke utenkelig at man kommer seg dit igjen. Om man konservativt øker raten med ca 30% for ny kontrakt i 2028, så vil EBITDA øke fra 420 m til 550. La oss se hva dette gjør med aksjekursen for Hunter sin del: Aller først kan vi ta å si at riktig multippel etter nye lånebetingelser er 5,5x og ikke 5,17. Og i tillegg kan vi si at det er fair å prise Haven nærmere i midten av rangen for sammenlignbare selskaper, så vi løfter multippelen konservativt til 6,0x. EV blir da: EBITDA (420) x 6,0 = kr 2.520 mill = 18,7 kr/aksje. Man har dermed allerede fått en gevinst på 2,6 kr fra kjøpstidspunktet. Så kan man regne på hva EV bør være når man nærmer seg 2028 ved 30% økt rate: EBITDA (550) x 6,0 = kr 3.300 mill = 24,5 kr/aksje. Da begynner man å nærme seg en 8 kr og 50 øre i gevinst per HG-aksje. I tillegg til dette har man bonusen som er skatterabatten man var så heldig å få med på 5kr og 40 øre. Her kan man altså leke seg både med høyere multippel og høyere vekst i raten (opp mot gamle høyder på 300-350?) som gjør at Hunter allerede nå bør nærme seg kr 35+ Videre er det varslet flere byggeklosser som kan pynte ytterligere på EBITDA ved synergieffekter fra f.eks. den andre Jack Up riggen som finnes hos Macro Offshore. TD3C og FFA er kanskje på vei mot stratosfæren igjen nå, men det drar ikke like voldsomt i kursen lenger nå som denne delen av butikken snart nærmer seg å være et tilbakelagt kapittel og cashen er sopt inn.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [],
+      "char_count": 2840,
+      "has_link": false
+    },
+    {
+      "key": "1543b70472a1f471",
+      "author": "aksjeinvestor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aksjeinvestor",
+      "posted_relative": "for 3 t siden",
+      "text": "Hva blir neste steg,for HunterGroup? Macro offshore,med deres crossway eagle? Såvidt jeg har fått med meg,vant de en 10-års kontrakt med siemens i 2025. Om de går for det selskapet,har de jo inntekter i overskuelig fremtid,kan drifte de to jack-up'ene enklere. \"Stein på stein\" Og kan operere i både olje,og vindkraftsegmentet. Samt at det ikke er for mange jackups innen floatelsegmentet. Macro,ee jo ikke listet meg bekjent,ellers hadde jeg nok sjanset på å få tak på noen. Som jeg gjorde i jack. Bare mine spekulasjoner,men hva synes dere andre?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        5
+      ],
+      "links": [],
+      "char_count": 548,
+      "has_link": false
+    },
+    {
+      "key": "1db94422679d52ae",
+      "author": "Triumph1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/triumph1",
       "posted_relative": "for 32 min siden",
-      "text": "Dersom alt går veien så kan Hunt bli en fin investering for 2027, men du får ingen repeat av årets sinnsyke oppgang.  Hunter 2024-2026 var et gearet bet på TD3C som gikk i taket som følge av krigen, hvor de leide inn to skip på fast rate og ut på spot.  Dersom alt går feil vei så blir det rødt selv ved årets slutt neste år.",
+      "text": "Fantastisk!! Her synliggjøres potensialet av fremtidige Hunter og verdsettelse allerede i dag Jeg er fullastet og har evighetsperspektiv her. En heldig shorter fikk dekket seg inn i går. Dette kan være perrong gjengens siste mulighet.  Tørr du vente?",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 325,
+      "char_count": 250,
       "has_link": false
     },
     {
-      "key": "f7500052cd8d0c20",
-      "author": "ks1977",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
-      "posted_relative": "for 28 min siden",
-      "text": "Siste ukene? Når var det du ble aksjonær sa du? :)  Kjekt med knallgrønt i dag, det er dere vel unt. Panikksalget i går var bare komplett idioti (gitt at salget skyldes meldingen om insentivaksjene)",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 198,
-      "has_link": false
-    },
-    {
-      "key": "34b51022a0e26b4b",
-      "author": "M-R",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/m-r",
+      "key": "3f934d72b1cfbbea",
+      "author": "phor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/phor",
       "posted_relative": "for 3 t siden",
-      "text": "· liker å høre tankene dine om det kommende året. Fellow-investorer, jeg ville Hvordan er utsiktene, og kan den oppadgående trenden fortsette med samme intensitet?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        5
-      ],
-      "links": [],
-      "char_count": 163,
-      "has_link": false
-    },
-    {
-      "key": "2438f23f09ee955f",
-      "author": "Marbella1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/marbella1",
-      "posted_relative": "for 2 t siden",
-      "text": "De som har solgt og shortet de siste ukene ligger meget lavt i terrenget nå i motsetning til oss andre oppegående som har øket siste ukene.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4,
-        5
-      ],
-      "links": [],
-      "char_count": 139,
-      "has_link": false
-    },
-    {
-      "key": "d5866b02bbf4bad3",
-      "author": "Triumph1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/triumph1",
-      "posted_relative": "for 2 t siden",
-      "text": "TD3C pushing post index with Q1 up 10% Nå gjelder det å laste mens det fremdeles er kjøpsmulighet",
-      "reply_count": null,
+      "text": "Ikke usannsynelig at Hunter tar dem inn i varmen, det er en bra match. Tror derimot at Dolphin Drillings er neste byggekloss.",
+      "reply_count": 3,
       "is_reply": false,
       "engagement_numbers": [
         1
       ],
       "links": [],
-      "char_count": 97,
-      "has_link": false
-    },
-    {
-      "key": "6060a81a49c5d705",
-      "author": "Marbella1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/marbella1",
-      "posted_relative": "for 4 t siden",
-      "text": "· Hunter har vist meget stor underliggende styrke i dag også.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        9
-      ],
-      "links": [],
-      "char_count": 61,
-      "has_link": false
-    },
-    {
-      "key": "eae4ac5e38a31c35",
-      "author": "Idk143",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/idk143",
-      "posted_relative": "for 4 t siden",
-      "text": "31 imrg.  Er det jeg gjetter i alle fall",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        14
-      ],
-      "links": [],
-      "char_count": 40,
-      "has_link": false
-    },
-    {
-      "key": "4c1d78b1c5e95a24",
-      "author": "Triumph1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/triumph1",
-      "posted_relative": "for 4 t siden",
-      "text": "· Houston, vi har lette 🚀",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        17,
-        4
-      ],
-      "links": [],
-      "char_count": 25,
+      "char_count": 125,
       "has_link": false
     }
   ]
