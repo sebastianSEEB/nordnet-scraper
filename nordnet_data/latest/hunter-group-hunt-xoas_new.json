@@ -1,129 +1,22 @@
 {
   "slug": "hunter-group-hunt-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/hunter-group-hunt-xoas",
-  "scraped_at": "2026-12-23T14:24:08.795396+00:00",
+  "scraped_at": "2026-12-23T14:34:43.931478+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 8,
+  "new_posts_count": 1,
   "posts": [
     {
-      "key": "90f5f2cf348f8233",
-      "author": "ØienEriksen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ieneriksen",
-      "posted_relative": "for 1 t siden",
-      "text": "Mitt oppdaterte Hunt-estimat: 🟡 Bear Case: 24,54 kr (23,04 kr ex-utbytte) 🟢 Base Case: 30,81 kr (32,81 kr inkl. M&A-premie | 29,31–31,31 kr ex-utbytte) 🟢🟢 Bull Case: 42,14 kr (45,64 kr inkl. M&A-premie | 40,64–44,14 kr ex-utbytte) 🚀 «Bull+» Case: 45,59 kr (49,09 kr inkl. M&A-premie | 44,09–47,59 kr ex-utbytte) Forutsetninger bak tallene (v2.0-modell) — Aksjer og valuta: 136,93 mill. aksjer (inkl. 2,1 mill. LTI-opsjoner) og USD/NOK 10,00 — Tank 2027 (727k TD3C): Oppdatert til siste spotnotering på 727k USD/dag (P. Lindström). Det regnes ikke med 2027-inntjening på Puma, kun på Eagle Victoria (60 dager i Bear, 90 dager i Base og 107 dager i Bull). Superestimatet «Bull+» forutsetter at Mercuria ikke klarer å overholde kontrakten, og dermed er skyldig rater for Puma ut Q1(+/-). — Mercuria (110 MUSD krav): 70 % rabatt (Bear), 35 % rabatt (Base), 15 % rabatt (Bull). — Jacktel: 42 MUSD EBITDA i Bear/Base og 57 MUSD annualisert EBITDA fra 2028-opsjonsratene i Bull/Bull+ (støttet av 92 % FCFF/EBITDA-konvertering). Slik slår scenariene ut — Bear (24,54 kr): 70 % Mercuria-rabatt, 0d Puma, 60d Eagle Victoria, Jacktel 5,0x (42 MUSD), 0 kr M&A-premie. — Base (30,81 kr / 32,81 kr): 35 % Mercuria-rabatt, 0d Puma, 90d Eagle Victoria, Jacktel 6,0x (42 MUSD) + evt. +2,00 kr M&A-/plattformpremie. — Bull (42,14 kr / 45,64 kr): 15 % Mercuria-rabatt, 0d Puma, 107d Eagle Victoria, Jacktel 6,5x på 57 MUSD + evt. +3,50 kr M&A-premie. — Bull+ (45,59 kr / 49,09 kr): Alt i Bull + medhold i Puma-tvisten med rater ut Q1 2027 (+3,46 kr/aksje etter skatt). Konklusjon: Selv uten januardager på Puma, full LTI-utvanning og 35 % kutt på Mercuria ligger Base Case over dagens kurs – med Puma-tvisten, 2028-ratehoppet på Haven og krigskassen på hovedlisten som gratis opsjoner på oppsiden. Note: Beløpet for M&A-/plattformpremie (+2,00–3,50 kr, tilsvarende ca. 270–480 MNOK) er mitt eget anslag på fremtidig verdiskaping fra kontantkassen. Selve prinsippet bygger på klassisk «private/public» multippelarbitrasje i oppkjøpsdrevne selskaper (jf. REQ Capital – A private strategy for public markets, s. 1). Forbehold om feil og avrundinger. Kom gjerne med innspill! https://req.no/wp-content/uploads/2021/09/REQ-Global-Compounders-a-private-strategy-for-public-markets.pdf https://x.com/plmlindstroem/status/2135409432498426303?s=46 https://huntergroup.no/app/uploads/hunter-group-asa-acquisition-of-jacktel.pdf",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        15,
-        6
-      ],
-      "links": [
-        "https://huntergroup.no/app/uploads/hunter-group-asa-acquisition-of-jacktel.pdf",
-        "https://req.no/wp-content/uploads/2021/09/REQ-Global-Compounders-a-private-strategy-for-public-markets.pdf",
-        "https://x.com/plmlindstroem/status/2135409432498426303?s=46"
-      ],
-      "char_count": 2398,
-      "has_link": true
-    },
-    {
-      "key": "55ba63e375dac0c9",
-      "author": "Marbella1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/marbella1",
-      "posted_relative": "for 14 min siden",
-      "text": "FLOTT  å komme opp på 31 tallet  En del shortere kaster garantert kortene nå, de blør skikkelig. Men vi var flere i dette forumet  som advarte sterkt mot shorting på 20 tallet uten å bli tatt på alvor.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [],
-      "char_count": 201,
-      "has_link": false
-    },
-    {
-      "key": "1187b2c383880e67",
-      "author": "David.",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/david-2",
-      "posted_relative": "for 3 min siden",
-      "text": "· Hadde kanskje regnet med at vi skal ned mot 26-27 NOK en tur før vi setter kursen mot 40 😄 bare spekulasjon uten noe fakta bak. God jul alle sammen!",
+      "key": "cf1aca564366b171",
+      "author": "Triumph1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/triumph1",
+      "posted_relative": "for 8 min siden",
+      "text": "Er det også få tilsvarende scenarioer med $1m rater i q1?",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 150,
-      "has_link": false
-    },
-    {
-      "key": "68533f9b6b0d97d4",
-      "author": "Baggårdspumaen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/baggardspumaen",
-      "posted_relative": "for 37 min siden",
-      "text": "· Hva gjør dere med kildeskatt og andre norske utbytteaksjer? Søker dere om refusjon eller dropper dere de siste 10 prosentene?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [],
-      "char_count": 127,
-      "has_link": false
-    },
-    {
-      "key": "f06a7bc81e0efd98",
-      "author": "Kerrion",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kerrion",
-      "posted_relative": "for 11 min siden",
-      "text": "Eventyrlig utvikling. Ikke mange store dipper her for å kunne kjøpe mer.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 72,
-      "has_link": false
-    },
-    {
-      "key": "0717cb303f37de0f",
-      "author": "PetHob",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pethob",
-      "posted_relative": "for 1 t siden",
-      "text": "· Solgte alt den 21-12  Er det for sent å hoppe inn igjen🤔",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1,
-        5
-      ],
-      "links": [],
-      "char_count": 58,
-      "has_link": false
-    },
-    {
-      "key": "f0ba9fce55136b95",
-      "author": "Marbella1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/marbella1",
-      "posted_relative": "for 19 min siden",
-      "text": "En del shortere kaster nok kortene i dag",
-      "reply_count": 2,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 40,
-      "has_link": false
-    },
-    {
-      "key": "c818462e3b14b1d4",
-      "author": "landeveiskongen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/landeveiskongen",
-      "posted_relative": "for 11 min siden",
-      "text": "Ikke kildeskatt mann!",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 21,
+      "char_count": 57,
       "has_link": false
     }
   ]

@@ -1,72 +1,27 @@
 {
   "slug": "prosafe-prs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/prosafe-prs-xosl",
-  "scraped_at": "2026-12-23T14:26:49.702499+00:00",
+  "scraped_at": "2026-12-23T14:37:16.034578+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 4,
+  "new_posts_count": 1,
   "posts": [
     {
-      "key": "609d74f89ba7e569",
-      "author": "northside",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/northside",
-      "posted_relative": "for 7 t siden",
-      "text": "Sist det gikk bratt oppover, tilbake i juli, klatret aksjen brått fra 4,50 kr til toppen på 6,30 kr. En økning på ca 44% i løpet av 9 børsdager. Denne gangen sitter vi å venter på én, eller flere kontrakter, som vi nesten vet blir signert de kommende ukene.",
+      "key": "a36352bbc79e2976",
+      "author": "GullBull",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gullbull",
+      "posted_relative": "for 3 min siden",
+      "text": "https://www.maritimemagazines.com/offshore-engineer/202611/petrobrass-next-rig-round/ Hyggelig lesning - skal bli mye jobb i denne regionen i kommende år!",
       "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        18,
-        9
-      ],
-      "links": [],
-      "char_count": 257,
-      "has_link": false
-    },
-    {
-      "key": "d170d78c7c54b2ad",
-      "author": "Lidotomasi",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lidotomasi",
-      "posted_relative": "for 6 t siden",
-      "text": "Det er riktig, så kan man håpe at han øker posisjonen sin i Prosafe. Det er slettes ikke sikkert han gjør det., men vi kan håpe.",
-      "reply_count": 3,
-      "is_reply": false,
-      "engagement_numbers": [
-        2
-      ],
-      "links": [],
-      "char_count": 128,
-      "has_link": false
-    },
-    {
-      "key": "d88815b45f6b530e",
-      "author": "Goguten",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/goguten",
-      "posted_relative": "for 2 t siden",
-      "text": "noen som her bestemt seg for at 4,87 får være nok for i dag og lagt en sperre på 15K akjser Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3,
-        7
-      ],
-      "links": [],
-      "char_count": 111,
-      "has_link": false
-    },
-    {
-      "key": "d9062ba0ad0d4e55",
-      "author": "Ikke peilling",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ikke-peilling",
-      "posted_relative": "for 31 min siden",
-      "text": "· spiller ingen rolle, aksjen vil stå i minst 7 kroner om 1 år.",
-      "reply_count": 3,
       "is_reply": false,
       "engagement_numbers": [
         1
       ],
-      "links": [],
-      "char_count": 63,
-      "has_link": false
+      "links": [
+        "https://www.maritimemagazines.com/offshore-engineer/202611/petrobrass-next-rig-round/"
+      ],
+      "char_count": 154,
+      "has_link": true
     }
   ]
 }
