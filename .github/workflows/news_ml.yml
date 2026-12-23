@@ -50,6 +50,7 @@ jobs:
         run: |
           python copytrade/paper.py
           python copytrade/dashboard.py
+          python copytrade/pnl_dashboard.py
 
       - name: Commit resultater
         if: always()

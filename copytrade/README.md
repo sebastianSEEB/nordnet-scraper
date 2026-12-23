@@ -16,8 +16,9 @@ Copy-trading på papir av offentlige kilder:
 | `FORUM.md` | Forhåndsregistrering av forum-testene forover (låst 2026-11-13) |
 | `KOMBINERT.md` | Forhåndsregistrering av den kombinerte strategien (låst 2026-11-13) |
 | `dashboard.py` | → `nordnet_data/copytrade/dashboard.html` |
+| `pnl_dashboard.py` | → `nordnet_data/copytrade/pnl_dashboard.html`: P&L for live-handlene på papir og etter kurtasje (Nordnet Mini) og antatt slippasje |
 
-`paper.py` og `dashboard.py` kjører i `news_ml.yml` hver hverdag etter børsslutt, etter at kursene er hentet.
+`paper.py`, `dashboard.py` og `pnl_dashboard.py` kjører i `news_ml.yml` hver hverdag etter børsslutt, etter at kursene er hentet.
 
 **Ærlighet i tallene:** hovedstrategien ble låst før resultatene ble sett. `ledger.json` husker når hvert signal ble sett første gang, og «ekte live» teller bare signaler etter oppstart. Kurtasje, spread og skatt er ikke trukket fra.
 

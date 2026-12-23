@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kopihandel – P&amp;L (papirhandel)</title>
+<style>
+:root { --bg: #faf9f5; --panel: #ffffff; --fg: #1f1e1d; --muted: #6b6a65; --line: #e6e4dc; --grid: #eeece6;
+  --c1: #2f6fb5; --c2: #c2672b; --ok: #2e7d4f; --bad: #b3372f; --mute: #b9b6ac; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1c1b19; --panel: #262523; --fg: #ecebe6; --muted: #a3a19a; --line: #3a3935;
+  --grid: #302f2c; --c1: #6fa4e0; --c2: #e39257; --ok: #5cbf86; --bad: #e57368; --mute: #66645e; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 1180px; margin: 0 auto; padding: 28px 20px 48px; display: flex; flex-direction: column; gap: 22px; }
+h1 { font: 400 30px/1.2 Georgia, "Times New Roman", serif; margin: 0; }
+h2 { font-size: 17px; font-weight: 600; margin: 0 0 2px; }
+.sub { color: var(--muted); font-size: 13px; margin: 0 0 12px; }
+.lede { margin: 8px 0 4px; max-width: 62em; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 18px; min-width: 0; }
+.kl { color: var(--muted); font-size: 13px; margin: 0; }
+.kv { font: 400 28px/1.2 Georgia, serif; margin: 6px 0 2px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.kn { color: var(--muted); font-size: 13px; margin: 0; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 14px; }
+.chart { position: relative; width: 100%; min-height: 240px; }
+.chart svg { display: block; overflow: visible; }
+.chart text { fill: var(--muted); font-size: 12px; }
+.tip { position: absolute; pointer-events: none; background: var(--panel); border: 1px solid var(--line); border-radius: 8px;
+  padding: 6px 9px; font-size: 12px; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.12); display: none; z-index: 2; }
+.tip .m { color: var(--muted); }
+.legend { display: flex; gap: 16px; flex-wrap: wrap; font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+.sw { display: inline-block; width: 12px; height: 3px; vertical-align: 4px; margin-right: 5px; border-radius: 2px; }
+.wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; font-variant-numeric: tabular-nums; }
+th { text-align: left; font-weight: 600; color: var(--muted); padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+td { padding: 6px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.n { text-align: right; }
+.good { color: var(--ok); } .bad { color: var(--bad); }
+.main-row td { font-weight: 600; }
+details { color: var(--muted); font-size: 13px; }
+summary { cursor: pointer; color: var(--fg); }
+.warn { color: var(--bad); font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Kopihandel – P&amp;L</h1>
+    <p class="lede" id="lede"></p>
+    <p class="sub" id="stamp"></p>
+  </header>
+
+  <section class="kpis">
+    <div class="card"><p class="kl">Realisert, papir</p><p class="kv" id="k-paper"></p><p class="kn" id="k-paper-n"></p></div>
+    <div class="card"><p class="kl">Realisert, etter kostnader</p><p class="kv" id="k-net"></p><p class="kn" id="k-net-n"></p></div>
+    <div class="card"><p class="kl">Åpne posisjoner, urealisert</p><p class="kv" id="k-open"></p><p class="kn" id="k-open-n"></p></div>
+    <div class="card"><p class="kl">Snitt mot OSEBX per handel</p><p class="kv" id="k-ex"></p><p class="kn" id="k-ex-n"></p></div>
+  </section>
+
+  <section class="two">
+    <div class="card">
+      <h2>Realisert P&amp;L, kumulativt</h2>
+      <p class="sub">Innsidestrategien, etter dagen hver handel ble lukket</p>
+      <div class="legend"><span><span class="sw" style="background:var(--c1)"></span>Papir</span><span><span class="sw" style="background:var(--c2)"></span>Etter kurtasje og slippasje</span></div>
+      <div class="chart" id="ch-cum"></div>
+    </div>
+    <div class="card">
+      <h2>Hver handel mot OSEBX, etter kostnader</h2>
+      <div class="legend"><span><span class="sw" style="background:var(--ok)"></span>Lukket, slo OSEBX</span><span><span class="sw" style="background:var(--bad)"></span>Lukket, svakere</span><span><span class="sw" style="background:var(--mute)"></span>Åpen</span></div>
+      <div class="chart" id="ch-ex"></div>
+    </div>
+  </section>
+
+  <section class="card" id="pending-card">
+    <h2>Venter – kjøpes neste åpning</h2>
+    <div class="wrap"><table><thead><tr><th>Aksje</th><th>Selskap</th><th>Rolle</th><th class="n">Innsidekjøp (kr)</th><th>Meldt</th></tr></thead><tbody id="t-pending"></tbody></table></div>
+  </section>
+
+  <section class="card">
+    <h2>Live innsidehandler</h2>
+    <p class="sub">CEO/CFO/styreleder-kjøp ≥ 500 000 kr, kjøpt neste åpning og holdt 20 handelsdager, 10 000 kr per handel</p>
+    <div class="wrap"><table><thead><tr>
+      <th>Aksje</th><th>Selskap</th><th>Rolle</th><th>Kjøpt</th><th class="n">Dag</th><th>Status</th>
+      <th class="n">Avk. papir</th><th class="n">OSEBX</th><th class="n">Mot OSEBX</th><th class="n">P&amp;L papir</th>
+      <th class="n">Slippasje</th><th class="n">Avk. netto</th><th class="n">P&amp;L netto</th>
+    </tr></thead><tbody id="t-trades"></tbody></table></div>
+  </section>
+
+  <section class="card">
+    <h2>Alle strategier</h2>
+    <p class="sub">Papirtall, lukkede handler, 10 000 kr per handel (kombinert: 15 000 kr ved stjerne-enighet)</p>
+    <div class="wrap"><table><thead><tr><th>Strategi</th><th class="n">Lukket</th><th class="n">Åpne</th><th class="n">Snitt mot OSEBX</th><th class="n">Treff</th><th class="n">t</th><th class="n">P&amp;L (kr)</th></tr></thead><tbody id="t-strat"></tbody></table></div>
+  </section>
+
+  <section class="card">
+    <h2>Backtest: kumulativ P&amp;L for innsidestrategien</h2>
+    <p class="sub">Samme regler brukt på historiske meldinger, uten kostnader, ukentlig</p>
+    <div class="chart" id="ch-bt"></div>
+  </section>
+
+  <section class="two">
+    <div class="card">
+      <h2>Backtest-varianter</h2>
+      <p class="sub">Hovedstrategien er låst. Ikke bytt til den som tilfeldigvis ser best ut.</p>
+      <div class="wrap"><table><thead><tr><th>Regel</th><th class="n">Hold</th><th class="n">Handler</th><th class="n">Mot OSEBX</th><th class="n">t</th><th class="n">P&amp;L (kr)</th></tr></thead><tbody id="t-var"></tbody></table></div>
+    </div>
+    <div class="card">
+      <h2>Forum-signaler, live</h2>
+      <p class="sub">Vurderes ved 100 lukkede handler, krav t ≥ 3 (t ≤ −3 for T7–T8)</p>
+      <div class="wrap"><table><thead><tr><th>Test</th><th>Signal</th><th class="n">Hold</th><th class="n">Lukket</th><th class="n">Åpne</th><th class="n">Mot OSEBX</th><th class="n">t uke</th></tr></thead><tbody id="t-forum"></tbody></table></div>
+    </div>
+  </section>
+
+  <details>
+    <summary>Forutsetninger</summary>
+    <p id="assump"></p>
+    <p>"Mot OSEBX" er handelens avkastning minus OSEBX over de samme dagene. Live-perioden er kort og har vært et stigende marked, så backtesten er et bedre anslag på hva man kan forvente. Papirhandel, ikke investeringsråd.</p>
+  </details>
+</main>
+
+<script>
+const D = __DATA__;
+const NS = 'http://www.w3.org/2000/svg';
+const nf0 = new Intl.NumberFormat('nb-NO', {maximumFractionDigits: 0});
+const nf2 = new Intl.NumberFormat('nb-NO', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const kr = (v) => v == null ? '–' : (v < 0 ? '−' : '') + nf0.format(Math.abs(Math.round(v))) + ' kr';
+const krs = (v) => v == null ? '–' : (v > 0 ? '+' : v < 0 ? '−' : '') + nf0.format(Math.abs(Math.round(v)));
+const pct = (v, d = 1) => v == null ? '–' : (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v * 100).toFixed(d).replace('.', ',') + ' %';
+const pctU = (v) => v == null ? '–' : Math.round(v * 100) + ' %';
+const tf = (v) => v == null ? '–' : nf2.format(v).replace('-', '−');
+const dt = (s) => { if (!s) return '–'; const [y, m, d] = s.slice(0, 10).split('-'); return `${+d}.${+m}.${y}`; };
+const dts = (s) => { if (!s) return '–'; const [, m, d] = s.slice(0, 10).split('-'); return `${+d}.${+m}.`; };
+const tone = (v) => v > 0 ? 'good' : v < 0 ? 'bad' : '';
+const $ = (id) => document.getElementById(id);
+function el(tag, attrs = {}, parent) { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.append(e); return e; }
+function setTxt(id, text, cls) { const e = $(id); e.textContent = text; if (cls) e.className += ' ' + cls; }
+
+const S = D.summary;
+const today = new Date().toISOString().slice(0, 10);
+const gen = (D.generated_at || '').slice(0, 10);
+$('lede').textContent = S.n_closed
+  ? `Siden ${dt(D.paper_started_at)} har innsidestrategien lukket ${S.n_closed} handler: ${kr(S.paper_closed)} på papir og ${kr(S.net_closed)} etter kurtasje og antatt slippasje. Snitt mot OSEBX er ${pct(S.paper_avg_excess)} på papir og ${pct(S.net_avg_excess)} netto. Få handler betyr lite.`
+  : 'Ingen lukkede live-handler ennå.';
+$('stamp').innerHTML = '';
+$('stamp').append(`Data generert ${dt(gen)}, kurser til og med ${dt(D.price_last_date)}. `);
+if (gen && gen < new Date(Date.now() - 4 * 864e5).toISOString().slice(0, 10)) { const w = document.createElement('span'); w.className = 'warn'; w.textContent = 'Dataene er mer enn 3 dager gamle.'; $('stamp').append(w); }
+
+setTxt('k-paper', kr(S.paper_closed), tone(S.paper_closed));
+$('k-paper-n').textContent = `${S.n_closed} lukkede handler, ${S.winners_paper} i pluss`;
+setTxt('k-net', kr(S.net_closed), tone(S.net_closed));
+$('k-net-n').textContent = `${kr(S.net_closed - S.paper_closed)} i kostnader, ${S.winners_net} i pluss`;
+setTxt('k-open', kr(S.net_open), tone(S.net_open));
+$('k-open-n').textContent = `Netto, ${S.n_open} åpne (papir ${kr(S.paper_open)})`;
+setTxt('k-ex', pct(S.net_avg_excess), tone(S.net_avg_excess));
+$('k-ex-n').textContent = `Netto. Papir ${pct(S.paper_avg_excess)}, t = ${tf(S.t_paper)}`;
+
+function axisLabel(svg, x, y, text, anchor = 'end') { const t = el('text', {x, y, 'text-anchor': anchor, 'dominant-baseline': 'middle'}, svg); t.textContent = text; return t; }
+function niceTicks(lo, hi, n = 5) {
+  const span = hi - lo || 1, step0 = span / n, mag = Math.pow(10, Math.floor(Math.log10(step0)));
+  const step = [1, 2, 2.5, 5, 10].map((m) => m * mag).find((s) => s >= step0);
+  const a = Math.floor(lo / step) * step, b = Math.ceil(hi / step) * step, out = [];
+  for (let v = a; v <= b + step / 2; v += step) out.push(+v.toFixed(10));
+  return out;
+}
+const shortKr = (v) => Math.abs(v) >= 1000 ? (v / 1000).toLocaleString('nb-NO', {maximumFractionDigits: 1}) + 'k' : String(v);
+
+function lineChart(box, series, opts) {
+  box.replaceChildren();
+  const W = Math.max(280, box.clientWidth), H = 240, mt = 12, mb = 26, mr = 24;
+  const all = series.flatMap((s) => s.pts);
+  if (!all.length) { box.textContent = 'Ingen lukkede handler ennå.'; return; }
+  const ys = all.map((p) => p.y), ticks = niceTicks(Math.min(0, ...ys), Math.max(0, ...ys));
+  const y0 = ticks[0], y1 = ticks[ticks.length - 1];
+  const svg = el('svg', {width: W, height: H, role: 'img', 'aria-label': opts.aria}, box);
+  const labels = ticks.map((v) => axisLabel(svg, 0, 0, shortKr(v)));
+  const ml = Math.ceil(Math.max(...labels.map((l) => l.getComputedTextLength()))) + 12;
+  const Y = (v) => mt + (H - mt - mb) * (1 - (v - y0) / (y1 - y0 || 1));
+  ticks.forEach((v, i) => { labels[i].setAttribute('x', ml - 8); labels[i].setAttribute('y', Y(v));
+    el('line', {x1: ml, x2: W - mr, y1: Y(v), y2: Y(v), stroke: v === 0 ? 'var(--muted)' : 'var(--grid)'}, svg); });
+  const xs = all.map((p) => p.x); let x0 = Math.min(...xs), x1 = Math.max(...xs);
+  if (x0 === x1) { x0 -= 3 * 864e5; x1 += 3 * 864e5; }
+  const X = (v) => ml + (W - ml - mr) * (v - x0) / (x1 - x0);
+  const nT = Math.max(2, Math.floor((W - ml - mr) / 95));
+  if (opts.years) {
+    const ya = new Date(x0).getUTCFullYear() + 1, yb = new Date(x1).getUTCFullYear(), every = Math.max(1, Math.ceil((yb - ya + 1) / nT));
+    for (let yr = ya; yr <= yb; yr += every) axisLabel(svg, X(Date.UTC(yr, 0, 1)), H - mb + 14, String(yr), 'middle');
+  } else {
+    for (let i = 0; i <= nT; i++) { const v = x0 + (x1 - x0) * i / nT; axisLabel(svg, X(v), H - mb + 14, opts.xFmt(new Date(v)), i === 0 ? 'start' : i === nT ? 'end' : 'middle'); }
+  }
+  for (const s of series) {
+    let d = '';
+    s.pts.forEach((p, i) => { d += i === 0 ? `M${X(p.x)},${Y(p.y)}` : (opts.step ? `H${X(p.x)}V${Y(p.y)}` : `L${X(p.x)},${Y(p.y)}`); });
+    el('path', {d, fill: 'none', stroke: s.color, 'stroke-width': 2}, svg);
+    if (opts.dots) s.pts.forEach((p) => el('circle', {cx: X(p.x), cy: Y(p.y), r: 3.2, fill: s.color}, svg));
+    const L = s.pts[s.pts.length - 1];
+    const t = axisLabel(svg, X(L.x) - 4, Y(L.y) + (s.labelDy || -10), kr(L.y)); t.setAttribute('style', 'fill:' + s.color + ';font-weight:600');
+  }
+  const tip = document.createElement('div'); tip.className = 'tip'; box.append(tip);
+  const ov = el('rect', {x: ml, y: mt, width: Math.max(0, W - ml - mr), height: H - mt - mb, fill: 'transparent'}, svg);
+  const base = series[0].pts;
+  ov.addEventListener('pointermove', (ev) => {
+    const r = svg.getBoundingClientRect(), mx = ev.clientX - r.left;
+    let k = 0; base.forEach((p, i) => { if (Math.abs(X(p.x) - mx) < Math.abs(X(base[k].x) - mx)) k = i; });
+    tip.replaceChildren(); opts.tip(k).forEach((line, i) => { const d = document.createElement('div'); if (i) d.className = 'm'; d.textContent = line; tip.append(d); });
+    tip.style.display = 'block'; const tw = tip.offsetWidth; let left = X(base[k].x) + 12; if (left + tw > W) left = X(base[k].x) - tw - 12;
+    tip.style.left = Math.max(0, left) + 'px'; tip.style.top = Math.max(0, Y(base[k].y) - 46) + 'px';
+  });
+  ov.addEventListener('pointerleave', () => { tip.style.display = 'none'; });
+}
+
+function barChart(box) {
+  box.replaceChildren();
+  const rows = D.trades.slice().sort((a, b) => a.entry < b.entry ? 1 : -1);
+  if (!rows.length) { box.textContent = 'Ingen live-handler ennå.'; return; }
+  const W = Math.max(280, box.clientWidth), bh = 18, gap = 6, H = rows.length * (bh + gap) + 24;
+  const svg = el('svg', {width: W, height: H, role: 'img', 'aria-label': 'Søylediagram: hver live-handel mot OSEBX etter kostnader'}, box);
+  const labs = rows.map((r) => axisLabel(svg, 0, 0, `${r.ticker} · ${dts(r.entry)}`));
+  const ml = Math.ceil(Math.max(...labs.map((l) => l.getComputedTextLength()))) + 12, mr = 58;
+  const vals = rows.map((r) => r.net_excess ?? 0), ticks = niceTicks(Math.min(0, ...vals), Math.max(0, ...vals), 4);
+  const a = ticks[0], b = ticks[ticks.length - 1], X = (v) => ml + (W - ml - mr) * (v - a) / (b - a || 1);
+  ticks.forEach((v) => { el('line', {x1: X(v), x2: X(v), y1: 0, y2: H - 22, stroke: v === 0 ? 'var(--muted)' : 'var(--grid)'}, svg); axisLabel(svg, X(v), H - 8, Math.round(v * 100) + ' %', 'middle'); });
+  const tip = document.createElement('div'); tip.className = 'tip'; box.append(tip);
+  rows.forEach((r, i) => {
+    const y = i * (bh + gap), v = r.net_excess ?? 0;
+    labs[i].setAttribute('x', ml - 8); labs[i].setAttribute('y', y + bh / 2);
+    const col = r.status !== 'lukket' ? 'var(--mute)' : v >= 0 ? 'var(--ok)' : 'var(--bad)';
+    const rect = el('rect', {x: Math.min(X(0), X(v)), y, width: Math.abs(X(v) - X(0)), height: bh, rx: 2, fill: col}, svg);
+    const t = axisLabel(svg, (v >= 0 ? X(v) : X(0)) + 4, y + bh / 2, pct(v), 'start'); t.setAttribute('style', 'fill:var(--fg)');
+    rect.addEventListener('pointermove', (ev) => {
+      const rb = box.getBoundingClientRect();
+      tip.replaceChildren();
+      [`${r.ticker} – ${r.company}`, `Netto ${pct(r.net_ret)} mot OSEBX ${pct(r.bench)}, ${krs(r.net_pnl)} kr`, r.status === 'åpen' ? `Åpen, dag ${r.days} av 20` : `Lukket ${dt(r.exit)}`]
+        .forEach((s, k) => { const d = document.createElement('div'); if (k) d.className = 'm'; d.textContent = s; tip.append(d); });
+      tip.style.display = 'block'; const mx = ev.clientX - rb.left, tw = tip.offsetWidth; let left = mx + 12; if (left + tw > W) left = mx - tw - 12;
+      tip.style.left = Math.max(0, left) + 'px'; tip.style.top = Math.max(0, ev.clientY - rb.top - 50) + 'px';
+    });
+    rect.addEventListener('pointerleave', () => { tip.style.display = 'none'; });
+  });
+}
+
+function fillTable(id, rows, cols, rowCls) {
+  const tb = $(id); tb.replaceChildren();
+  if (!rows.length) { const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = cols.length; td.textContent = 'Ingen.'; return; }
+  for (const r of rows) {
+    const tr = tb.insertRow(); if (rowCls && rowCls(r)) tr.className = rowCls(r);
+    for (const c of cols) { const td = tr.insertCell(); const v = c.f(r); td.textContent = c.fmt ? c.fmt(v, r) : (v ?? '–');
+      if (c.n) td.className = 'n'; if (c.tone && v != null) td.classList.add(...[tone(v)].filter(Boolean)); }
+  }
+}
+
+function draw() {
+  const P = (s) => new Date(s + 'T00:00:00Z').getTime();
+  lineChart($('ch-cum'), [
+    {color: 'var(--c1)', pts: D.cum.map((c) => ({x: P(c.date), y: c.paper})), labelDy: -10},
+    {color: 'var(--c2)', pts: D.cum.map((c) => ({x: P(c.date), y: c.net})), labelDy: 22},
+  ], {step: true, dots: true, aria: 'Kumulativ realisert P&L, papir og etter kostnader',
+      xFmt: (d) => `${d.getUTCDate()}.${d.getUTCMonth() + 1}.`,
+      tip: (k) => [`${D.cum[k].ticker} lukket ${dt(D.cum[k].date)}`, `Papir ${kr(D.cum[k].paper)}`, `Netto ${kr(D.cum[k].net)}`]});
+  barChart($('ch-ex'));
+  lineChart($('ch-bt'), [{color: 'var(--c1)', pts: D.equity.map(([d, v]) => ({x: P(d), y: v}))}],
+    {years: true, aria: 'Kumulativ backtest-P&L for innsidestrategien per uke',
+     tip: (k) => [kr(D.equity[k][1]), 'Uke ' + dt(D.equity[k][0])]});
+}
+
+fillTable('t-pending', D.pending, [{f: (r) => r.ticker}, {f: (r) => r.company}, {f: (r) => r.role}, {f: (r) => r.value_nok, n: true, fmt: (v) => nf0.format(v)}, {f: (r) => r.published, fmt: dt}]);
+if (!D.pending.length) $('pending-card').hidden = true;
+fillTable('t-trades', D.trades, [
+  {f: (r) => r.ticker}, {f: (r) => r.company}, {f: (r) => r.role}, {f: (r) => r.entry, fmt: dt},
+  {f: (r) => r.days, n: true, fmt: (v, r) => r.status === 'åpen' ? `${v} av 20` : String(v)}, {f: (r) => r.status},
+  {f: (r) => r.ret, n: true, fmt: (v) => pct(v), tone: true}, {f: (r) => r.bench, n: true, fmt: (v) => pct(v)},
+  {f: (r) => r.excess, n: true, fmt: (v) => pct(v), tone: true}, {f: (r) => r.pnl, n: true, fmt: krs, tone: true},
+  {f: (r) => r.slip, n: true, fmt: (v) => pct(v, 2).replace('+', '')}, {f: (r) => r.net_ret, n: true, fmt: (v) => pct(v), tone: true},
+  {f: (r) => r.net_pnl, n: true, fmt: krs, tone: true},
+]);
+fillTable('t-strat', D.strategies, [
+  {f: (r) => r.name}, {f: (r) => r.n, n: true}, {f: (r) => r.n_open, n: true}, {f: (r) => r.avg_excess, n: true, fmt: (v) => pct(v), tone: true},
+  {f: (r) => r.hit_rate, n: true, fmt: pctU}, {f: (r) => r.t_stat, n: true, fmt: tf}, {f: (r) => r.total_pnl, n: true, fmt: krs, tone: true},
+]);
+fillTable('t-var', D.variants, [
+  {f: (r) => r.label + (r.key === D.main_key ? ' (hoved)' : '')}, {f: (r) => r.hold, n: true, fmt: (v) => v + ' d'}, {f: (r) => r.n, n: true},
+  {f: (r) => r.avg_excess, n: true, fmt: (v) => pct(v), tone: true}, {f: (r) => r.t_stat, n: true, fmt: tf}, {f: (r) => r.total_pnl, n: true, fmt: krs, tone: true},
+], (r) => r.key === D.main_key ? 'main-row' : '');
+fillTable('t-forum', D.forum, [
+  {f: (r) => r.test}, {f: (r) => r.label}, {f: (r) => r.hold, n: true, fmt: (v) => v + ' d'}, {f: (r) => r.n, n: true},
+  {f: (r) => r.open_now, n: true, fmt: (v, r) => v + (r.pending ? ' +' + r.pending : '')}, {f: (r) => r.avg_excess, n: true, fmt: (v) => pct(v), tone: true},
+  {f: (r) => r.t_weekly, n: true, fmt: tf},
+]);
+const A = D.assumptions;
+$('assump').textContent = `Innsats ${nf0.format(A.stake)} kr per handel. Kurtasje: Nordnet Mini, minstekurtasje ${A.broker_min} kr per ordre (kjøp og salg). ` +
+  `Slippasje (antatt, ikke målt) etter median dagsomsetning siste 20 dager før kjøp: ${A.slip_tiers}. Kursfil: ${A.price_file || 'ingen (alle handler får 0,60 %)'}.`;
+
+draw();
+let rt; window.addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(draw, 150); });
+</script>
+</body>
+</html>
