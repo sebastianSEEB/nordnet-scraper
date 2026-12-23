@@ -1,9 +1,66 @@
 {
   "slug": "kongsberg-maritime-kmar-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-maritime-kmar-xosl",
-  "scraped_at": "2026-12-23T06:47:50.510848+00:00",
+  "scraped_at": "2026-12-23T14:23:11.643332+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "d179cdcc8ce0f90c",
+      "author": "Pampero",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pampero",
+      "posted_relative": "for 1 t siden",
+      "text": "Nå har kursen så vidt passert splitt kurs. Noen som kan forklare hvorfor avkastningen på Nordnet viser -32,75%, fikk aksjene i forbindelse med splitten. Har hverken solg eller kjøpt i denne perioden. Kog viser da for høy avkastning... Skjønner det må være en bug i systemet.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 274,
+      "has_link": false
+    },
+    {
+      "key": "c3c07c70dab16475",
+      "author": "NordicHodler",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nordichodler",
+      "posted_relative": "for 1 t siden",
+      "text": "53 og solgt meg helt ut nå. Lykke til videre folkens",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 52,
+      "has_link": false
+    },
+    {
+      "key": "7a37bd526d467799",
+      "author": "Helt Sjef",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/helt-sjef",
+      "posted_relative": "for 13 min siden",
+      "text": "Hadde vært strøkent å avslutte over 65kr idag",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 45,
+      "has_link": false
+    },
+    {
+      "key": "fc34861d700b9652",
+      "author": "JoBraa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jobraa",
+      "posted_relative": "for 33 min siden",
+      "text": "Stemmer det. Min Gav er på 61",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 29,
+      "has_link": false
+    }
+  ]
 }

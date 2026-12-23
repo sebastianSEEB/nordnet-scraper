@@ -1,9 +1,40 @@
 {
   "slug": "hafnia-hafni-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hafnia-hafni-xosl",
-  "scraped_at": "2026-12-23T06:44:17.202240+00:00",
+  "scraped_at": "2026-12-23T14:19:26.434488+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "485aa2adad927972",
+      "author": "MattyBen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mattyben",
+      "posted_relative": "for 2 t siden",
+      "text": "Hafnia har allerede vedtatt utbyttet. Du får det i form av TORM-aksjer, med forventet levering rundt 5. januar 2027. Hvis du har rett på en brøkdel av en aksje, får du den delen i penger. Hafnias informasjonsskriv, side 3",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 221,
+      "has_link": false
+    },
+    {
+      "key": "f77b65f2e240a401",
+      "author": "Hfrank",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hfrank",
+      "posted_relative": "for 3 t siden",
+      "text": "· når blir utbyttet fra Hafnia-aksjen offisielt, eller er det noe jeg har misforstått angående utbyttet fra Torm-aksjen?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 120,
+      "has_link": false
+    }
+  ]
 }

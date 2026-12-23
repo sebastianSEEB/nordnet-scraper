@@ -1,9 +1,23 @@
 {
   "slug": "norske-skog-nskog-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norske-skog-nskog-xosl",
-  "scraped_at": "2026-12-23T06:48:13.116038+00:00",
+  "scraped_at": "2026-12-23T14:23:35.048590+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "ba9b26beafa98e89",
+      "author": "Banalyse",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/banalyse",
+      "posted_relative": "for 57 min siden",
+      "text": "Det er mest sannsynlig Euronext Best of Book, som er en del av Oslo Børs. Når du kjøper, ser du de vanlige selgerne i ordredybden. I tillegg finnes det profesjonelle handelsfirmaer som selger til privatkunder, ofte litt billigere enn den beste selgeren du ser. De prisene ser ikke ut til å vises i dybden hos Nordnet. Ordren din går til den billigste, og derfor får du aksjene 5 øre lavere. Det er ikke rettet mot deg. Nordnet kan nok bekrefte hvordan en konkret handel ble gjort.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 480,
+      "has_link": false
+    }
+  ]
 }

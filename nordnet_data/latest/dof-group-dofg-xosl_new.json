@@ -1,9 +1,38 @@
 {
   "slug": "dof-group-dofg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dof-group-dofg-xosl",
-  "scraped_at": "2026-12-23T06:46:01.946100+00:00",
+  "scraped_at": "2026-12-23T14:21:17.028912+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "e350580c278101aa",
+      "author": "@GordonGekko1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gordongekko1",
+      "posted_relative": null,
+      "text": "De har god kontroll på gjelden. Sjekk side 12: https://files.dof.com/documents/6af558ea5b8d71d3def35728_DOF-Group-ASA-Financial-Report-Q3-2026.pdf",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://files.dof.com/documents/6af558ea5b8d71d3def35728_DOF-Group-ASA-Financial-Report-Q3-2026.pdf"
+      ],
+      "char_count": 146,
+      "has_link": true
+    },
+    {
+      "key": "4b7e7fa32f3c3751",
+      "author": "Dyrhaug24",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dyrhaug24",
+      "posted_relative": "for 1 t siden",
+      "text": "Kjør ai på den påstanden der",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 28,
+      "has_link": false
+    }
+  ]
 }

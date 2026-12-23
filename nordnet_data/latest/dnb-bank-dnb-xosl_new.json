@@ -1,9 +1,39 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-23T06:48:56.730917+00:00",
+  "scraped_at": "2026-12-23T14:24:21.176614+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "18b3da31f8c485af",
+      "author": "tim..",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tim-3",
+      "posted_relative": "for 1 t siden",
+      "text": "Det kan absolutt være en god strategi. Selv velger jeg å være med både på oppturene og nedturene, samtidig som jeg får med meg de gode utbyttene underveis. Det har så langt vist seg å være en god strategi for meg.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 213,
+      "has_link": false
+    },
+    {
+      "key": "8233cb9e73213d42",
+      "author": "AlfN",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alfn",
+      "posted_relative": null,
+      "text": "19. des. · P/E på 11🤔",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [],
+      "char_count": 21,
+      "has_link": false
+    }
+  ]
 }

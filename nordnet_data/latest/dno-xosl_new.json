@@ -1,9 +1,81 @@
 {
   "slug": "dno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dno-xosl",
-  "scraped_at": "2026-12-23T06:47:39.155531+00:00",
+  "scraped_at": "2026-12-23T14:22:59.723848+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 5,
+  "posts": [
+    {
+      "key": "e067d5276ba846ff",
+      "author": "EroseN1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/erosen1",
+      "posted_relative": "for 5 t siden · Endret",
+      "text": "Hadde jeg hatt kapital tilgjengelig hadde jeg gjort det samme . Dog er jeg stappfull med aksjer fra før, venter på utbytte så fint om kursen ikke beveger seg alt for mye opp innen den tid . Volatiliteten  du ser i olje nå er nok engang noen tomme ord fra Trump.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 261,
+      "has_link": false
+    },
+    {
+      "key": "ad1ed9633ba34d5c",
+      "author": "Prewia",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/prewia",
+      "posted_relative": "for 6 t siden",
+      "text": "· Til slutt ble det ingen større oppgang i går i motsatt til andre oljeselskaper som gikk opp bra, hva som lå bak det er vanskelig å si, få se om det fortsetter ned i dag, situasjonen i Hormuz er vel fremdeles urolig.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 217,
+      "has_link": false
+    },
+    {
+      "key": "d060e8aa4aedef90",
+      "author": "Moment",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/moment",
+      "posted_relative": "for 4 t siden",
+      "text": "Har forsøkt å skumme gjennom nyheter om Midt-Østen, men finner ikke noe spesielt som skulle tilsi olje-pris- nedgang i dag- tar derfor julefri med senkede skuldrer- God JUL !!!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 176,
+      "has_link": false
+    },
+    {
+      "key": "1034b87931af8a62",
+      "author": "Esir",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/esir",
+      "posted_relative": "for 6 t siden",
+      "text": "Iran må bøye seg eller krige.... jeg tror de gjør begge deler men i omvendt rekkefølge.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 87,
+      "has_link": false
+    },
+    {
+      "key": "a32ab0aca140d105",
+      "author": "inge vidare",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/inge-vidare",
+      "posted_relative": "for 4 t siden",
+      "text": "· Når er neste x-dag for utbytte",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 32,
+      "has_link": false
+    }
+  ]
 }
