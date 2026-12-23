@@ -1,68 +1,27 @@
 {
   "slug": "kongsberg-gruppen-kog-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-gruppen-kog-xosl",
-  "scraped_at": "2026-12-23T00:07:18.358881+00:00",
+  "scraped_at": "2026-12-23T06:49:00.411576+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 4,
+  "total_posts_on_page": 7,
+  "new_posts_count": 1,
   "posts": [
     {
-      "key": "cab2efd3dafb1227",
-      "author": "Primrose",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/primrose",
-      "posted_relative": "for 2 t siden",
-      "text": "· At det er flere som vil kjøpe enn som vil selge 🤷🏼‍♂️",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 55,
-      "has_link": false
-    },
-    {
-      "key": "d1ad0ddf3abfce68",
-      "author": "Krist3nsen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/krist3nsen",
-      "posted_relative": "for 7 t siden",
-      "text": "· Tips? Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        3
-      ],
-      "links": [],
-      "char_count": 27,
-      "has_link": false
-    },
-    {
-      "key": "6babbea6f9ccf69c",
-      "author": "Edge16",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/edge16",
-      "posted_relative": "for 13 t siden",
-      "text": "Hva driver KOG aksjen nå?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        6
-      ],
-      "links": [],
-      "char_count": 25,
-      "has_link": false
-    },
-    {
-      "key": "531e1e0ca8f23853",
-      "author": "Edorf75",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/edorf75",
-      "posted_relative": "for 3 t siden",
-      "text": "Aldri spis gul snø….",
+      "key": "ca6da51429d8c283",
+      "author": "larsullern86",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/larsullern86",
+      "posted_relative": "for 16 min siden",
+      "text": "· https://defence-industry.eu/raytheon-says-egypt-will-field-nasams-the-air-defense-system-that-guards-washington-d-c/",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         1
       ],
-      "links": [],
-      "char_count": 20,
-      "has_link": false
+      "links": [
+        "https://defence-industry.eu/raytheon-says-egypt-will-field-nasams-the-air-defense-system-that-guards-washington-d-c/"
+      ],
+      "char_count": 118,
+      "has_link": true
     }
   ]
 }
