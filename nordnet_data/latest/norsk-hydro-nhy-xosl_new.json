@@ -1,9 +1,67 @@
 {
   "slug": "norsk-hydro-nhy-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norsk-hydro-nhy-xosl",
-  "scraped_at": "2026-12-23T14:35:10.231664+00:00",
+  "scraped_at": "2026-12-23T20:23:34.176259+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "751f59a82606db02",
+      "author": "steele1812",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/steele1812",
+      "posted_relative": "for 12 t siden",
+      "text": "Kjøpte med inn i dag, mest fordi flere analytikere mener den kan bli en nyttårsrakket. Teknisk er den ikke så verst heller",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        7
+      ],
+      "links": [],
+      "char_count": 122,
+      "has_link": false
+    },
+    {
+      "key": "e4142ffb78c7b6d8",
+      "author": "tospann",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tospann",
+      "posted_relative": "for 5 t siden",
+      "text": "Alupris på 2600 d/t er bra for NHY",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 34,
+      "has_link": false
+    },
+    {
+      "key": "a9fabc736b57ae54",
+      "author": "ThinkTwice",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/thinktwice",
+      "posted_relative": "for 2 t siden",
+      "text": "· God jul ✝️ 😀  🎄 🙏 🙌 ♥️",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 24,
+      "has_link": false
+    },
+    {
+      "key": "c38e58028c37c66f",
+      "author": "Raudnord",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/raudnord",
+      "posted_relative": "for 5 t siden",
+      "text": "Yeeesss, snart blått🫣",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 21,
+      "has_link": false
+    }
+  ]
 }

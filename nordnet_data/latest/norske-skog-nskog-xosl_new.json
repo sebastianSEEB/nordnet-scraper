@@ -1,9 +1,38 @@
 {
   "slug": "norske-skog-nskog-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norske-skog-nskog-xosl",
-  "scraped_at": "2026-12-23T14:34:11.681413+00:00",
+  "scraped_at": "2026-12-23T20:22:32.496161+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "9e4a6413a2a38eff",
+      "author": "aspeløv",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aspelv",
+      "posted_relative": "for 1 døgn siden",
+      "text": "når jeg nå kjøpte et knippe aksjer for den pris selgeren ba om, så fikk jeg selvsagt kjøpt dem, men ikke til den pris selger ba om, men 5 øre lavere, dette er ikke en engangsforeteelse, det skjer hver eneste gang jeg kjøper en liten håndfull aksjer, hva kan det komme av? som jeg har sagt tidligere, jeg kjøper bare noen få aksjer for å prøve å stikke kjepper i hjulene, men de har kanskje en usynlig måte der de kan redusere skadevirkningen? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 462,
+      "has_link": false
+    },
+    {
+      "key": "8bec3a0de2fbb56c",
+      "author": "aspeløv",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aspelv",
+      "posted_relative": "for 5 t siden",
+      "text": "pussig er det i alle fall",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 25,
+      "has_link": false
+    }
+  ]
 }

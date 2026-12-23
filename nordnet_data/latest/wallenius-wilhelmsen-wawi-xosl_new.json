@@ -1,9 +1,38 @@
 {
   "slug": "wallenius-wilhelmsen-wawi-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/wallenius-wilhelmsen-wawi-xosl",
-  "scraped_at": "2026-12-23T14:30:55.972799+00:00",
+  "scraped_at": "2026-12-23T20:19:07.263134+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "7575f15b7a4b38cb",
+      "author": "Gnx",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gnx",
+      "posted_relative": null,
+      "text": "19. des. Det er en god stund siden det har vært eksport av kinesiske biler til USA pga av 100 % toll. I praksis vil forbudet ikke bety noe for fraktvolumet. Personlig tror jeg dette er priset inn, men en kortvarig psykologisk effekt på aksjekursen blir det jo ofte like vel.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 274,
+      "has_link": false
+    },
+    {
+      "key": "f8bce4413fe82ebb",
+      "author": "pompingen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pompingen",
+      "posted_relative": null,
+      "text": "19. des. Grønn mandag i sikte🎄",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 30,
+      "has_link": false
+    }
+  ]
 }

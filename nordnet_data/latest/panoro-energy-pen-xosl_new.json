@@ -1,9 +1,25 @@
 {
   "slug": "panoro-energy-pen-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/panoro-energy-pen-xosl",
-  "scraped_at": "2026-12-23T14:31:54.474238+00:00",
+  "scraped_at": "2026-12-23T20:20:09.928457+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "dad8c50428752a65",
+      "author": "Newbie101",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/newbie101",
+      "posted_relative": "for 5 t siden",
+      "text": "Nå gnages det, God jul 🎅🏼",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 25,
+      "has_link": false
+    }
+  ]
 }

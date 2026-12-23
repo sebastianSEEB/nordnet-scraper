@@ -1,9 +1,38 @@
 {
   "slug": "sed-energy-holdings-enh-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sed-energy-holdings-enh-xosl",
-  "scraped_at": "2026-12-23T14:32:55.172737+00:00",
+  "scraped_at": "2026-12-23T20:21:14.447979+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "b9496eb4367b3c00",
+      "author": "Capt Willy",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/capt-willy",
+      "posted_relative": "for 5 t siden",
+      "text": "Noen hamstrer aksjer.  synd det er vanskelig å få tak i komplett aksjonær liste.,",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7
+      ],
+      "links": [],
+      "char_count": 81,
+      "has_link": false
+    },
+    {
+      "key": "cd9485090cbd524c",
+      "author": "@AlphaTrade",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alphatrade",
+      "posted_relative": null,
+      "text": "har du lest deg opp på SED Energy?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 34,
+      "has_link": false
+    }
+  ]
 }

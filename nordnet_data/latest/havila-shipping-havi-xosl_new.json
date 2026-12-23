@@ -1,9 +1,38 @@
 {
   "slug": "havila-shipping-havi-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/havila-shipping-havi-xosl",
-  "scraped_at": "2026-12-23T14:31:10.520232+00:00",
+  "scraped_at": "2026-12-23T20:19:22.195577+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "0e253f51dff9962b",
+      "author": "Apex001",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/apex001",
+      "posted_relative": "for 9 t siden",
+      "text": "Denne var jo veldig volatil. Gikk inn 1,450, da stuper den nedover med en gang. Godt man ikke kjøpte for mange aksjer. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 138,
+      "has_link": false
+    },
+    {
+      "key": "1ca4ee5c3f871bb9",
+      "author": "spurtus",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/spurtus",
+      "posted_relative": "for 5 t siden",
+      "text": "Ser daft ut i dag, håper på en opptur på slutten i dag",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 54,
+      "has_link": false
+    }
+  ]
 }

@@ -1,27 +1,67 @@
 {
   "slug": "prosafe-prs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/prosafe-prs-xosl",
-  "scraped_at": "2026-12-23T14:37:16.034578+00:00",
+  "scraped_at": "2026-12-23T20:25:44.949195+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "new_posts_count": 4,
   "posts": [
     {
-      "key": "a36352bbc79e2976",
-      "author": "GullBull",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gullbull",
-      "posted_relative": "for 3 min siden",
-      "text": "https://www.maritimemagazines.com/offshore-engineer/202611/petrobrass-next-rig-round/ Hyggelig lesning - skal bli mye jobb i denne regionen i kommende år!",
+      "key": "98b3221298726f3c",
+      "author": "Goguten",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/goguten",
+      "posted_relative": "for 8 t siden",
+      "text": "noen som her bestemt seg for at 4,87 får være nok for i dag og lagt en sperre på 15K akjser",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        1
+        3,
+        10
       ],
-      "links": [
-        "https://www.maritimemagazines.com/offshore-engineer/202611/petrobrass-next-rig-round/"
+      "links": [],
+      "char_count": 91,
+      "has_link": false
+    },
+    {
+      "key": "742318bce7a4bd2d",
+      "author": "alex70",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alex70",
+      "posted_relative": "for 5 t siden",
+      "text": "Hvordan er åpningstidene i jul og nytt år på børsen ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
       ],
-      "char_count": 154,
-      "has_link": true
+      "links": [],
+      "char_count": 53,
+      "has_link": false
+    },
+    {
+      "key": "60d36cf0b12ff62d",
+      "author": "Ikke peilling",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ikke-peilling",
+      "posted_relative": "for 4 t siden",
+      "text": "· 15% oppgang på en uke er fantastisk bra :)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 44,
+      "has_link": false
+    },
+    {
+      "key": "a530d224d5ebc7d9",
+      "author": "N00bish",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/n00bish",
+      "posted_relative": "for 2 t siden",
+      "text": "Tok julegave pengene slutt?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 27,
+      "has_link": false
     }
   ]
 }

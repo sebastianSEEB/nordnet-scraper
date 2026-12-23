@@ -1,9 +1,40 @@
 {
   "slug": "reach-subsea-reach-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/reach-subsea-reach-xosl",
-  "scraped_at": "2026-12-23T14:37:08.698978+00:00",
+  "scraped_at": "2026-12-23T20:25:36.958477+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "2e51ef82787b6b30",
+      "author": "Arthurs",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/arthurs",
+      "posted_relative": "for 5 t siden",
+      "text": "· https://www.facebook.com/share/v/1GkrxnF4og/",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [
+        "https://www.facebook.com/share/v/1GkrxnF4og/"
+      ],
+      "char_count": 46,
+      "has_link": true
+    },
+    {
+      "key": "296de15f33f4e0ae",
+      "author": "Mr.Hook",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrhook",
+      "posted_relative": "for 3 t siden",
+      "text": "Ser at det er gjennomført fisjoner i Reach Subsea Holding AS, Aqoryx Holding AS, Aqoryx Opco AS og Aqoryx Ipco AS,  Kan dette være en naturlig forberedelse til å hente inn en industriell eller finansiell partner? Fisjonene ble gjennomført 17 desember i Brønnøysundregistrene. Veldig økning i omsetning og aksjekurs i dag, men litt merkelig at det ikke kom tidligere hvis dette er grunnen. Noen som vet noe mere rundt dette?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 423,
+      "has_link": false
+    }
+  ]
 }
