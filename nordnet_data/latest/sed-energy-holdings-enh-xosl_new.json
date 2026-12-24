@@ -1,25 +1,39 @@
 {
   "slug": "sed-energy-holdings-enh-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sed-energy-holdings-enh-xosl",
-  "scraped_at": "2026-12-24T07:10:03.207817+00:00",
+  "scraped_at": "2026-12-24T14:23:02.739714+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "6e66ab07d6b3ffc5",
-      "author": "Mirty42",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mirty42",
+      "key": "8be854486f3876ca",
+      "author": "RutgerHausser",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rutgerhausser",
       "posted_relative": "for 3 t siden",
-      "text": "· https://www.energyholdings.cy/investors/share-informaton/shareholders/",
+      "text": "God jul alle sammen 🎄",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        10,
+        3
+      ],
+      "links": [],
+      "char_count": 21,
+      "has_link": false
+    },
+    {
+      "key": "14c84774a941294d",
+      "author": "ROPS",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rops",
+      "posted_relative": "for 52 min siden",
+      "text": "· God jul.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
-      "links": [
-        "https://www.energyholdings.cy/investors/share-informaton/shareholders/"
-      ],
-      "char_count": 72,
-      "has_link": true
+      "links": [],
+      "char_count": 10,
+      "has_link": false
     }
   ]
 }

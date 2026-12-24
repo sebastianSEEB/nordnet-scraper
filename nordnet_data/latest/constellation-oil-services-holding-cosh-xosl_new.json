@@ -1,9 +1,39 @@
 {
   "slug": "constellation-oil-services-holding-cosh-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/constellation-oil-services-holding-cosh-xosl",
-  "scraped_at": "2026-12-24T07:09:33.849805+00:00",
+  "scraped_at": "2026-12-24T14:22:32.530771+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "8be854486f3876ca",
+      "author": "RutgerHausser",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rutgerhausser",
+      "posted_relative": "for 3 t siden",
+      "text": "God jul alle sammen 🎄",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        3
+      ],
+      "links": [],
+      "char_count": 21,
+      "has_link": false
+    },
+    {
+      "key": "4f288b5404089c47",
+      "author": "Kallak",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kallak",
+      "posted_relative": "for 1 t siden",
+      "text": "· God Jul",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 9,
+      "has_link": false
+    }
+  ]
 }

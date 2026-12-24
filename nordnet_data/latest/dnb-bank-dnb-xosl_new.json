@@ -1,9 +1,38 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-24T07:12:06.798007+00:00",
+  "scraped_at": "2026-12-24T14:25:06.023608+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "a4d7fefe0057e53c",
+      "author": "Lavpanne",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lavpanne",
+      "posted_relative": "for 2 døgn siden",
+      "text": "Hvor fornuftig ift formueskatt er det å kjøpe dnb for nesten hele kontantbeholdningen nå og avhende dette delvis eller helt primo januar Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 156,
+      "has_link": false
+    },
+    {
+      "key": "880555a1af8c97d1",
+      "author": "MagnusFB",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/magnusfb",
+      "posted_relative": "for 4 t siden",
+      "text": "Formuesrabatt: 20% dvs 20.000 Formuesskatt: 1% Spart skatt: 1% av 20.000 dvs 200",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 80,
+      "has_link": false
+    }
+  ]
 }
