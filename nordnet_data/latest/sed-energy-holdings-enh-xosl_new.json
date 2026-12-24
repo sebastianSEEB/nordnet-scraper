@@ -1,36 +1,25 @@
 {
   "slug": "sed-energy-holdings-enh-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sed-energy-holdings-enh-xosl",
-  "scraped_at": "2026-12-24T01:02:36.178578+00:00",
+  "scraped_at": "2026-12-24T07:10:03.207817+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 2,
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
   "posts": [
     {
-      "key": "dcd868acea397d54",
-      "author": "@Capt Willy",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/capt-willy",
-      "posted_relative": null,
-      "text": "? Se bildene. Bare plukket ut et eksempel.",
-      "reply_count": 3,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 42,
-      "has_link": false
-    },
-    {
-      "key": "10f69643a4cab9fc",
-      "author": "CamillaSky",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/camillasky",
-      "posted_relative": "for 1 t siden",
-      "text": "Er det noe slik du tenkte",
+      "key": "6e66ab07d6b3ffc5",
+      "author": "Mirty42",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mirty42",
+      "posted_relative": "for 3 t siden",
+      "text": "· https://www.energyholdings.cy/investors/share-informaton/shareholders/",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
-      "links": [],
-      "char_count": 25,
-      "has_link": false
+      "links": [
+        "https://www.energyholdings.cy/investors/share-informaton/shareholders/"
+      ],
+      "char_count": 72,
+      "has_link": true
     }
   ]
 }
