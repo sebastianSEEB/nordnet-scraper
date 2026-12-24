@@ -1,37 +1,35 @@
 {
   "slug": "sed-energy-holdings-enh-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sed-energy-holdings-enh-xosl",
-  "scraped_at": "2026-12-23T20:21:14.447979+00:00",
+  "scraped_at": "2026-12-24T01:02:36.178578+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
+  "total_posts_on_page": 10,
   "new_posts_count": 2,
   "posts": [
     {
-      "key": "b9496eb4367b3c00",
-      "author": "Capt Willy",
+      "key": "dcd868acea397d54",
+      "author": "@Capt Willy",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/capt-willy",
-      "posted_relative": "for 5 t siden",
-      "text": "Noen hamstrer aksjer.  synd det er vanskelig å få tak i komplett aksjonær liste.,",
-      "reply_count": null,
+      "posted_relative": null,
+      "text": "? Se bildene. Bare plukket ut et eksempel.",
+      "reply_count": 3,
       "is_reply": false,
-      "engagement_numbers": [
-        7
-      ],
+      "engagement_numbers": [],
       "links": [],
-      "char_count": 81,
+      "char_count": 42,
       "has_link": false
     },
     {
-      "key": "cd9485090cbd524c",
-      "author": "@AlphaTrade",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alphatrade",
-      "posted_relative": null,
-      "text": "har du lest deg opp på SED Energy?",
+      "key": "10f69643a4cab9fc",
+      "author": "CamillaSky",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/camillasky",
+      "posted_relative": "for 1 t siden",
+      "text": "Er det noe slik du tenkte",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 34,
+      "char_count": 25,
       "has_link": false
     }
   ]
