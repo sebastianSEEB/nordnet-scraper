@@ -1,22 +1,84 @@
 {
   "slug": "frontline-fro-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/frontline-fro-xosl",
-  "scraped_at": "2026-12-24T15:13:36.356152+00:00",
+  "scraped_at": "2026-12-24T20:56:29.284593+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 1,
+  "total_posts_on_page": 5,
+  "new_posts_count": 5,
   "posts": [
     {
-      "key": "4841ccb8c130da74",
-      "author": "Rattus",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rattus",
-      "posted_relative": "for 15 min siden",
-      "text": "God jul🎅🏻",
+      "key": "cd887227050ff1a8",
+      "author": "pryp",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pryp",
+      "posted_relative": "for 5 t siden",
+      "text": "· https://www.lloydslist.com/LL1159708/Shipowners-refuse-Fujairah-orders-as-Iranian-attacks-trigger-charter-disputes",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [
+        "https://www.lloydslist.com/LL1159708/Shipowners-refuse-Fujairah-orders-as-Iranian-attacks-trigger-charter-disputes"
+      ],
+      "char_count": 116,
+      "has_link": true
+    },
+    {
+      "key": "fe4be7bf88a1b2c1",
+      "author": "Rebecca..",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rebecca-2",
+      "posted_relative": "for 5 t siden",
+      "text": "https://www.finansavisen.no/shipping/2026/12/16/8404030/ser-kjopsmulighet-etter-shippingras",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.finansavisen.no/shipping/2026/12/16/8404030/ser-kjopsmulighet-etter-shippingras"
+      ],
+      "char_count": 91,
+      "has_link": true
+    },
+    {
+      "key": "4430c76daf14acb1",
+      "author": "Mona-Liisa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mona-liisa",
+      "posted_relative": "for 4 t siden",
+      "text": "· Jeg blir ikke helt klok på om det er 2 eller 4 tankskip som har blitt angrepet rundt Persiabukta i dag Julaften, men det heller nok mot 4 stykker 🎄",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 9,
+      "char_count": 149,
+      "has_link": false
+    },
+    {
+      "key": "fbb5728934ce3045",
+      "author": "Vannhode",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vannhode",
+      "posted_relative": "for 5 t siden",
+      "text": "Front Eagle 323k i 51 dager Fixed. Front Earl 301k i 54 dager Fixed. God jul!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 77,
+      "has_link": false
+    },
+    {
+      "key": "2f3c940ab01721ad",
+      "author": "blx",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/blx",
+      "posted_relative": "for 2 t siden",
+      "text": "· Ikkje usannsynlig med 516 på måndag. Gled dere 🧑‍🎄",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 52,
       "has_link": false
     }
   ]
