@@ -1,9 +1,41 @@
 {
   "slug": "dof-group-dofg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dof-group-dofg-xosl",
-  "scraped_at": "2026-12-25T14:18:46.430135+00:00",
+  "scraped_at": "2026-12-25T15:21:32.578340+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "f06257d78cd7289b",
+      "author": "neeskens",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/neeskens",
+      "posted_relative": null,
+      "text": "21. des. For et selskap. Snakk om å sitte midt i sweet spot. Helt crazy bra. Long kr 200",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        10,
+        1
+      ],
+      "links": [],
+      "char_count": 88,
+      "has_link": false
+    },
+    {
+      "key": "45c3bede3e9ffcf5",
+      "author": "ralbir",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ralbir",
+      "posted_relative": null,
+      "text": "21. des. Nå begynner jeg også tro at vi kan nå ca. 200!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 55,
+      "has_link": false
+    }
+  ]
 }
