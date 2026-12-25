@@ -1,22 +1,41 @@
 {
   "slug": "salmon-evolution-salme-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/salmon-evolution-salme-xosl",
-  "scraped_at": "2026-12-25T15:26:47.654752+00:00",
+  "scraped_at": "2026-12-25T21:06:57.179391+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "2c9cdc7dac850cc1",
-      "author": "sokapi",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sokapi",
-      "posted_relative": "for 35 min siden",
-      "text": "En dårlig nyhet eller? Hva vil skje med kursen tenker du?",
+      "key": "a83306c96154b8a9",
+      "author": "Eiffelpower",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/eiffelpower",
+      "posted_relative": "for 10 t siden",
+      "text": "https://www.landbasedaq.no/aktuelt-landbasert-salmon-evolution/13-tonn-slam-gikk-urenset-ut-fra-salmon-evolution/2228943 Vis 1 kommentar til",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        2
+      ],
+      "links": [
+        "https://www.landbasedaq.no/aktuelt-landbasert-salmon-evolution/13-tonn-slam-gikk-urenset-ut-fra-salmon-evolution/2228943"
+      ],
+      "char_count": 140,
+      "has_link": true
+    },
+    {
+      "key": "65bc71c50fe8d863",
+      "author": "Ubrukelignavn",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ubrukelignavn",
+      "posted_relative": "for 3 t siden",
+      "text": "Tenk hvor mye slam som går ut fra merder i havet 24/7, 365 dager.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
       "links": [],
-      "char_count": 57,
+      "char_count": 65,
       "has_link": false
     }
   ]

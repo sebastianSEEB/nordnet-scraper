@@ -1,9 +1,40 @@
 {
   "slug": "sed-energy-holdings-enh-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sed-energy-holdings-enh-xosl",
-  "scraped_at": "2026-12-25T15:22:27.551838+00:00",
+  "scraped_at": "2026-12-25T21:02:31.021801+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "a2eec39c302bc715",
+      "author": "jaså",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jasa-2",
+      "posted_relative": "for 2 t siden",
+      "text": "Kun 2 av 6 som går ut ila 2027, ref børsmelding. Tipper de to siste også får nye kontrakter om ikke så lenge, men potensielt litt nedetid mellom kontrakter",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 155,
+      "has_link": false
+    },
+    {
+      "key": "6f45aac7164834c5",
+      "author": "usikker-",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/usikker-1",
+      "posted_relative": "for 3 t siden · Endret",
+      "text": "Noen som har tanker rundt at 5 av 6drilling avtaler går ut i 2027?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 66,
+      "has_link": false
+    }
+  ]
 }

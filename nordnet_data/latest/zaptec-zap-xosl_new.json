@@ -1,9 +1,38 @@
 {
   "slug": "zaptec-zap-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/zaptec-zap-xosl",
-  "scraped_at": "2026-12-25T15:21:18.061135+00:00",
+  "scraped_at": "2026-12-25T21:01:18.477006+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "fe27ac46ab062e18",
+      "author": "HappyGo",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/happygo",
+      "posted_relative": "for 2 t siden",
+      "text": "Ser (fikk pop up på appen) at Zaptec har oppdatert deres Terms of Use, som skal gjelde fra 4 jan. Les de og dere vil forstå hva Zaptec tenker om fremtiden. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 175,
+      "has_link": false
+    },
+    {
+      "key": "a070e74624d16e65",
+      "author": "GN60",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gn60",
+      "posted_relative": "for 34 min siden",
+      "text": "Forklar gjerne for oss som ikke har sett noe til dette",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 54,
+      "has_link": false
+    }
+  ]
 }

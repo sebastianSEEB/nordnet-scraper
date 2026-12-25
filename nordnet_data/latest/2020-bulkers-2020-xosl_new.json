@@ -1,9 +1,40 @@
 {
   "slug": "2020-bulkers-2020-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/2020-bulkers-2020-xosl",
-  "scraped_at": "2026-12-25T15:20:06.865216+00:00",
+  "scraped_at": "2026-12-25T21:00:03.134087+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 6,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "476253f1a9b8f4f5",
+      "author": "Trollepus",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trollepus",
+      "posted_relative": "for 4 t siden",
+      "text": "Denne aktien ligger faktisk innafor fritaksmetoden. AHTS Group Ltd. (ticker: AHTS) er innenfor fritaksmetoden, selv om selskapet er selskapsrettslig registrert på Bermuda. https://www.ahts-group.com/",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.ahts-group.com/"
+      ],
+      "char_count": 199,
+      "has_link": true
+    },
+    {
+      "key": "1591df216451a3ea",
+      "author": "FutureInvestpr",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/futureinvestpr",
+      "posted_relative": "for 2 t siden",
+      "text": "Alle visste dette kom til å skje… god jula☺️",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 44,
+      "has_link": false
+    }
+  ]
 }

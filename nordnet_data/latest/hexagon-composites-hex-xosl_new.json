@@ -1,9 +1,27 @@
 {
   "slug": "hexagon-composites-hex-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hexagon-composites-hex-xosl",
-  "scraped_at": "2026-12-25T15:23:33.742219+00:00",
+  "scraped_at": "2026-12-25T21:03:38.518288+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "a27691a8cdd1df95",
+      "author": "Takknemlighet",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/takknemlighet",
+      "posted_relative": "for 4 t siden",
+      "text": "Husk også denne og at alle busser i Argentina fra 2027 skal være Gas eller el, samt den globale avtalen med Iveco, 2027 kan bli et bra buss år for HEX https://one.busworld.org/news/agrale-argentina-and-hexagon-agility-to-equip-more-than-400-cng-buses",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [
+        "https://one.busworld.org/news/agrale-argentina-and-hexagon-agility-to-equip-more-than-400-cng-buses"
+      ],
+      "char_count": 250,
+      "has_link": true
+    }
+  ]
 }
