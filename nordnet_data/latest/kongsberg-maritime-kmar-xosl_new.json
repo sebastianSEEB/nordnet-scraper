@@ -1,9 +1,38 @@
 {
   "slug": "kongsberg-maritime-kmar-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-maritime-kmar-xosl",
-  "scraped_at": "2026-12-25T07:30:25.531173+00:00",
+  "scraped_at": "2026-12-25T14:20:39.935707+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "93d6a8feed727d39",
+      "author": "Bakken100",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bakken100",
+      "posted_relative": "for 5 t siden",
+      "text": "Vi går en mørk tid i vente for Oslo Børs, har man på litt lange briller og tenker historisk. Spørsmålet er om KMAR blir en av kvega",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 131,
+      "has_link": false
+    },
+    {
+      "key": "bb435702150bfb39",
+      "author": "@Bakken100",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bakken100",
+      "posted_relative": null,
+      "text": "Fortell oss uvitende, hva er det som gjør at det blir en \"mørk tid i vente for Oslo Børs\"?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 90,
+      "has_link": false
+    }
+  ]
 }

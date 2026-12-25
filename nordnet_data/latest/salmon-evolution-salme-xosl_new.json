@@ -1,9 +1,25 @@
 {
   "slug": "salmon-evolution-salme-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/salmon-evolution-salme-xosl",
-  "scraped_at": "2026-12-25T07:33:49.674537+00:00",
+  "scraped_at": "2026-12-25T14:24:04.742397+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "82dc258d367c1ff6",
+      "author": "Eiffelpower",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/eiffelpower",
+      "posted_relative": "for 4 t siden",
+      "text": "https://www.landbasedaq.no/aktuelt-landbasert-salmon-evolution/13-tonn-slam-gikk-urenset-ut-fra-salmon-evolution/2228943",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.landbasedaq.no/aktuelt-landbasert-salmon-evolution/13-tonn-slam-gikk-urenset-ut-fra-salmon-evolution/2228943"
+      ],
+      "char_count": 120,
+      "has_link": true
+    }
+  ]
 }

@@ -1,9 +1,55 @@
 {
   "slug": "hexagon-composites-hex-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hexagon-composites-hex-xosl",
-  "scraped_at": "2026-12-25T07:30:36.691198+00:00",
+  "scraped_at": "2026-12-25T14:20:51.593388+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "5c3133826dbf0a25",
+      "author": "Takknemlighet",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/takknemlighet",
+      "posted_relative": "for 1 t siden",
+      "text": "Spennende, blir mange busser som trenger system fra HEX https://lnkd.in/p/eCWG4xsF",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [
+        "https://lnkd.in/p/eCWG4xsF"
+      ],
+      "char_count": 82,
+      "has_link": true
+    },
+    {
+      "key": "d1c67ddbd1443783",
+      "author": "Frode Hagen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/frode-hagen",
+      "posted_relative": "for 4 t siden",
+      "text": "Kor lenge har du tenkt å leve? Bedre å sette penga inn på Nordnets sparekonto. Jeg har en avkastning på -65% , var på tide å våkne",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 130,
+      "has_link": false
+    },
+    {
+      "key": "b552fd35e98aa3d2",
+      "author": "LarsEInvest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/larseinvest",
+      "posted_relative": "for 3 t siden",
+      "text": "· Det var da svært leit å høre. Håper du finner bedre avkastning på pengene dine, uansett hvor de er plassert. God jul. 🎄🎄🎄",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 123,
+      "has_link": false
+    }
+  ]
 }

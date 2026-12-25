@@ -1,9 +1,25 @@
 {
   "slug": "elkem-elk-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/elkem-elk-xosl",
-  "scraped_at": "2026-12-25T07:28:52.984628+00:00",
+  "scraped_at": "2026-12-25T14:19:06.062558+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "67cf373c3d7ee2da",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": null,
+      "text": "21. des. I FA idag; DNB Carnegies anbefalte portefølje består nå av følgende aksjer: Mowi, B2 Impact, SalMar, Nordic Semiconductor, Elkem, Kongsberg, Kitron, Vår Energi og Paratus.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7
+      ],
+      "links": [],
+      "char_count": 180,
+      "has_link": false
+    }
+  ]
 }

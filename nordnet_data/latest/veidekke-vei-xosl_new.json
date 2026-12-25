@@ -1,9 +1,41 @@
 {
   "slug": "veidekke-vei-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/veidekke-vei-xosl",
-  "scraped_at": "2026-12-25T07:29:51.535166+00:00",
+  "scraped_at": "2026-12-25T14:20:04.761335+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "49d17bd338404db0",
+      "author": "Kong__kurs",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kong__kurs",
+      "posted_relative": null,
+      "text": "21. des. Alle andre bortsett fra AF går jo konk så alt faller på disse to 👍",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 75,
+      "has_link": false
+    },
+    {
+      "key": "7a96fa06e5b710c0",
+      "author": "AlloNo",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/allono",
+      "posted_relative": null,
+      "text": "21. des. Innsidekjøp idag, nærmest på ATH. Kjempesterkt signal.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        1
+      ],
+      "links": [],
+      "char_count": 63,
+      "has_link": false
+    }
+  ]
 }

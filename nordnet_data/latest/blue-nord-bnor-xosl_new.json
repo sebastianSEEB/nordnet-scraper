@@ -1,9 +1,39 @@
 {
   "slug": "blue-nord-bnor-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/blue-nord-bnor-xosl",
-  "scraped_at": "2026-12-25T07:28:01.153775+00:00",
+  "scraped_at": "2026-12-25T14:18:11.816377+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "174fbbd20c960278",
+      "author": "Brura",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/brura",
+      "posted_relative": null,
+      "text": "21. des. I år eller tidlig neste år. Noe som må ordnes først!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 61,
+      "has_link": false
+    },
+    {
+      "key": "8e4b67badc567628",
+      "author": "HrBrunner",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hrbrunner",
+      "posted_relative": null,
+      "text": "21. des. Når skjer sammenslåingen med Vår?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        4
+      ],
+      "links": [],
+      "char_count": 42,
+      "has_link": false
+    }
+  ]
 }

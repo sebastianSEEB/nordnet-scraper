@@ -1,9 +1,69 @@
 {
   "slug": "okea-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/okea-xosl",
-  "scraped_at": "2026-12-25T07:30:40.280731+00:00",
+  "scraped_at": "2026-12-25T14:20:55.565050+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "1fd44b3c2829a940",
+      "author": "Dolfi",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dolfi",
+      "posted_relative": null,
+      "text": "21. des. Siden oljeprisen begyngte sin opptur så har Okea stått stille, litt rart! selv i dag er den i minus mens andre oljeselskap er i 2-3 % pluss",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 148,
+      "has_link": false
+    },
+    {
+      "key": "712e9d57a5139e23",
+      "author": "montecarlosim",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/montecarlosim",
+      "posted_relative": null,
+      "text": "21. des. Hei! Finnes det noen vurderinger av forventet utbytte 2027?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 68,
+      "has_link": false
+    },
+    {
+      "key": "60abeafc069e6464",
+      "author": "Wangerang",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/wangerang",
+      "posted_relative": null,
+      "text": "21. des. 1kr i Q1 & Q2. Q3 avgjøres når den tid kommer.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 55,
+      "has_link": false
+    },
+    {
+      "key": "5f99f1524e2ac408",
+      "author": "Willern",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/willern",
+      "posted_relative": null,
+      "text": "21. des. Dette går trått….😅",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 27,
+      "has_link": false
+    }
+  ]
 }

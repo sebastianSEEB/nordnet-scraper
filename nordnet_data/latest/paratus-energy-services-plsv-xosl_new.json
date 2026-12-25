@@ -1,25 +1,57 @@
 {
   "slug": "paratus-energy-services-plsv-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/paratus-energy-services-plsv-xosl",
-  "scraped_at": "2026-12-25T07:29:18.570229+00:00",
+  "scraped_at": "2026-12-25T14:19:31.592816+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "bd83673cad1b51ff",
-      "author": "Jeppemann",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jeppemann",
+      "key": "5be8f8a4ee4c403a",
+      "author": "Utbyttejeger",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/utbyttejeger",
       "posted_relative": null,
-      "text": "21. des. Fredag 18. desember kl. 15.38 rapporterte bransjeavisen Upstream at Seagems forventer at ytterligere fem fartøy vil få fornyet sine kontrakter med Petrobras i nær fremtid. Dette er også omtalt i brasilianske medier. ￼ Det er forventningen om ytterligere fem kontrakter som er ny, ikke den tidligere annonserte Jade-kontrakten.",
+      "text": "21. des. https://www.finansavisen.no/energi/2026/12/20/8396014/norsk-oljeservicenaering-moter-na-en-helt-ny-virkelighet",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        7,
-        6
+        3,
+        1
+      ],
+      "links": [
+        "https://www.finansavisen.no/energi/2026/12/20/8396014/norsk-oljeservicenaering-moter-na-en-helt-ny-virkelighet"
+      ],
+      "char_count": 119,
+      "has_link": true
+    },
+    {
+      "key": "6d8b5c74c412b47f",
+      "author": "Utbyttejeger",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/utbyttejeger",
+      "posted_relative": null,
+      "text": "21. des. · Endret Som jeg har nevnt før - Petrobras øker aktiviteten rimelig heavy fremover. Det vil øke behovet fór rørleggingsfartøy med rundt 17% i et marked som allerede er dritstramt. Nye tendere vil bli lagt ut på nyåret hvor Seagems kommer til å by inn de 5 PLSV som blir ledige i 2028. Med det bakteppet er det jo ikke urimelig at de kan gå ut å si at de forventer nye lange kontrakter på kvintetten 👌. Og de kommer til å forlange rater godt over dagens..",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
       ],
       "links": [],
-      "char_count": 335,
+      "char_count": 463,
+      "has_link": false
+    },
+    {
+      "key": "540d5b4fb5067c55",
+      "author": "ks1977",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
+      "posted_relative": null,
+      "text": "21. des. Dårlig gjort av de å ikke nevne Paratus, men desto bedre at du plukket det opp :) Kort oppsummert;  \"I Brasil-bassenget løftes altså investeringsvolumene innenfor flere offshoresegmenter, mens utviklingen samlet sett peker i motsatt retning på norsk sokkel\"",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 266,
       "has_link": false
     }
   ]
