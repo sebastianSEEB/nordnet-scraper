@@ -1,9 +1,25 @@
 {
   "slug": "selvaag-bolig-sbo-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/selvaag-bolig-sbo-xosl",
-  "scraped_at": "2026-12-26T14:00:21.066181+00:00",
+  "scraped_at": "2026-12-26T18:38:56.209515+00:00",
   "first_run": false,
-  "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "004f31e86a441eac",
+      "author": "bygdemann18",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bygdemann18",
+      "posted_relative": "for 1 t siden",
+      "text": "\"EiendomsMegler 1 er eiendomsmegleren og Selvaag Bolig er utbyggeren som har solgt flest boliger denne perioden.\" fra nyhestmeldingen 23.12 om boligsalget siste to måneder. Midt oppe i elendigheten, er det vel et snev av positivt at Selvaag er utbyggeren som har solgt flest boliger?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 283,
+      "has_link": false
+    }
+  ]
 }
