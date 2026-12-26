@@ -1,9 +1,56 @@
 {
   "slug": "kongsberg-gruppen-kog-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-gruppen-kog-xosl",
-  "scraped_at": "2026-12-26T01:01:47.731829+00:00",
+  "scraped_at": "2026-12-26T06:59:58.182296+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "a5185466ca255368",
+      "author": "19Hilu",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/19hilu",
+      "posted_relative": "for 4 t siden",
+      "text": "· ”yksi peruste pudottaa ohjus juuri Pyhäjärven Havukkamäkeen oli reitille osuva Haapajärven ammusvarikko.” https://yle.fi/a/74-20264002?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp Ja sen jäkeen: https://yle.fi/a/74-20264022?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp Eikö edes voisi lähettää laskua aiheutuneista kuluista?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://yle.fi/a/74-20264002?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp",
+        "https://yle.fi/a/74-20264022?utm_source=social-media-share&utm_medium=social&utm_campaign=ylefiapp"
+      ],
+      "char_count": 376,
+      "has_link": true
+    },
+    {
+      "key": "6e8b0943c223b140",
+      "author": "Stingray1965",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stingray1965",
+      "posted_relative": "for 1 t siden",
+      "text": "Noen som har lest denne? https://e24.no/boers-og-finans/i/g30vx1/forvalternes-nyttaarsraketter-for-2027-hoey-oppside?utm_source=iosapp&utm_medium=share",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://e24.no/boers-og-finans/i/g30vx1/forvalternes-nyttaarsraketter-for-2027-hoey-oppside?utm_source=iosapp&utm_medium=share"
+      ],
+      "char_count": 151,
+      "has_link": true
+    },
+    {
+      "key": "71684156d283b82a",
+      "author": "Symfoni",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/symfoni",
+      "posted_relative": "for 21 t siden",
+      "text": "Julaften sa USAs president Donald Trump at han i løpet av noen uker vil avgjøre om USA skal starte en militæroperasjon mot Cuba. (NTB) Vis 1 kommentar til",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 154,
+      "has_link": false
+    }
+  ]
 }
