@@ -1,9 +1,38 @@
 {
   "slug": "norsk-hydro-nhy-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norsk-hydro-nhy-xosl",
-  "scraped_at": "2026-12-26T18:37:24.000627+00:00",
+  "scraped_at": "2026-12-26T22:37:28.214824+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "a36f599911033989",
+      "author": "Ingoinst",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ingoinst",
+      "posted_relative": "for 1 t siden",
+      "text": "· Oksidprisen er høg, og det går fryktelig mykje oksid og lite supply. …skal ein tjene gryn her må ein vere tålmodig. Fin kurs å kjøpe på.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 138,
+      "has_link": false
+    },
+    {
+      "key": "749374a25925569d",
+      "author": "Kjøpdippen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kjpdippen",
+      "posted_relative": "for 2 t siden",
+      "text": "Det går tregt her!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 18,
+      "has_link": false
+    }
+  ]
 }

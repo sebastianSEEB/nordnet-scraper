@@ -1,25 +1,28 @@
 {
   "slug": "elopak-elo-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/elopak-elo-xosl",
-  "scraped_at": "2026-12-26T18:35:28.420657+00:00",
+  "scraped_at": "2026-12-26T22:35:38.173463+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
   "new_posts_count": 1,
   "posts": [
     {
-      "key": "bf85d6b0a037eae2",
-      "author": "hengslet",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hengslet",
+      "key": "801971a2b3e845ed",
+      "author": "Raten",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/raten",
       "posted_relative": null,
-      "text": "22. des. Innlegget er slettet. Vis 1 kommentar til",
+      "text": "22. des. Refleksjon for året : https://www.elopak.com/news/2026/2026-year-in-review-by-elopak-ceo-hakon-volldal/",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        3
+        4,
+        1
       ],
-      "links": [],
-      "char_count": 50,
-      "has_link": false
+      "links": [
+        "https://www.elopak.com/news/2026/2026-year-in-review-by-elopak-ceo-hakon-volldal/"
+      ],
+      "char_count": 112,
+      "has_link": true
     }
   ]
 }
