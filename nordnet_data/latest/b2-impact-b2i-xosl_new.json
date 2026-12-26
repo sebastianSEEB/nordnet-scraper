@@ -1,9 +1,41 @@
 {
   "slug": "b2-impact-b2i-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/b2-impact-b2i-xosl",
-  "scraped_at": "2026-12-26T06:57:32.741788+00:00",
+  "scraped_at": "2026-12-26T13:55:55.993355+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "eb70507914460471",
+      "author": "HoleInOne1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/holeinone1",
+      "posted_relative": null,
+      "text": "22. des. Telenor og SpareBank 1 SMN er vel gode alternativer, men er ikke mange som kan vise til samme utbyttevekst som B2I de siste årene.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 139,
+      "has_link": false
+    },
+    {
+      "key": "5a00c0464eac80ed",
+      "author": "Boffa72",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/boffa72",
+      "posted_relative": null,
+      "text": "22. des. · Endret Er det noen andre selskaper som gir noe i nærheten av utbyttene som B2I , stabilt over flere år ??",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        1
+      ],
+      "links": [],
+      "char_count": 116,
+      "has_link": false
+    }
+  ]
 }

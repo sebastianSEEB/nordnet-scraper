@@ -1,9 +1,23 @@
 {
   "slug": "zaptec-zap-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/zaptec-zap-xosl",
-  "scraped_at": "2026-12-26T06:56:45.308591+00:00",
+  "scraped_at": "2026-12-26T13:55:05.390701+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "fa0c348e3c112541",
+      "author": "MagnusFB",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/magnusfb",
+      "posted_relative": "for 2 t siden",
+      "text": "Jeg skjønner ikke helt hvorfor dette er negativt?",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 49,
+      "has_link": false
+    }
+  ]
 }

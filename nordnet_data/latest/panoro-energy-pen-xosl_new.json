@@ -1,9 +1,23 @@
 {
   "slug": "panoro-energy-pen-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/panoro-energy-pen-xosl",
-  "scraped_at": "2026-12-26T06:56:52.537509+00:00",
+  "scraped_at": "2026-12-26T13:55:13.267093+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "ecbda21760f39f3d",
+      "author": "bigstein",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bigstein",
+      "posted_relative": "for 7 min siden",
+      "text": "Athina VLCC 300K + dwt currently loading at Ceiba. More than likely panoros lifting… The AIS has strengthened our ATHINA lead considerably this morning. Wingo Marine independently places her at the Ceiba field at 07:09 UTC, ShipFinder now shows her moving at just 1.2 knots in the immediate vicinity of the FPSO, with draught still reported as 11.3m. I’d now say Ceiba is very likely her intended call. The actual lifting and whether it is Panoro’s cargo remain unconfirmed. lifting capacity bss her current draft 1,100,000-1,300,000 barrels.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 542,
+      "has_link": false
+    }
+  ]
 }

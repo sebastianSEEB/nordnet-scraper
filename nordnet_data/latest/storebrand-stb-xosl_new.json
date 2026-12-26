@@ -1,9 +1,23 @@
 {
   "slug": "storebrand-stb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/storebrand-stb-xosl",
-  "scraped_at": "2026-12-26T07:00:27.620495+00:00",
+  "scraped_at": "2026-12-26T13:59:03.508826+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "e6f4192a313a75be",
+      "author": "AaronTheCat",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aaronthecat",
+      "posted_relative": null,
+      "text": "22. des. Kursen har steget fra ca 196,- til dagens 204,- Jeg burde gått inn 16 desember da jeg vurderte det",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 107,
+      "has_link": false
+    }
+  ]
 }

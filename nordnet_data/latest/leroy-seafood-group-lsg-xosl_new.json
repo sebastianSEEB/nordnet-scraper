@@ -1,9 +1,42 @@
 {
   "slug": "leroy-seafood-group-lsg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/leroy-seafood-group-lsg-xosl",
-  "scraped_at": "2026-12-26T06:57:07.451437+00:00",
+  "scraped_at": "2026-12-26T13:55:29.130257+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "010bc15b84abcd12",
+      "author": "Renteisten",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/renteisten",
+      "posted_relative": null,
+      "text": "22. des. https://ilaks.no/hvis-det-blir-et-laksecomeback-neste-ar-hvilken-hest-skal-en-satse-pa/",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [
+        "https://ilaks.no/hvis-det-blir-et-laksecomeback-neste-ar-hvilken-hest-skal-en-satse-pa/"
+      ],
+      "char_count": 96,
+      "has_link": true
+    },
+    {
+      "key": "fb8d7a6614fa9975",
+      "author": "Renteisten",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/renteisten",
+      "posted_relative": null,
+      "text": "22. des. Jada. Her sitter det mange som har satset på laks før skatten kom. Disse er lei og vil ut. Som vanlig selger små aksjonærer seg for billig ut, når ting går tregt. Men ser man på underliggende verdier, utbytte og forstår at kursen snart skal opp på grunn av hele bildet i Norge. Altså slutten på oljealderen, behov for solide selskap osv så er fisk nettopp plasseringen man nå bør øke i.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 395,
+      "has_link": false
+    }
+  ]
 }

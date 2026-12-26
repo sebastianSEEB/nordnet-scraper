@@ -1,9 +1,70 @@
 {
   "slug": "kongsberg-automotive-koa-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-automotive-koa-xosl",
-  "scraped_at": "2026-12-26T07:02:22.266835+00:00",
+  "scraped_at": "2026-12-26T14:01:05.799942+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "6d166fbaf3b04cef",
+      "author": "PF1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pf1",
+      "posted_relative": null,
+      "text": "22. des. · Endret Da er det nytt forsøk på brudd opp gjennom 2,115,som gir kortsiktig,mellomlangsiktig og langsiktig kjøpssignal utfra rektangelformasjoner.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        26,
+        1
+      ],
+      "links": [],
+      "char_count": 156,
+      "has_link": false
+    },
+    {
+      "key": "0ced261e9f600c9a",
+      "author": "Nordboer",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nordboer",
+      "posted_relative": null,
+      "text": "22. des. De det ja!! Økning hvor omsetningen det første kvarteret er som omsetning til lunsj på andre dager.... Ingen som klør etter rakettemojien vel? 🤭",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        9,
+        2
+      ],
+      "links": [],
+      "char_count": 153,
+      "has_link": false
+    },
+    {
+      "key": "2a10c88bf1010189",
+      "author": "Vil du bli millionær",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vil-du-bli-millionr",
+      "posted_relative": null,
+      "text": "22. des. Nei, hold den unna! Vi får tidsnok oppmerksomhet uten den 👍",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        7
+      ],
+      "links": [],
+      "char_count": 68,
+      "has_link": false
+    },
+    {
+      "key": "c46e41b24cbdd968",
+      "author": "AliRS",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alirs",
+      "posted_relative": "for 1 t siden",
+      "text": "· Wohoo",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 7,
+      "has_link": false
+    }
+  ]
 }

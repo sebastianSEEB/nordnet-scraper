@@ -1,9 +1,25 @@
 {
   "slug": "solstad-maritime-soma-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/solstad-maritime-soma-xosl",
-  "scraped_at": "2026-12-26T07:00:34.870029+00:00",
+  "scraped_at": "2026-12-26T13:59:12.235447+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "e3444e46a94f7b7e",
+      "author": "Spartan_",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/spartan-1",
+      "posted_relative": null,
+      "text": "22. des. 90-97 øre",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 18,
+      "has_link": false
+    }
+  ]
 }
