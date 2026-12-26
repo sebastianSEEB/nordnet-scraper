@@ -1,9 +1,39 @@
 {
   "slug": "norwegian-air-shuttle-nas-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norwegian-air-shuttle-nas-xosl",
-  "scraped_at": "2026-12-25T21:01:06.411816+00:00",
+  "scraped_at": "2026-12-26T00:58:22.854139+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "7e71eb2e120ec07d",
+      "author": "Mona-Liisa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mona-liisa",
+      "posted_relative": "for 1 døgn siden",
+      "text": "· Oj, nå var det visst en hendelse i går kveld fra Gardermoen til Tromsø, avgangen måtte avbrytes etter et smell i den ene motoren og alle passagerer måtte bookes om Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        4
+      ],
+      "links": [],
+      "char_count": 185,
+      "has_link": false
+    },
+    {
+      "key": "b7d1b6931920663b",
+      "author": "kilkenny72",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kilkenny72",
+      "posted_relative": "for 2 t siden",
+      "text": "Ikke noen stor nyhet, og heller ikke noe unormalt, at et fly må avbryte grunnet feil, eller en fugl har blitt dratt inn i motoren. Skjer nok oftere enn du tror og vet om.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 170,
+      "has_link": false
+    }
+  ]
 }

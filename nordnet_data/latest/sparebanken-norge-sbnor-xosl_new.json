@@ -1,9 +1,25 @@
 {
   "slug": "sparebanken-norge-sbnor-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sparebanken-norge-sbnor-xosl",
-  "scraped_at": "2026-12-25T21:03:57.298809+00:00",
+  "scraped_at": "2026-12-26T01:01:06.667400+00:00",
   "first_run": false,
   "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "cd7ee05e59c1f0af",
+      "author": "Snøballen Invest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/snballen-invest",
+      "posted_relative": null,
+      "text": "21. des. Negativt for bankene, positivt for forbrukerne. https://e24.no/norsk-oekonomi/i/GPQKwJ/dom-i-hoeyesterett-bedragerioffer-faar-erstatning-fra-banken",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://e24.no/norsk-oekonomi/i/GPQKwJ/dom-i-hoeyesterett-bedragerioffer-faar-erstatning-fra-banken"
+      ],
+      "char_count": 156,
+      "has_link": true
+    }
+  ]
 }

@@ -1,22 +1,24 @@
 {
   "slug": "hunter-group-hunt-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/hunter-group-hunt-xoas",
-  "scraped_at": "2026-12-25T21:04:22.962206+00:00",
+  "scraped_at": "2026-12-26T01:01:32.720120+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
+  "total_posts_on_page": 7,
   "new_posts_count": 1,
   "posts": [
     {
-      "key": "a40af863e1042a51",
-      "author": "Triumph1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/triumph1",
-      "posted_relative": "for 3 t siden · Endret",
-      "text": "DHT Puma har forlatt Sidir Kerir. 2026-12-25 17:32 (UTC+2) Draught 21,1  Tips: Far east",
+      "key": "d256b5a51dcaee43",
+      "author": "Nunez",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nunez",
+      "posted_relative": "for 3 t siden",
+      "text": "DHT Puma har forlatt oljeterminalen Sidi Kerir i 12,3 knop med en rapportert dypgang på 21,1 meter, mot tidligere registreringer på 11 og 16,5 meter. Ain Sukhna og Sidi Kerir er koblet sammen gjennom SUMED-rørledningen, hvor råolje transporteres fra Rødehavet til Middelhavet for lasting og videre eksport. Mye tyder derfor på at Puma kan ha lastet råolje og seilt videre på selve tilbakeleveringsdagen. Dette er spesielt relevant ettersom Hunter bestrider tilbakeleveringen på grunn av nettopp lastetilstand og geografisk posisjon.",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        1
+      ],
       "links": [],
-      "char_count": 87,
+      "char_count": 532,
       "has_link": false
     }
   ]
