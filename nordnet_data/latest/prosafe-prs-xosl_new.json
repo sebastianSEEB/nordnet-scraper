@@ -1,9 +1,42 @@
 {
   "slug": "prosafe-prs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/prosafe-prs-xosl",
-  "scraped_at": "2026-12-27T09:45:18.452856+00:00",
+  "scraped_at": "2026-12-27T16:51:19.325659+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "598ec6678a299cb5",
+      "author": "GullBull",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gullbull",
+      "posted_relative": null,
+      "text": "23. des. https://www.maritimemagazines.com/offshore-engineer/202611/petrobrass-next-rig-round/ Hyggelig lesning - skal bli mye jobb i denne regionen i kommende år!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        16
+      ],
+      "links": [
+        "https://www.maritimemagazines.com/offshore-engineer/202611/petrobrass-next-rig-round/"
+      ],
+      "char_count": 163,
+      "has_link": true
+    },
+    {
+      "key": "6c2df1098e3fe013",
+      "author": "alex70",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alex70",
+      "posted_relative": null,
+      "text": "23. des. Hvordan er åpningstidene i jul og nytt år på børsen ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 62,
+      "has_link": false
+    }
+  ]
 }

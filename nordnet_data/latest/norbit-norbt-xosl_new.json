@@ -1,9 +1,40 @@
 {
   "slug": "norbit-norbt-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norbit-norbt-xosl",
-  "scraped_at": "2026-12-27T09:40:02.273510+00:00",
+  "scraped_at": "2026-12-27T16:45:59.230508+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "f4adb3f5715217bd",
+      "author": "Inbestor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/inbestor",
+      "posted_relative": null,
+      "text": "23. des. · Endret Gjentatte bestillinger det sterkeste beviset på at et produkt har funnet sin plass i markedet. Gratulerer Norbit til 180 Mkr order 📈📈",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        25
+      ],
+      "links": [],
+      "char_count": 151,
+      "has_link": false
+    },
+    {
+      "key": "c3e6e6181d2cd729",
+      "author": "maggaa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/maggaa",
+      "posted_relative": null,
+      "text": "23. des. · Endret Julegave fra NORBIT med ny ordre på 180mill, planlagt levering begynner i Mars 27.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        15
+      ],
+      "links": [],
+      "char_count": 100,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,41 @@
 {
   "slug": "yara-international-yar-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/yara-international-yar-xosl",
-  "scraped_at": "2026-12-27T09:43:19.722165+00:00",
+  "scraped_at": "2026-12-27T16:49:19.024586+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "1478dd6468df607d",
+      "author": "Aktivist Guri",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aktivist-guri",
+      "posted_relative": null,
+      "text": "23. des. · Endret Synnes folk bør selge seg ut jeg da  kan jeg få kjøpt litt ekstra for billig peng",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 99,
+      "has_link": false
+    },
+    {
+      "key": "98b1834e59c272b7",
+      "author": "Iwin",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/iwin",
+      "posted_relative": null,
+      "text": "23. des. Hva er argumentene mot at denne er nyttårsrakett?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 58,
+      "has_link": false
+    }
+  ]
 }

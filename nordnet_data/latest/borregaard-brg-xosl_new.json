@@ -1,22 +1,39 @@
 {
   "slug": "borregaard-brg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/borregaard-brg-xosl",
-  "scraped_at": "2026-12-27T09:42:31.861673+00:00",
+  "scraped_at": "2026-12-27T16:48:30.476483+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "acacbf4a63faef1c",
-      "author": "Rentesrente",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rentesrente",
-      "posted_relative": "for 1 t siden",
-      "text": "Hans Thrane Nielsen, dyktig Storebrand-forvalter, anbefaler BRG. \" Borregaard driver fortsatt veldig godt, og er repriset ned fra P/E 25x til P/E 15x i løpet av de siste fire år. Selskapet bør klare noe over 10 kroner i EPS både i 2027 og 2028, \"sier han til Finansavisen.",
+      "key": "0c975c374bbc7e7b",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": null,
+      "text": "23. des. Ja ned ca. 19% hittil i år. Betyr jo da potensiale tenker jeg eller ?",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        1
+      ],
       "links": [],
-      "char_count": 272,
+      "char_count": 78,
+      "has_link": false
+    },
+    {
+      "key": "680a78e05f4aeccc",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": null,
+      "text": "23. des. Kan BRG bli en joker i 2027 ? Hva tenker du ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 54,
       "has_link": false
     }
   ]

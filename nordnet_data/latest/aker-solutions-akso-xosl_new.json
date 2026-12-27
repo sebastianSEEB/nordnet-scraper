@@ -1,9 +1,38 @@
 {
   "slug": "aker-solutions-akso-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/aker-solutions-akso-xosl",
-  "scraped_at": "2026-12-27T09:40:21.445238+00:00",
+  "scraped_at": "2026-12-27T16:46:18.671601+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 5,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "8b4c1a372273d11a",
+      "author": "Bøtten",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/btten",
+      "posted_relative": "for 4 t siden",
+      "text": "«Arbeiderne i Aker Solutions Stord har i flere dager bodd i brakker uten mulighet til å vaske hendene og trekke ned på do.» Ned 5kr ved åpning da??",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 147,
+      "has_link": false
+    },
+    {
+      "key": "f5a97443becf724a",
+      "author": "tospann",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tospann",
+      "posted_relative": null,
+      "text": "23. des. Tror Akso blir meget sterk i 2027 Mye godt på gang, og ordreboka er så det holder",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 90,
+      "has_link": false
+    }
+  ]
 }

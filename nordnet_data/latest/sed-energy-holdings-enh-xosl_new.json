@@ -1,25 +1,37 @@
 {
   "slug": "sed-energy-holdings-enh-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sed-energy-holdings-enh-xosl",
-  "scraped_at": "2026-12-27T09:40:46.385935+00:00",
+  "scraped_at": "2026-12-27T16:46:44.623439+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "total_posts_on_page": 10,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "8b2b713be4900c19",
-      "author": "Levebrød",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/levebrd",
+      "key": "de1c692bce628281",
+      "author": "Capt Willy",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/capt-willy",
       "posted_relative": null,
-      "text": "23. des. Innlegget er slettet.",
+      "text": "23. des. Noen hamstrer aksjer.  synd det er vanskelig å få tak i komplett aksjonær liste.,",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        14,
-        1
+        9
       ],
       "links": [],
-      "char_count": 30,
+      "char_count": 90,
+      "has_link": false
+    },
+    {
+      "key": "915eae37046248a3",
+      "author": "Christoffer99",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/christoffer99",
+      "posted_relative": "for 5 t siden",
+      "text": "Forståelig, men når det annonseres er man for sein til festen hva gjelder kursutvikling!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 88,
       "has_link": false
     }
   ]

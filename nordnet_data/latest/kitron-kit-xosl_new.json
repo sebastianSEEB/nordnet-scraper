@@ -1,9 +1,53 @@
 {
   "slug": "kitron-kit-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kitron-kit-xosl",
-  "scraped_at": "2026-12-27T09:39:39.232091+00:00",
+  "scraped_at": "2026-12-27T16:45:35.101436+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 5,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "1e1f7a135d211bea",
+      "author": "Aktivist Guri",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aktivist-guri",
+      "posted_relative": null,
+      "text": "23. des. Noen som kjøper med iceberg metoden muligens stor fisk 🐟",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        8
+      ],
+      "links": [],
+      "char_count": 65,
+      "has_link": false
+    },
+    {
+      "key": "b9d2c868e9e5b864",
+      "author": "Shaqz",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/shaqz",
+      "posted_relative": null,
+      "text": "23. des. Er det noen nyheter som ikke er annonsert?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 51,
+      "has_link": false
+    },
+    {
+      "key": "20cc2bdc8ded7cf3",
+      "author": "gahle",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gahle",
+      "posted_relative": "for 3 t siden",
+      "text": "Mener vi snart passerer 100. Godt nytt år",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 41,
+      "has_link": false
+    }
+  ]
 }

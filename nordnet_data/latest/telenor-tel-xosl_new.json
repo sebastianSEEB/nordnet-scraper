@@ -1,9 +1,36 @@
 {
   "slug": "telenor-tel-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/telenor-tel-xosl",
-  "scraped_at": "2026-12-27T09:43:04.034731+00:00",
+  "scraped_at": "2026-12-27T16:49:02.648076+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "6b1ecda44b4f00e6",
+      "author": "Gatornor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gatornor",
+      "posted_relative": null,
+      "text": "23. des. Velkommen inn i varmen. Telenor er en stabil levrandør",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 63,
+      "has_link": false
+    },
+    {
+      "key": "ee349920e3d296a1",
+      "author": "Gatornor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gatornor",
+      "posted_relative": null,
+      "text": "23. des. Kongsberg Maritime uten tvil",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 37,
+      "has_link": false
+    }
+  ]
 }
