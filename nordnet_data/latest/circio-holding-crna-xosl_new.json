@@ -1,98 +1,42 @@
 {
   "slug": "circio-holding-crna-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/circio-holding-crna-xosl",
-  "scraped_at": "2026-12-27T16:48:46.494324+00:00",
+  "scraped_at": "2026-12-27T21:15:45.323610+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 6,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "3bd84bd97b708795",
-      "author": "Ztrejfer",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ztrejfer",
-      "posted_relative": "for 4 t siden · Endret",
-      "text": "· En ting er naturligvis diskusjonen om forholdet mellom patenter og AI. Et annet forhold finnes i selve maskinvaren som skal håndtere AI - og her ser det ut til å komme en vesentlig endring snart: små og mellomstore bedrifter vil sent i 2027 få mulighet til å slå av AI-avhengigheten av store (og lokalt upopulære) datasentre, i og med at både AI-maskinvaremuskler og -programvare vil nå et nivå hvor det gir mening å plassere AI \"hjemme\" i bedriftens egne lokaler. Denne utviklingen hevdes å bli en virkelighet pga. Apples kommende M7 High End-maskiner. Disse brikkene er nemlig spesielt utviklet for AI. En stor del av den AI-databehandlingen som i dag foregår \"i skyen\", vil dermed kunne håndteres \"hjemme\" hos bedriftene i stedet. Dette kan naturligvis få store konsekvenser for utbyggingen av store energikrevende datasentre. Sitat: \"Because only 10% of an enterprise solution is actually AI - the other 90% is governance and process control nobody wants to talk about. And once the hardware arrives, mid-market companies will have capability that used to belong only to the top of the enterprise stack.\" De nærmere omstendighetene gjennomgås i en analyse fra en viss Dr. Errol Brandts i videoen nedenfor \"Apple Just Killed AI Data Centers\" (9:26) - og ja, videoen er jo også en reklame for hans prosjekt: på https://www.youtube.com/watch?v=UBArQl_KVzo En begeistret gjennomgang av den kommende M7-brikken som omtales i analysen, kan ses på https://www.youtube.com/watch?v=pZypOP-D7LU - Beware: inneholder produktgjennomgang!",
+      "key": "42b921796f0efd9f",
+      "author": "Hulten",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hulten",
+      "posted_relative": "for 1 t siden",
+      "text": "Interessant artikkel av Aaran Vijayakumaran om Circios samarbeidspartner Solid Biosciences, med fokus på målrettet levering, sikkerhet og produksjonsøkonomi. Han illustrerer hvordan 25 % lavere vektordose teoretisk kan gi 33 % flere pasienter per produksjonsbatch. Spennende å se hva kombinasjonen av POLARIS-101 og circVec kan tilføre. Circio er ikke omtalt i artikkelen. https://www.linkedin.com/posts/aaran-vijayakumaran-4a624a199_ive-been-particularly-interested-in-the-ugcPost-7543025614388101121-U7R4/",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        2,
+        8,
         1
       ],
       "links": [
-        "https://www.youtube.com/watch?v=UBArQl_KVzo",
-        "https://www.youtube.com/watch?v=pZypOP-D7LU"
+        "https://www.linkedin.com/posts/aaran-vijayakumaran-4a624a199_ive-been-particularly-interested-in-the-ugcPost-7543025614388101121-U7R4/"
       ],
-      "char_count": 1531,
+      "char_count": 507,
       "has_link": true
     },
     {
-      "key": "d3cfd107ec5a2a7d",
-      "author": "Modernity",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/modernity",
-      "posted_relative": "for 7 t siden",
-      "text": "KI – EN TRUSSEL ELLER EN MULIGHET FOR CIRCIO? Det har vært mange interessante innlegg i den siste tiden. Konklusjonen tror jeg kan være at man skal være forsiktig med å trekke slutninger om hvor godt andre følger med på utviklingen innen KI, basert på at de kommer til en annen konklusjon enn en selv. Vi kan være helt enige om at KI vil revolusjonere bioteknologien, samtidig som vi vurderer konsekvensene for Circio forskjellig. Når det gjelder eierskap til oppfinnelser utviklet av KI, har Det europeiske patentkontoret allerede behandlet problemstillingen i DABUS-saken. Eierskap til KI-systemet gir ikke automatisk patentrettigheter til oppfinnelsen. Men la oss snu litt på problemstillingen. Dersom KI kan utvikle tusen nye legemiddelkandidater på den tiden det tidligere tok å utvikle én, hva blir da den største flaskehalsen? Kanskje nettopp teknologien som gjør det mulig å levere disse effektivt og sikkert til pasientene. KI kan foreslå en ny behandling på to uker. Men hvordan skal den på samme tid fremskaffe fem års faktiske pasientdata om effekt og bivirkninger? Dersom kunstig superintelligens blir tilgjengelig for svært mange, vil også små, innovative biotekselskaper kunne dra nytte av den. Det kan redusere enkelte av konkurransefordelene Big Pharma har gjennom sine enorme forskningsbudsjetter. Eksisterende patentrettigheter, eksperimentelle resultater, kliniske data og etablerte samarbeid kan dermed få økt strategisk betydning. Selvfølgelig kan KI også utvikle teknologi som gjør circVec overflødig. Den risikoen eksisterer absolutt. Spørsmålet er om KI først vil gjøre circVec overflødig eller gjøre behovet for circVec større enn noensinne. Å være uenig om konsekvensene av en teknologisk revolusjon er ikke det samme som å undervurdere dens omfang. Kilde – EPOs DABUS-avgjørelse 5. februar 2026 Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        7,
-        3
-      ],
-      "links": [],
-      "char_count": 1842,
-      "has_link": false
-    },
-    {
-      "key": "ac587d068bcaf506",
-      "author": "Modernity",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/modernity",
-      "posted_relative": "for 5 t siden",
-      "text": "@r0cketman Du har rett i at DABUS-saken ikke fullt ut besvarer spørsmålet om en fremtidig, helt autonom superintelligens. Dagens lovgivning er heller ikke utformet med en slik virkelighet for øye. Men resonnementet ditt reiser et annet interessant spørsmål. Dersom en superintelligens kan utvikle revolusjonerende teknologi til prisen av et firmaabonnement, og ingen nødvendigvis kan kreve eierskap til resultatet, hvorfor skulle dette være en større konkurransefordel for Big Pharma enn for Circio? Det samme gjelder patentene. KI kan tenkes å utvikle alternative løsninger som omgår eksisterende patenter. Det er imidlertid forskjell på å finne en alternativ løsning og å kopiere en patentbeskyttet teknologi. Patentvernet forsvinner ikke fordi oppfinnelsen kan gjenskapes av KI. Wiklund har for øvrig allerede berørt problemstillingen i juleintervjuet med Investornytt. Han peker blant annet på at KI kan redusere enkelte av Big Pharmas eksisterende konkurransefortrinn gjennom automatisering av ressurskrevende regulatorisk arbeid. Investornytt Jeg deler din fascinasjon for hva superintelligens kan føre til, og utelukker heller ikke de negative konsekvensene du skisserer. Men dersom superintelligens blir så revolusjonerende som du antyder, må vi kanskje også revurdere verdsettelsen av praktisk talt samtlige teknologiselskaper på verdens børser. Det er slett ikke sikkert at fremtidens største konkurransefortrinn blir å ha tilgang til intelligens. Det kan bli å eie det intelligensen trenger for å skape kommersielle verdier.",
+      "key": "89520faa07e8a3fc",
+      "author": "Fjar",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fjar",
+      "posted_relative": "for 48 min siden",
+      "text": "Flink er du Ole-Kristian",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         1
       ],
       "links": [],
-      "char_count": 1535,
-      "has_link": false
-    },
-    {
-      "key": "2d0315181563da23",
-      "author": "Ztrejfer",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ztrejfer",
-      "posted_relative": "for 3 t siden",
-      "text": "· Bare en ettertanke: hvis analysen er riktig, og den slags AI-krefter blir stort sett hver manns eie med disse Apple-M7-ene - så tør jeg faktisk slet ikke tenke på konsekvensene. For vil for eksempel lovgivning og eventuelle kontrollorganer (om mulig!) nå tilstrekkelig og tidsnok opp på omgangshøyd...?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 304,
-      "has_link": false
-    },
-    {
-      "key": "ba2b2dfb98619756",
-      "author": "GreatReset",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/greatreset",
-      "posted_relative": "for 5 t siden",
-      "text": "KI er et verktøy. Et vektøy brukes som et hjelpemiddel. Det \"finner ikke opp\" patentbare rettigheter. Dette går over alle støvleskafter nå.",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 139,
-      "has_link": false
-    },
-    {
-      "key": "4061a7fdf4431e71",
-      "author": "Dr Zhivago",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/dr-zhivago",
-      "posted_relative": "for 5 t siden",
-      "text": "Hva hvis aksjene eier oss ??",
-      "reply_count": 1,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 28,
+      "char_count": 24,
       "has_link": false
     }
   ]

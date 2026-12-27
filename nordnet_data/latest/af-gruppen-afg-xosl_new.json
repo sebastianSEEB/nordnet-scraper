@@ -1,9 +1,38 @@
 {
   "slug": "af-gruppen-afg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/af-gruppen-afg-xosl",
-  "scraped_at": "2026-12-27T16:49:30.852979+00:00",
+  "scraped_at": "2026-12-27T21:16:26.763706+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "8d245bcd47a8e8d7",
+      "author": "Turbokrutt",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/turbokrutt",
+      "posted_relative": "for 1 t siden",
+      "text": "Er noen som driver å kjøper og selger noen få aksjer overpriset ,derfor er kursen høy. Ikke realistisk pris.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 108,
+      "has_link": false
+    },
+    {
+      "key": "02641e453c6650cc",
+      "author": "Varpen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/varpen",
+      "posted_relative": null,
+      "text": "22. des. Hvorfor går den så bra om dagen? Ser jo temmelig mørkt ut med prosjekter framover ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 92,
+      "has_link": false
+    }
+  ]
 }
