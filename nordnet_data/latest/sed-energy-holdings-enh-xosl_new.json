@@ -1,9 +1,26 @@
 {
   "slug": "sed-energy-holdings-enh-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sed-energy-holdings-enh-xosl",
-  "scraped_at": "2026-12-27T02:08:55.564371+00:00",
+  "scraped_at": "2026-12-27T09:40:46.385935+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "8b2b713be4900c19",
+      "author": "Levebrød",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/levebrd",
+      "posted_relative": null,
+      "text": "23. des. Innlegget er slettet.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        14,
+        1
+      ],
+      "links": [],
+      "char_count": 30,
+      "has_link": false
+    }
+  ]
 }

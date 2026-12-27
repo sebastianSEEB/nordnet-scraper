@@ -1,9 +1,72 @@
 {
   "slug": "scatec-scatc-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/scatec-scatc-xosl",
-  "scraped_at": "2026-12-27T02:08:16.184046+00:00",
+  "scraped_at": "2026-12-27T09:40:05.850613+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "b51f97d21d3f1490",
+      "author": "Mr Buffet",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mr-buffet",
+      "posted_relative": null,
+      "text": "23. des. God artikkel som belyser intensjonsavtalene signert med Egypt for noen dager siden godt: https://afrex.ai/news/1243",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [
+        "https://afrex.ai/news/1243"
+      ],
+      "char_count": 124,
+      "has_link": true
+    },
+    {
+      "key": "16c8d13a97517a1c",
+      "author": "Barcelona1986",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/barcelona1986",
+      "posted_relative": null,
+      "text": "23. des. Når jeg handler via Saxo-plattformen, er det Saxo-roboten som ordner sakene til best mulig kurs, istedenfor å vise en blokk på fast kurs på nordnet.  Bare \"dumme\" systemer unngår å bruke algo-handel.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 208,
+      "has_link": false
+    },
+    {
+      "key": "6e463ad346d1af0e",
+      "author": "Hansepansen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hansepansen",
+      "posted_relative": null,
+      "text": "23. des. Hvem kjøper 1 og 1 aksje? Kurtasjen blir jo enorm…. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [],
+      "char_count": 80,
+      "has_link": false
+    },
+    {
+      "key": "544247ed436e60c2",
+      "author": "rocketball",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rocketball",
+      "posted_relative": null,
+      "text": "23. des. Hvem tørr å stå utenfor denne aksjen i denne lengre ferien",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        8
+      ],
+      "links": [],
+      "char_count": 67,
+      "has_link": false
+    }
+  ]
 }

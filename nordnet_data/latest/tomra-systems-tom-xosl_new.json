@@ -1,9 +1,41 @@
 {
   "slug": "tomra-systems-tom-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/tomra-systems-tom-xosl",
-  "scraped_at": "2026-12-27T02:07:58.137057+00:00",
+  "scraped_at": "2026-12-27T09:39:46.344650+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "8410e096935210e1",
+      "author": "Glasskår",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/glasskar",
+      "posted_relative": null,
+      "text": "23. des. God jul til alle som kjøper og holder 🎄🎆",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        26,
+        4
+      ],
+      "links": [],
+      "char_count": 49,
+      "has_link": false
+    },
+    {
+      "key": "3f9671b38bfd692e",
+      "author": "Luring4",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/luring4",
+      "posted_relative": null,
+      "text": "23. des. Nyttårsrakett 🚀🚀🚀🚀🚀🚀",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        34
+      ],
+      "links": [],
+      "char_count": 29,
+      "has_link": false
+    }
+  ]
 }

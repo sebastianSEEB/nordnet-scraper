@@ -1,9 +1,39 @@
 {
   "slug": "kongsberg-gruppen-kog-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-gruppen-kog-xosl",
-  "scraped_at": "2026-12-27T02:10:59.456595+00:00",
+  "scraped_at": "2026-12-27T09:42:56.125242+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "8f68f52677669e02",
+      "author": "Symfoni",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/symfoni",
+      "posted_relative": "for 3 t siden",
+      "text": "Tror Kongsberg Gruppen er god å ha i en stadig mer urolig verden, dessverre også inn i 2027 🚀",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6,
+        1
+      ],
+      "links": [],
+      "char_count": 93,
+      "has_link": false
+    },
+    {
+      "key": "474ac8096c1f4e7e",
+      "author": "pog",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pog",
+      "posted_relative": "for 3 t siden",
+      "text": "· Ja",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 4,
+      "has_link": false
+    }
+  ]
 }

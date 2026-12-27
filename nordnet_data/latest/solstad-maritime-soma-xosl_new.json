@@ -1,9 +1,28 @@
 {
   "slug": "solstad-maritime-soma-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/solstad-maritime-soma-xosl",
-  "scraped_at": "2026-12-27T02:11:36.285911+00:00",
+  "scraped_at": "2026-12-27T09:43:34.116001+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "d514a15a03ad67e6",
+      "author": "Metallian",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/metallian",
+      "posted_relative": null,
+      "text": "23. des. Det ryktes om skipssalg: https://osvnyheter.no/offshore-nyheter-2026-uke-52",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4,
+        2
+      ],
+      "links": [
+        "https://osvnyheter.no/offshore-nyheter-2026-uke-52"
+      ],
+      "char_count": 84,
+      "has_link": true
+    }
+  ]
 }

@@ -1,9 +1,53 @@
 {
   "slug": "dno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dno-xosl",
-  "scraped_at": "2026-12-27T02:09:38.831522+00:00",
+  "scraped_at": "2026-12-27T09:41:32.194024+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "bde67a4b09ca4072",
+      "author": "EroseN1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/erosen1",
+      "posted_relative": null,
+      "text": "23. des. · Endret Hadde jeg hatt kapital tilgjengelig hadde jeg gjort det samme . Dog er jeg stappfull med aksjer fra før, venter på utbytte så fint om kursen ikke beveger seg alt for mye opp innen den tid . Volatiliteten  du ser i olje nå er nok engang noen tomme ord fra Trump.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 279,
+      "has_link": false
+    },
+    {
+      "key": "0bab87066c5fa47b",
+      "author": "Prewia",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/prewia",
+      "posted_relative": null,
+      "text": "23. des. · Til slutt ble det ingen større oppgang i går i motsatt til andre oljeselskaper som gikk opp bra, hva som lå bak det er vanskelig å si, få se om det fortsetter ned i dag, situasjonen i Hormuz er vel fremdeles urolig.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 226,
+      "has_link": false
+    },
+    {
+      "key": "2cd60289ccaafd81",
+      "author": "Esir",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/esir",
+      "posted_relative": null,
+      "text": "23. des. Iran må bøye seg eller krige.... jeg tror de gjør begge deler men i omvendt rekkefølge.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 96,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,41 @@
 {
   "slug": "frontline-fro-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/frontline-fro-xosl",
-  "scraped_at": "2026-12-27T02:06:12.068533+00:00",
+  "scraped_at": "2026-12-27T09:37:55.981334+00:00",
   "first_run": false,
   "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "f150330b64ef632e",
+      "author": "Olavferning",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/olavferning",
+      "posted_relative": "for 18 t siden",
+      "text": "https://www.finansavisen.no/shipping/2026/12/26/8402283/nachspiel-i-tank-og-containerfrakt Noen som har tilgang? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [
+        "https://www.finansavisen.no/shipping/2026/12/26/8402283/nachspiel-i-tank-og-containerfrakt"
+      ],
+      "char_count": 132,
+      "has_link": true
+    },
+    {
+      "key": "69487015cc22a890",
+      "author": "shippinginteressert",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/shippinginteressert",
+      "posted_relative": "for 2 t siden",
+      "text": "Tja, står vel litt både og. Her er en AI-oppsummering av tank-delen av artikkelen:  DNB Carnegie-analytiker Jørgen Lian venter at VLCC-ratene kan falle ned mot 60 000 dollar dagen i første halvår 2027. Når situasjonen i Midtøsten normaliseres, blir ifølge ham avgjørende for hvor raskt det skjer. * Ratene kan holde seg høye lenger enn ventet. Lian ser få tegn til en rask løsning. Han mener flere tankaksjer fortsatt er attraktive fordi dagens rater gir svært høy inntjening, og nye forstyrrelser raskt kan løfte ratene igjen. * Flere nybygg vil etter hvert presse ratene. Høy inntjening gjør det lønnsomt å holde eldre skip i drift, så Lian venter først vesentlig mer skraping når ratene har falt betydelig. Det er åpent hvor mye konsolideringen blant VLCC-aktørene kan støtte ratene.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 786,
+      "has_link": false
+    }
+  ]
 }

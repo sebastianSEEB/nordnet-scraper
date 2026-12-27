@@ -1,9 +1,56 @@
 {
   "slug": "axactor-acr-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/axactor-acr-xosl",
-  "scraped_at": "2026-12-27T02:12:22.673908+00:00",
+  "scraped_at": "2026-12-27T09:44:20.858549+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "9adf220d62cb075b",
+      "author": "trani",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trani",
+      "posted_relative": null,
+      "text": "23. des. Nå er det vel bare et spørsmål om tid før denne tar av nordover! 🚀 Men for all del, vent gjerne til den har passert 5 kroner før dere blir interessert. Ta plass på jule-toget mens det fortsatt er billetter igjen! Kr. 5 allerede neste uke? Ikke umulig! 😉",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 262,
+      "has_link": false
+    },
+    {
+      "key": "4d0286c32d5747ed",
+      "author": "trani",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trani",
+      "posted_relative": null,
+      "text": "23. des. La den nå stige til over 5 kr slik at vi får utbytte i 2027",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 68,
+      "has_link": false
+    },
+    {
+      "key": "4f3f5535681afa88",
+      "author": "Elektrokid",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/elektrokid",
+      "posted_relative": null,
+      "text": "23. des. Teknisk ser dette veldig bra ut",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        1
+      ],
+      "links": [],
+      "char_count": 40,
+      "has_link": false
+    }
+  ]
 }
