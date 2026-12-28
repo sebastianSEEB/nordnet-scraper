@@ -1,9 +1,23 @@
 {
   "slug": "orkla-ork-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/orkla-ork-xosl",
-  "scraped_at": "2026-12-28T09:04:40.320652+00:00",
+  "scraped_at": "2026-12-28T17:19:54.114707+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "c7485ba7da28fd86",
+      "author": "ESK00",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/esk00",
+      "posted_relative": "for 2 t siden",
+      "text": "Folk trenger mat, snacks osv... Orkla tjener penger, denne bør vell bare gå oppover på sikt?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 92,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,39 @@
 {
   "slug": "storebrand-stb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/storebrand-stb-xosl",
-  "scraped_at": "2026-12-28T09:04:44.170003+00:00",
+  "scraped_at": "2026-12-28T17:19:58.267502+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "6b22e9593ab9f5b9",
+      "author": "Brandal",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/brandal",
+      "posted_relative": "for 7 t siden",
+      "text": "Når man leser om Storebrand er det som regel utelukkende positivt, er det ingenting negativt å si om selskapet som vi investorer bør være oppmerksomme på?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 154,
+      "has_link": false
+    },
+    {
+      "key": "b494e9b095a2857a",
+      "author": "kaus27",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kaus27",
+      "posted_relative": null,
+      "text": "18. des. To doble topper nylig 208kr, videre oppgang eller motstand der og videre ned??",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        3
+      ],
+      "links": [],
+      "char_count": 87,
+      "has_link": false
+    }
+  ]
 }

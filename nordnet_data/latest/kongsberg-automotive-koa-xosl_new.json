@@ -1,9 +1,39 @@
 {
   "slug": "kongsberg-automotive-koa-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-automotive-koa-xosl",
-  "scraped_at": "2026-12-28T09:06:41.462095+00:00",
+  "scraped_at": "2026-12-28T17:21:59.192447+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "7aedaa78bd54765b",
+      "author": "KristofferHJohansson",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kristofferhjohansson",
+      "posted_relative": "for 2 min siden",
+      "text": "Ja helt enig. Ser selv at det er noe som skjer her. Kan bli ei gøy reise",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 72,
+      "has_link": false
+    },
+    {
+      "key": "abebb81adb0348dc",
+      "author": "KristofferHJohansson",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kristofferhjohansson",
+      "posted_relative": "for 57 min siden",
+      "text": "Klar for 7kr per aksjer iløpet av 2027? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        3
+      ],
+      "links": [],
+      "char_count": 59,
+      "has_link": false
+    }
+  ]
 }

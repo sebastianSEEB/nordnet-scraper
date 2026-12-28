@@ -1,9 +1,72 @@
 {
   "slug": "end-r-endur-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/end-r-endur-xosl",
-  "scraped_at": "2026-12-28T09:03:10.082054+00:00",
+  "scraped_at": "2026-12-28T17:18:18.478492+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "8d21bf74f538127a",
+      "author": "Kalle1234",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kalle1234",
+      "posted_relative": "for 5 t siden",
+      "text": "https://e24.no/boers-og-finans/i/oM6vkm/de-beste-aksjene-for-2027 Petter tror på Endur fremover han.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        8,
+        1
+      ],
+      "links": [
+        "https://e24.no/boers-og-finans/i/oM6vkm/de-beste-aksjene-for-2027"
+      ],
+      "char_count": 100,
+      "has_link": true
+    },
+    {
+      "key": "fa59435d0da38297",
+      "author": "baleros",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/baleros",
+      "posted_relative": "for 2 t siden",
+      "text": "denne aksjen korrigerer  - en eller annen gang på nyåret - ned til godt under 160. Avgjort. Har  solgt og venter på en kjøpsmulighet. Historien vil gjenta seg for denne aksjen.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        1
+      ],
+      "links": [],
+      "char_count": 176,
+      "has_link": false
+    },
+    {
+      "key": "d9696c64b08820b9",
+      "author": "Righton",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/righton",
+      "posted_relative": "for 3 t siden",
+      "text": "Hva han tror på burde man ikke akkurat tillegge så mye vekt gitt track recorden hans…",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 85,
+      "has_link": false
+    },
+    {
+      "key": "ae03f878026faa53",
+      "author": "RLinv",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rlinv",
+      "posted_relative": "for 1 t siden",
+      "text": "Eller opp 175+. Ingenting er avgjort her.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 41,
+      "has_link": false
+    }
+  ]
 }
