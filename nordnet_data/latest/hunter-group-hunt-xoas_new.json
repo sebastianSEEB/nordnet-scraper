@@ -1,112 +1,52 @@
 {
   "slug": "hunter-group-hunt-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/hunter-group-hunt-xoas",
-  "scraped_at": "2026-12-28T17:19:10.131665+00:00",
+  "scraped_at": "2026-12-28T19:52:40.761156+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 7,
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "d88f9c5061fe3aa5",
-      "author": "Proffen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/proffen",
-      "posted_relative": "for 2 t siden · Endret",
-      "text": "Oppdatering DHT Puma – 28. desember: MagicPort har oppdatert profilen med AIS-data: 12,7 knop, kurs 281,3°. Destinasjon: Sidi Kerir Terminal. Status: Underveis med motor. Dette er et markant avvik fra tidligere Maasvlakte-plan. Kan tyde på retur mot Egypt, men eksakt siste signal og full last er ikke bekreftet. Dypgang mangler. Ingen dokumentert charterforlengelse. Mulige grunner: - Endret kommersiell ordre: Ny befrakter eller laste-/losseplan. - Teknisk eller operasjonelt behov: Retur til Sidi Kerir for bunkring, inspeksjon eller andre tjenester. - AIS-feil eller gammel destinasjonsregistrering: Kurs og destinasjon kan være utdatert eller feilregistrert. https://magicport.ai/vessels/tanker/dht-puma-mmsi-477913900",
+      "key": "a6279f7f4231e7ab",
+      "author": "ks1977",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
+      "posted_relative": "for 1 t siden",
+      "text": "Sidi Kerir er nok en bug skulle jeg tro - hun seiler fortsatt vestover i følge Marinetraffic (sist oppdatert for to min siden) https://www.marinetraffic.com/en/ais/details/ships/shipid:4270875",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [
-        "https://magicport.ai/vessels/tanker/dht-puma-mmsi-477913900"
+        "https://www.marinetraffic.com/en/ais/details/ships/shipid:4270875"
       ],
-      "char_count": 723,
+      "char_count": 192,
       "has_link": true
     },
     {
-      "key": "f47c2e52436ad258",
-      "author": "IFTRABW",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/iftrabw",
-      "posted_relative": "for 1 t siden",
-      "text": "Goldman Sacks: ut i fra hva jeg leser låner de aksjer som jeg antar betyr at de skal shorte. Noen erfarne som kan uttale seg om dette? Vis 1 kommentar til",
+      "key": "7d13edac2b653a4a",
+      "author": "HoleInOne1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/holeinone1",
+      "posted_relative": "for 58 min siden",
+      "text": "To skip, to kontrakter, og begge er ute innen mars. Hva er det egentlig man betaler for i HUNT etter det, utenom kontantene og et søksmål?",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        2
+        1
       ],
       "links": [],
-      "char_count": 154,
+      "char_count": 138,
       "has_link": false
     },
     {
-      "key": "221c72f020dd7fc7",
-      "author": "Mr Brolin",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mr-brolin",
-      "posted_relative": "for 1 t siden",
-      "text": "· Nå tør jeg ikke sitte lenger med en så stor posisjon Solgte av drøyt halvparten for å sikre gevinst.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 102,
-      "has_link": false
-    },
-    {
-      "key": "5630c864f8969989",
-      "author": "Triumph1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/triumph1",
-      "posted_relative": "for 55 min siden",
-      "text": "Du får ikke tips fra shortere lengre her, de har dekket seg inn og slikker sårene i taushet.",
+      "key": "6b79e37e9c589c8c",
+      "author": "Biocash",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/biocash",
+      "posted_relative": "for 2 min siden",
+      "text": "En boligrigg på kontrakt med AkerBP til 30/06-28 hvis alle opsjoner utløses (Gamle Jacktel)",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 92,
-      "has_link": false
-    },
-    {
-      "key": "bdb29cf3df8cb0e0",
-      "author": "nokar",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nokar",
-      "posted_relative": "for 1 t siden",
-      "text": "nesten 4 % opp  i dag og dette er jo en av nytt års rakettene jo",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 64,
-      "has_link": false
-    },
-    {
-      "key": "271945766d4d115a",
-      "author": "Idk143",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/idk143",
-      "posted_relative": "for 2 t siden",
-      "text": "Hvem tørr å gjette stenge prisen og imrg åpning pris",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        5
-      ],
-      "links": [],
-      "char_count": 52,
-      "has_link": false
-    },
-    {
-      "key": "19dc2eba629746a0",
-      "author": "zonnoe",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/zonnoe",
-      "posted_relative": "for 2 t siden",
-      "text": "·",
-      "reply_count": 3,
-      "is_reply": false,
-      "engagement_numbers": [
-        50
-      ],
-      "links": [],
-      "char_count": 1,
+      "char_count": 91,
       "has_link": false
     }
   ]
