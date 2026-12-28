@@ -1,9 +1,23 @@
 {
   "slug": "kitron-kit-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kitron-kit-xosl",
-  "scraped_at": "2026-12-28T01:50:22.090035+00:00",
+  "scraped_at": "2026-12-28T09:00:57.908812+00:00",
   "first_run": false,
-  "total_posts_on_page": 5,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 6,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "85b8d81d979f2a97",
+      "author": "JonnyBravo1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jonnybravo1",
+      "posted_relative": "for 1 t siden",
+      "text": "· Hvorfor skal den snart over 100?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 34,
+      "has_link": false
+    }
+  ]
 }

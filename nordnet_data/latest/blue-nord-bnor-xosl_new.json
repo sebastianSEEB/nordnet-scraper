@@ -1,9 +1,38 @@
 {
   "slug": "blue-nord-bnor-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/blue-nord-bnor-xosl",
-  "scraped_at": "2026-12-28T01:49:59.784772+00:00",
+  "scraped_at": "2026-12-28T09:00:35.417885+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "61439859efd4dd31",
+      "author": "Ligurio",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ligurio",
+      "posted_relative": "for 35 min siden",
+      "text": "Ingen vet dette - i  det øyeblikket datoen offentliggjøres - nulles mulighet for premiegevins, da synkroniserer markedet kursene for BN/Vår.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 140,
+      "has_link": false
+    },
+    {
+      "key": "af34f2f44989c215",
+      "author": "Opticum",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/opticum",
+      "posted_relative": "for 1 døgn siden",
+      "text": "Vurderer å kjøpe meg inn her, noen som vet fristen for å bli med i fusjons oppgjøret ? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 106,
+      "has_link": false
+    }
+  ]
 }

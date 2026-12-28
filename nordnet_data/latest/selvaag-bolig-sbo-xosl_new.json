@@ -1,9 +1,23 @@
 {
   "slug": "selvaag-bolig-sbo-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/selvaag-bolig-sbo-xosl",
-  "scraped_at": "2026-12-28T01:55:18.958719+00:00",
+  "scraped_at": "2026-12-28T09:05:56.660684+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "12e3f4b8bec8a5aa",
+      "author": "turnaraound123",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/turnaraound123",
+      "posted_relative": "for 1 min siden",
+      "text": "Vet du om det gjelder for Oslo eller hele landet?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 49,
+      "has_link": false
+    }
+  ]
 }

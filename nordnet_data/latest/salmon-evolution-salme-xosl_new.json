@@ -1,24 +1,50 @@
 {
   "slug": "salmon-evolution-salme-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/salmon-evolution-salme-xosl",
-  "scraped_at": "2026-12-28T01:55:51.576569+00:00",
+  "scraped_at": "2026-12-28T09:06:29.656748+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "ed0b8e9adda8a3d8",
-      "author": "VLO",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vlo",
-      "posted_relative": null,
-      "text": "24. des. Enig, bort med shortsen. Få på langbukser!",
+      "key": "3c29e4a430a52d56",
+      "author": "Eiffelpower",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/eiffelpower",
+      "posted_relative": "for 47 min siden",
+      "text": "Skyldes dette en enkeltstående feil er det ingen problem, blir det reperasjoner og utskiftninger kan det bli værre. En annen tanke er om de har tatt høyde for at renseannlegget er stort nok når antall tonn laks blir mer, 18000 tonn+",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 232,
+      "has_link": false
+    },
+    {
+      "key": "ae6cdc7c125bb3c6",
+      "author": "Toen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/toen",
+      "posted_relative": "for 35 min siden",
+      "text": "SalmonE betaler dyre dommer får å bli kvitt slammet, å får bot om de slipper litt ut i havet. Samtidig ligger det 2 meter med slam teppe under mærene. Få det til å gi mening! Politikken her er skutt.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 199,
+      "has_link": false
+    },
+    {
+      "key": "ea62261a66e82d4c",
+      "author": "sokapi",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sokapi",
+      "posted_relative": "for 5 t siden",
+      "text": "Hvilke konsekvenser kan det få ang slammet? Får de bot?",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        1
+        3
       ],
       "links": [],
-      "char_count": 51,
+      "char_count": 55,
       "has_link": false
     }
   ]

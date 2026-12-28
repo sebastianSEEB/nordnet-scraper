@@ -1,9 +1,36 @@
 {
   "slug": "sparebanken-norge-sbnor-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sparebanken-norge-sbnor-xosl",
-  "scraped_at": "2026-12-28T01:52:53.170175+00:00",
+  "scraped_at": "2026-12-28T09:03:32.317059+00:00",
   "first_run": false,
   "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "d3c8e16550deff81",
+      "author": "RagnhildS",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ragnhilds",
+      "posted_relative": "for 15 min siden",
+      "text": "Denne økte veldig før nyttår i fjor. En av de tryggere stedene å plassere penger over nyttår for verdsettelsesrabatt. Spent på hva som skjer i år.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 146,
+      "has_link": false
+    },
+    {
+      "key": "9552291121257b26",
+      "author": "Kimkimkim",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kimkimkim",
+      "posted_relative": "for 43 min siden",
+      "text": "Er det virkelig positivt for forbrukere? Gjett hvor den regningen havner...",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 75,
+      "has_link": false
+    }
+  ]
 }

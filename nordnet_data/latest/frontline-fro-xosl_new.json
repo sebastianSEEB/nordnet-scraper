@@ -1,9 +1,40 @@
 {
   "slug": "frontline-fro-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/frontline-fro-xosl",
-  "scraped_at": "2026-12-28T01:48:40.626720+00:00",
+  "scraped_at": "2026-12-28T08:59:14.579276+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 6,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "303de4142cc8f70e",
+      "author": "Myr79",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/myr79",
+      "posted_relative": "for 2 t siden",
+      "text": "Frontline-aksjen har steget 123 prosent hittil i år. Med reinvesterte utbytter er avkastningen på nær 170 prosent. Rederiet tjente 1,86 milliarder dollar i årets ni første måneder, mot 151 millioner dollar i samme periode i fjor. Inn i 2027 er flere analytikere fortsatt positive til tank, men ingen trekker frem Frontline som en av de mest åpenbare vinneraksjene, skrev Finansavisen søndag.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 391,
+      "has_link": false
+    },
+    {
+      "key": "a840a1c1e1786ab7",
+      "author": "Fasadeendring",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fasadeendring",
+      "posted_relative": "for 28 min siden",
+      "text": "Frontline avsluttet på nyse på 511kr. Burde vell stige videre opp etter Cuba er angrepet og den geopolitiske uroen øker.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6
+      ],
+      "links": [],
+      "char_count": 120,
+      "has_link": false
+    }
+  ]
 }

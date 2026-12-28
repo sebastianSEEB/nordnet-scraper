@@ -1,9 +1,40 @@
 {
   "slug": "tomra-systems-tom-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/tomra-systems-tom-xosl",
-  "scraped_at": "2026-12-28T01:50:29.559084+00:00",
+  "scraped_at": "2026-12-28T09:01:06.164530+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "dd1c6d537f3ffef4",
+      "author": "Ter-to",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ter-to",
+      "posted_relative": null,
+      "text": "24. des. Ble short posisjonen satt forrige fredag i Tomra med kurs 81-82 ca?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 76,
+      "has_link": false
+    },
+    {
+      "key": "46d384f01790c3bb",
+      "author": "Heppyklepp",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/heppyklepp",
+      "posted_relative": "for 45 min siden",
+      "text": "· Hehehe",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 8,
+      "has_link": false
+    }
+  ]
 }
