@@ -1,9 +1,40 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-29T02:46:43.028341+00:00",
+  "scraped_at": "2026-12-29T10:18:33.951089+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "9481d741e174530f",
+      "author": "Gullfisk_1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gullfisk_1",
+      "posted_relative": "for 46 min siden",
+      "text": "Tok gevinsten og satt noe av det inn i Cosh. Lykke til videre",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 61,
+      "has_link": false
+    },
+    {
+      "key": "37cc796e8c466f54",
+      "author": "AXRI",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/axri",
+      "posted_relative": "for 1 t siden",
+      "text": "Oppover📈",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 8,
+      "has_link": false
+    }
+  ]
 }

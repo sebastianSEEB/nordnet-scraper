@@ -1,22 +1,54 @@
 {
   "slug": "link-mobility-group-holding-link-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/link-mobility-group-holding-link-xosl",
-  "scraped_at": "2026-12-29T02:43:12.209405+00:00",
+  "scraped_at": "2026-12-29T10:15:02.613681+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "total_posts_on_page": 7,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "9f849e9945d8e450",
-      "author": "Sistemann inn..",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sistemann-inn",
-      "posted_relative": null,
-      "text": "25. des. · Endret Send en kopi av kommentaren din til Finansavisen. Slettes ikke umulig at de vil lage en sak på dette om alle fakta er i orden. Men vær forberedt på at de vil ha deg til å stille opp selv.",
+      "key": "57ced10a10cbe06f",
+      "author": "Rototiller",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rototiller",
+      "posted_relative": "for 1 t siden",
+      "text": "LINK Mobility tar cybersikkerhet på alvor. •  Styrk din cybersikkerhet ved innlogging og transaksjoner med 2FA/MFA via Verify & Connect. • Hindre misbruk av merkevaren din med SMS SenderID Protection.",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        3
+      ],
       "links": [],
-      "char_count": 205,
+      "char_count": 200,
+      "has_link": false
+    },
+    {
+      "key": "49ee5703926b447a",
+      "author": "nieto",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nieto",
+      "posted_relative": null,
+      "text": "25. des. Innlegget er slettet.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 30,
+      "has_link": false
+    },
+    {
+      "key": "4ae4cfcb5ae7d23f",
+      "author": "Oliver L",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/oliver-l",
+      "posted_relative": "for 3 t siden",
+      "text": "Dagens Næringsliv",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [
+        25
+      ],
+      "links": [],
+      "char_count": 17,
       "has_link": false
     }
   ]

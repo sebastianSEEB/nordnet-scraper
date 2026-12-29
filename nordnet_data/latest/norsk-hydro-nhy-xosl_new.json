@@ -1,9 +1,69 @@
 {
   "slug": "norsk-hydro-nhy-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norsk-hydro-nhy-xosl",
-  "scraped_at": "2026-12-29T02:46:58.542986+00:00",
+  "scraped_at": "2026-12-29T10:18:50.418030+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "d675e9e9342ec7c3",
+      "author": "200sxs14",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/200sxs14",
+      "posted_relative": "for 1 t siden",
+      "text": "https://www.finansavisen.no/industri/2026/12/29/8406766/rekordproduksjon-i-sikte-na-gir-hydro-ekstra-gass Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        2
+      ],
+      "links": [
+        "https://www.finansavisen.no/industri/2026/12/29/8406766/rekordproduksjon-i-sikte-na-gir-hydro-ekstra-gass"
+      ],
+      "char_count": 125,
+      "has_link": true
+    },
+    {
+      "key": "f9dbb3b8a326f6d4",
+      "author": "Raudnord",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/raudnord",
+      "posted_relative": "for 1 t siden",
+      "text": "Hva er det som feiler deg, at du får ha dette useriøse oppgulpet på dette forumet er uforståelig!! Dust",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 103,
+      "has_link": false
+    },
+    {
+      "key": "19ae6736a9c3b9dc",
+      "author": "Hildremyr",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hildremyr",
+      "posted_relative": "for 4 min siden",
+      "text": "Ser dere kurven? Sideveis. Verken mye opp eller ned, veldig stabil. Et typisk tegn før den skal stige.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 102,
+      "has_link": false
+    },
+    {
+      "key": "9bea010972a2bd0b",
+      "author": "Cronic",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/cronic",
+      "posted_relative": "for 7 min siden",
+      "text": "Hehe..melder rekord år og ned 35% siste måneder🤨",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 48,
+      "has_link": false
+    }
+  ]
 }

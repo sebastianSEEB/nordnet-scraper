@@ -1,37 +1,56 @@
 {
   "slug": "kongsberg-maritime-kmar-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-maritime-kmar-xosl",
-  "scraped_at": "2026-12-29T02:45:33.524567+00:00",
+  "scraped_at": "2026-12-29T10:17:23.558715+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 2,
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
   "posts": [
     {
-      "key": "ac2fd6f63eb01214",
-      "author": "Pimping",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pimping",
-      "posted_relative": "for 12 t siden",
-      "text": "Jeg er Ganske ny på aksjer og vurderer å kjøpe mer Kongsberg Maritime. Har vært med fra start her. Bra kjøp nå eller ikke, og hvorfor? Vis 1 kommentar til",
+      "key": "da9fa10652232150",
+      "author": "pauserom",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pauserom",
+      "posted_relative": "for 20 min siden",
+      "text": "https://www.finansavisen.no/industri/2026/12/29/8406760/arctic-forvalter-sindre-sorbye-jakter-skjulte-verdier-i-nordiske-aksjer",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        2
+        1
+      ],
+      "links": [
+        "https://www.finansavisen.no/industri/2026/12/29/8406760/arctic-forvalter-sindre-sorbye-jakter-skjulte-verdier-i-nordiske-aksjer"
+      ],
+      "char_count": 127,
+      "has_link": true
+    },
+    {
+      "key": "b30ad7bd05499f70",
+      "author": "AliceInWonderland",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aliceinwonderland",
+      "posted_relative": "for 12 min siden",
+      "text": "Sindre Sørbye forvalter fondene Arctic Nordic Equities og Arctic Norwegian Value Creation sammen med Ole Dahl, Kay-Erik Mamre-Johansen og Alexander Lager. For tiden liker han blant annet flere industriselskaper med solide ordrebøker og betydelig eksponering mot økende maritime investeringer. Ser økt lønnsomhet Kongsberg Maritime har både en høy ordrereserve og drahjelp fra rekordstore ordrebøker hos verdens skipsverft. – Vi venter økt aktivitet innenfor ettermarkedet, selskapets mest lukrative del, samtidig som selskapets kostnadskuttprogram vil bli synlig, forteller forvalteren. – Økende investeringer innen marinesegmentet er dessuten en strukturell trend, der selskapets kostnadseffektive løsninger er godt posisjonert både innen tradisjonelle militærfartøy og disruptive skipsløsninger som er i ferd med å materialisere seg.  Sørbye tilføyer at oppkjøpene av Berg Propulsion og Steerprop bør bidra til økt verdiskapning. – Prisingen er betydelig lavere enn andre nordiske høykvalitetsindustriselskaper, sier han.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
       ],
       "links": [],
-      "char_count": 154,
+      "char_count": 1023,
       "has_link": false
     },
     {
-      "key": "fc0c984c1060d4dd",
-      "author": "AlfN",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alfn",
-      "posted_relative": "for 3 t siden",
-      "text": "Hvis planen er å holde langsiktig så ja",
+      "key": "bc871dec76aad7c7",
+      "author": "Bakken100",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bakken100",
+      "posted_relative": null,
+      "text": "25. des. Vi går en mørk tid i vente for Oslo Børs, har man på litt lange briller og tenker historisk. Spørsmålet er om KMAR blir en av kvega",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        5
+      ],
       "links": [],
-      "char_count": 39,
+      "char_count": 140,
       "has_link": false
     }
   ]

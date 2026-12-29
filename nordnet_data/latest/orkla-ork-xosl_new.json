@@ -1,9 +1,23 @@
 {
   "slug": "orkla-ork-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/orkla-ork-xosl",
-  "scraped_at": "2026-12-29T02:47:14.199828+00:00",
+  "scraped_at": "2026-12-29T10:19:06.551077+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "3290087e31c0bba2",
+      "author": "orai",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/orai",
+      "posted_relative": "for 36 min siden",
+      "text": "· Man skulle tro det, men.....",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 30,
+      "has_link": false
+    }
+  ]
 }

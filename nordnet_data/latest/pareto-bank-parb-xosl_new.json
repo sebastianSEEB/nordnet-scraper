@@ -1,9 +1,38 @@
 {
   "slug": "pareto-bank-parb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/pareto-bank-parb-xosl",
-  "scraped_at": "2026-12-29T02:48:01.775233+00:00",
+  "scraped_at": "2026-12-29T10:19:54.520156+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "50bf802ec110aef7",
+      "author": "fattigstackare",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fattigstackare",
+      "posted_relative": "for 1 t siden",
+      "text": "· Kursen har hentet seg inn til 50,50 kr. Håper dette betyr aksjens vendepunkt og at en stigende aksjekurs truer i det nye året 2027 🍾.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 135,
+      "has_link": false
+    },
+    {
+      "key": "86317c0140677691",
+      "author": "Ovesen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ovesen",
+      "posted_relative": "for 55 min siden",
+      "text": "Lov å ikke plukke opp penger på gata.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 37,
+      "has_link": false
+    }
+  ]
 }

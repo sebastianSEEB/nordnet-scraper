@@ -1,9 +1,25 @@
 {
   "slug": "odfjell-drilling-odl-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/odfjell-drilling-odl-xosl",
-  "scraped_at": "2026-12-29T02:44:00.276443+00:00",
+  "scraped_at": "2026-12-29T10:15:50.073339+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "80a96acc50f06514",
+      "author": "canucks",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/canucks",
+      "posted_relative": "for 1 t siden",
+      "text": "bryter vi 112 som er ATH idag så tror eg veien mot 120 starter",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 62,
+      "has_link": false
+    }
+  ]
 }

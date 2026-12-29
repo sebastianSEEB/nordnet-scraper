@@ -1,9 +1,41 @@
 {
   "slug": "panoro-energy-pen-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/panoro-energy-pen-xosl",
-  "scraped_at": "2026-12-29T02:43:29.089147+00:00",
+  "scraped_at": "2026-12-29T10:15:18.635486+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "ed1c0e4d88769a61",
+      "author": "DrDrago",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/drdrago",
+      "posted_relative": "for 1 t siden",
+      "text": "· Panoro och Kosmos https://x.com/Chr_Bachke/status/2135451544308830415 https://x.com/mintzmyer/status/2137711034148503656",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [
+        "https://x.com/Chr_Bachke/status/2135451544308830415",
+        "https://x.com/mintzmyer/status/2137711034148503656"
+      ],
+      "char_count": 122,
+      "has_link": true
+    },
+    {
+      "key": "846130b23f4c7332",
+      "author": "stavarilla",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stavarilla",
+      "posted_relative": "for 1 t siden",
+      "text": "Hei, I fjor ble 'trading statement og production update' gitt 21 jan, dvs om ca 3 uker.  Har litt mistet oversikten. Noen som har årets totalt salg, og noen som har en god formening om neste års guiding?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 203,
+      "has_link": false
+    }
+  ]
 }

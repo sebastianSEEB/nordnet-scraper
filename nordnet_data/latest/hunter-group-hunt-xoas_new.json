@@ -1,103 +1,70 @@
 {
   "slug": "hunter-group-hunt-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/hunter-group-hunt-xoas",
-  "scraped_at": "2026-12-29T02:46:30.583984+00:00",
+  "scraped_at": "2026-12-29T10:18:21.743304+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 6,
+  "total_posts_on_page": 7,
+  "new_posts_count": 4,
   "posts": [
     {
-      "key": "09200b376129b27e",
-      "author": "Nunez",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nunez",
-      "posted_relative": "for 6 t siden",
-      "text": "DHT Holdings oppgir fortsatt i sin egen flåteoversikt at DHT Puma er på en leiekontrakt med overskuddsdeling frem til første kvartal 2027. Det betyr ikke nødvendigvis at Hunters kontrakt løper like lenge, men det gjør situasjonen ekstra interessant. Mercuria leier skipet av DHT Holdings, leier det videre til Hunter på en fast rate og leier det deretter tilbake på en flytende rate knyttet til TD3C-indeksen. Med Hunters faste innleierate på 52 500 dollar dagen og en TD3C-rate på 717 338 dollar den 18. desember, snakker vi potensielt om en kontraktsmargin på rundt 6,65 millioner dollar på bare ti ekstra dager, dersom betalingsplikten består og raten holder seg på tilsvarende nivå. Mercuria fremskyndet dessuten tilbakeleveringen fra 31. til 25. desember, til tross for at Hunter bestred både tilbakeleveringsstedet og skipets lastetilstand. Hvis Mercuria fortsatt disponerer skipet kommersielt gjennom en tredjepart, blir det interessant å se hvordan de eventuelt skal argumentere for at betalingsplikten overfor Hunter har opphørt. Husk også at de 109,8 millioner dollarene som allerede er omstridt, kun gjelder frem til utgangen av november. Eventuelle tilbakeholdte betalinger for desember kommer i tillegg. Jeg synes derfor det blir minst like spennende å følge skipet ut av Rotterdam som inn. En betydelig reduksjon i dypgangen etter anløpet vil kunne indikere at skipet har losset olje. Det store spørsmålet er hvorvidt Hunter fortsatt tjener opp kontraktsinntekter på et skip som motparten allerede har varslet tilbakelevert. Per nå har Hunter fortsatt ikke offentlig bekreftet at tilbakeleveringen faktisk har funnet sted. Kilder: https://www.dhtankers.com/fleetlist/ https://huntergroup.no/press-releases/release/5481380 https://huntergroup.no/press-releases/release/5475614 https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-51.html",
+      "key": "d2bdb8099105f7bc",
+      "author": "ks1977",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
+      "posted_relative": "for 2 t siden",
+      "text": "Mercuria disponerer fortsatt skipet, men/og har leid det videre til Sinokor (det stemmer - to utleieavtaler på deler av perioden). At betalingsplikten har opphørt er det lett å argumentere for - Hunter bekrefter selv at 25.12 er innenfor riktig tidsvindu https://newsweb.oslobors.no/message/689432 Spørsmålet er om dommeren vil dømme mot Mercuria tross at Hunter ikke har lidd noe faktisk tap av at skipet var med last og feil sted (nå tar jeg for gitt at Hunter har rett i sin påstand), ref tidligere kommentar om windfall gains/damages. Dvs vil dommeren anse dette som \"wholly unreasonable\"? (i mitt hode er det åpenbart det) Det kan jo alltids være at dommeren har/får Mercuria i vrangstrupen og vil ri de hardt på formaliteter, men Hunter har jo ingen reell interesse av hvor skipet er og i hvilken stand det returneres (ut over å påberope seg gratispenger for noe de ikke har lidt noe tap på). Sånn sett kan jo dommeren også få Hunter i vrangstrupen, spesielt dersom han skulle synes at dommen mellom Mercuria og Baltic var litt \"myk\" (les: at \"innen rimelig tid\" åpenbart ikke er måneder, men kanskje bare uker, og at Hunter sånn sett allerede har fått mer enn nok) Jeg hadde forventet en børsmelding i går om at Mercuria mener at skipet nå er tilbakelevert og at Hunter bestrider det, men det fikk vi ikke (vi fikk heller ikke det motsatte så antar at det er status).",
       "reply_count": null,
       "is_reply": false,
-      "engagement_numbers": [
-        5
-      ],
+      "engagement_numbers": [],
       "links": [
-        "https://huntergroup.no/press-releases/release/5475614",
-        "https://huntergroup.no/press-releases/release/5481380",
-        "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-51.html",
-        "https://www.dhtankers.com/fleetlist/"
+        "https://newsweb.oslobors.no/message/689432"
       ],
-      "char_count": 1895,
+      "char_count": 1374,
       "has_link": true
     },
     {
-      "key": "d4d4f645dd475ca2",
-      "author": "phor",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/phor",
-      "posted_relative": "for 4 t siden",
-      "text": "https://huntergroup.no/app/uploads/hunter-group-asa-acquisition-of-jacktel.pdf Billigere drift og økt inntjening (ny sterkere kontrakt etter 2028) er kort oppsummert om Jacktel. Videre handler Hunter mest om hva ledelsen klarer å skape med overskuddet ifra vlcc kontraktene. Det blir flere oppkjøp som Jacktel.",
+      "key": "346b60e711a19e82",
+      "author": "ks1977",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
+      "posted_relative": "for 3 t siden",
+      "text": "Ikke så veldig mye nytt i seg selv, men Iran synes fortsatt å kreve at USA overholder MoUen før de er villig til å snakke om atomprogrammet (fikk du med deg det, TD3C?) https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/ https://www.finansavisen.no/politikk/2026/12/28/8406602/iran-med-ultimatum-til-usa",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        3
+        9
       ],
       "links": [
-        "https://huntergroup.no/app/uploads/hunter-group-asa-acquisition-of-jacktel.pdf"
+        "https://gcaptain.com/iran-says-no-talks-with-washington-until-naval-blockade-ends/",
+        "https://www.finansavisen.no/politikk/2026/12/28/8406602/iran-med-ultimatum-til-usa"
       ],
-      "char_count": 310,
+      "char_count": 334,
       "has_link": true
     },
     {
-      "key": "aa42201efb1391c0",
-      "author": "HoleInOne1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/holeinone1",
-      "posted_relative": "for 7 t siden",
-      "text": "To skip, to kontrakter, og begge er ute innen mars. Hva er det egentlig man betaler for i HUNT etter det, utenom kontantene og et søksmål? Vis 1 kommentar til",
+      "key": "402cee930a44d576",
+      "author": "Triumph1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/triumph1",
+      "posted_relative": "for 18 min siden",
+      "text": "Mitt tips er at DHT Puma leveres tilbake fra Hunter til Mercuria og fra Mercuria til DHT 31.3.27 +-30 dager i Singapore område, tomt og uten leieavtaler. Om en legger til grunn siste TD3C rate fra Baltic, så tilsier dette en ekstra inntekt på 5,34kr/aksje for 90 dager i 2027. Astrup og co er selvfølgelig ikke villig til å sette hovedkravet i spill ved å komme med små og tvilsomme krav, som kan velte hele lasset. Jeg mener stjernesmellen Mercuria har gått på er at de har videreutleid DHT puma til Sinokor fram til utløp av sin kontrakt med DHT. Det er her jeg tror tabben ligger, jeg tror at det i avtalen er formulert at avtalen mellom Mercuria og Hunter gjelder for hele perioden som Mercuria leier DHT puma av DHT eller noe lignende.  Hunter kjenner antagelig ikke utløpsdatoen på kontrakten mellom DHT og Mercuria, men hvordan kan Mercuria kreve tilbakelevering av skipet når det vitterlig er videreutleid og i full drift? DHT har antagelig tilsvarende klausuler, skipet skal leveres tomt, uten leieforhold på gitt sted. Om min teori her stemmer, så er ikke dette noe en dommer kan skyve under teppet og forkaste som spekulative krav. Om DHT Puma nå er på tur til far east eller om hun tar en liten svipptur i Middelhavet først, så renner det på med dager.",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        4,
-        3
+        2
       ],
       "links": [],
-      "char_count": 158,
+      "char_count": 1264,
       "has_link": false
     },
     {
-      "key": "49a524f5b41764a6",
-      "author": "Biocash",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/biocash",
-      "posted_relative": "for 6 t siden",
-      "text": "Goldman selv har nok ingen eksponering selv mot HUNT, men de er antagelig prime broker for et knippe kunder som har aksjer på termin eller swaps for å shorte",
+      "key": "931457256b672424",
+      "author": "Inbestor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/inbestor",
+      "posted_relative": "for 10 min siden",
+      "text": "hvorfor velger dere HUNT vs FRO",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 157,
-      "has_link": false
-    },
-    {
-      "key": "b28c3d9c81d351d6",
-      "author": "IFTRABW",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/iftrabw",
-      "posted_relative": "for 11 t siden",
-      "text": "Goldman Sacks: ut i fra hva jeg leser låner de aksjer som jeg antar betyr at de skal shorte. Noen erfarne som kan uttale seg om dette?",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        4
-      ],
-      "links": [],
-      "char_count": 134,
-      "has_link": false
-    },
-    {
-      "key": "9110429507562ba4",
-      "author": "Money gang",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/money-gang",
-      "posted_relative": "for 4 t siden",
-      "text": "· Ok. 🤷",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 7,
+      "char_count": 31,
       "has_link": false
     }
   ]
