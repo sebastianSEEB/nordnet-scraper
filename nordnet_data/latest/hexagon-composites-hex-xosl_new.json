@@ -1,37 +1,41 @@
 {
   "slug": "hexagon-composites-hex-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hexagon-composites-hex-xosl",
-  "scraped_at": "2026-12-29T10:17:35.778107+00:00",
+  "scraped_at": "2026-12-29T15:30:11.337857+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
+  "total_posts_on_page": 8,
   "new_posts_count": 2,
   "posts": [
     {
-      "key": "9f1d2c33eec50bc4",
-      "author": "Frode Hagen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/frode-hagen",
+      "key": "1a4037a23ac17315",
+      "author": "Takknemlighet",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/takknemlighet",
       "posted_relative": null,
-      "text": "25. des. Kor lenge har du tenkt å leve? Bedre å sette penga inn på Nordnets sparekonto. Jeg har en avkastning på -65% , var på tide å våkne Vis 1 kommentar til",
+      "text": "25. des. Spennende, blir mange busser som trenger system fra HEX https://lnkd.in/p/eCWG4xsF",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        2
+        10
       ],
-      "links": [],
-      "char_count": 159,
-      "has_link": false
+      "links": [
+        "https://lnkd.in/p/eCWG4xsF"
+      ],
+      "char_count": 91,
+      "has_link": true
     },
     {
-      "key": "b8ebe4e53d45584a",
-      "author": "ælgoksen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lgoksen",
-      "posted_relative": "for 10 min siden",
-      "text": "· Fin gevinst dag😜🙂🍾",
-      "reply_count": null,
+      "key": "686403c654152c8f",
+      "author": "Nikknu",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nikknu",
+      "posted_relative": "for 14 min siden · Endret",
+      "text": "Nå ska æ referere fra en tidligere kommentar fra dæ - ælgoksen har tjent 500kr og er happy:) gratulerer",
+      "reply_count": 2,
       "is_reply": false,
-      "engagement_numbers": [],
+      "engagement_numbers": [
+        1
+      ],
       "links": [],
-      "char_count": 20,
+      "char_count": 103,
       "has_link": false
     }
   ]

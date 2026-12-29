@@ -1,9 +1,40 @@
 {
   "slug": "tgs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/tgs-xosl",
-  "scraped_at": "2026-12-29T10:17:27.819068+00:00",
+  "scraped_at": "2026-12-29T15:30:02.917131+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "5067b118fcae8416",
+      "author": "Evaldas",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/evaldas",
+      "posted_relative": "for 2 t siden",
+      "text": "Jeg tror ikke problemet til TGS lenger er mangel på arbeid. Fartøyene fylles opp og kontraktene kommer jevnt inn. Men det hjelper lite å ha fullbookede båter hvis man ikke får godt nok betalt. Q3 viste nettopp det. Gjelden er også på vei ned, så den delen ser bedre ut. For meg ligger veien mot 200 i høyere kontraktspriser, bedre MC-salg og mer penger i kassa gjennom 2027. Oljeprisen spiller selvfølgelig inn, men det er ikke slik at høy oljepris automatisk betyr høy TGS-kurs.",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 479,
+      "has_link": false
+    },
+    {
+      "key": "c5d5c9d44cab044d",
+      "author": "Optochris",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/optochris",
+      "posted_relative": "for 3 t siden",
+      "text": "Kursmålene er meget sprikende fra flere meglerhus. Noen som har innsikt i hvorfor denne skal kunne nå kurs opp mot 200.- ? Det er vel svak kontantstrøm og høy gjelde som fortsatt tynger selskapet. Det er vel kun flere ordre/ høyere vilje til  leting i oljebransjen  som kan løfte kursen. Dermed direkte påvirkert av oljekursen og geopolitikk",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 341,
+      "has_link": false
+    }
+  ]
 }

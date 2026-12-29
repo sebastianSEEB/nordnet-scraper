@@ -1,9 +1,38 @@
 {
   "slug": "wallenius-wilhelmsen-wawi-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/wallenius-wilhelmsen-wawi-xosl",
-  "scraped_at": "2026-12-29T10:14:16.609528+00:00",
+  "scraped_at": "2026-12-29T15:26:46.912576+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "40a66e11560d4f45",
+      "author": "Gandal",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gandal",
+      "posted_relative": "for 7 min siden",
+      "text": "De har fordelt på ordinært utbytte og ekstraordinært utbytte. Er vel litt for å legge opp til realistiske forventninger.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 120,
+      "has_link": false
+    },
+    {
+      "key": "119bf61512cd4fb4",
+      "author": "O skorpio",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/o-skorpio",
+      "posted_relative": "for 58 min siden",
+      "text": "Hvorfor det står 2 tall på samme datoen i utbytte kolonnen? Er det 2 avdelinger som leverer sine egne regnskaper?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 113,
+      "has_link": false
+    }
+  ]
 }

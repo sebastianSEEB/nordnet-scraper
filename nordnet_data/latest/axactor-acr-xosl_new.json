@@ -1,9 +1,25 @@
 {
   "slug": "axactor-acr-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/axactor-acr-xosl",
-  "scraped_at": "2026-12-29T10:20:06.310960+00:00",
+  "scraped_at": "2026-12-29T15:32:41.595235+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "600bdca4b8b1e4a6",
+      "author": "Ergate",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ergate",
+      "posted_relative": "for 47 min siden",
+      "text": "(Hentet fra Investtech) Algoritmisk teknisk analyse, Middels lang sikt Aksjen ga kjøpssignal fra en dobbel-bunn-formasjon ved bruddet opp gjennom motstanden ved 4.42 kroner. Videre oppgang til 4.88 kroner eller mer er signalisert. Aksjen nærmer seg motstanden ved cirka 4.70 kroner, noe som kan gi en reaksjon ned. Et brudd opp gjennom 4.70 kroner vil imidlertid være et kjøpssignal. Positiv volumbalanse indikerer at volumet er høyt på oppgangsdager og lavt på nedgangsdager, noe som styrker aksjen.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 500,
+      "has_link": false
+    }
+  ]
 }

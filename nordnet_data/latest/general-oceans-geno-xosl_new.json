@@ -1,9 +1,41 @@
 {
   "slug": "general-oceans-geno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/general-oceans-geno-xosl",
-  "scraped_at": "2026-12-29T10:20:13.393804+00:00",
+  "scraped_at": "2026-12-29T15:32:49.421161+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "c15be8252c7fefca",
+      "author": "Oxion",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/oxion",
+      "posted_relative": "for 4 t siden",
+      "text": "Havovervånkning vil bare bli mere utbredt . Og nesten uansett hvem som leverer atonome  undervanns farkoster, drypper det på General ocean. Fordi Nortek er nesten Bransjestandard ...!!! Doppler Velocity Log). Dette er en av verdens mest utbredte sensorer for undervannsnavigasjon. Fordi GPS-signaler ikke fungerer under vann, bruker autonome undervannsfarkoster (AUV) og fjernstyrte farkoster (ROV) DVL-er til å måle hastighet og posisjon i forhold til havbunnen. Norteks kompakte DVL-er regnes som bransjestandard på svært mange kommersielle og militære undervannsdroner verden over. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        5
+      ],
+      "links": [],
+      "char_count": 604,
+      "has_link": false
+    },
+    {
+      "key": "7f2bd66131f5e538",
+      "author": "patron72",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/patron72",
+      "posted_relative": "for 4 t siden",
+      "text": "Her overdriver du. General Oceans skriver selv i sitt eget børsprospekt at Nortek møter sterk konkurranse innen DVL fra leverandører av komplette navigasjonssystemer. Å hevde at Nortek nærmest er bransjestandard uansett hvem som leverer undervannsfarkosten, er derfor en betydelig overdrivelse.",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 294,
+      "has_link": false
+    }
+  ]
 }

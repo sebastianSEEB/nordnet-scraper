@@ -1,25 +1,9 @@
 {
   "slug": "atea-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/atea-xosl",
-  "scraped_at": "2026-12-29T10:18:02.364016+00:00",
+  "scraped_at": "2026-12-29T15:30:38.521171+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 1,
-  "posts": [
-    {
-      "key": "5c92479e66702e58",
-      "author": "Rototiller",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rototiller",
-      "posted_relative": "for 1 t siden",
-      "text": "Atea og datasikkerhet. Atea driver et døgnåpent Security Operations Center (SOC+) og et NSM-godkjent Incident Response Team (IRT) som bistår virksomheter ved cyberangrep. Atea har egne enheter for trusselanalyse (Cyber Threat Intelligence / CTI) og angrepssimulering (Offensive Security / OS), i tillegg til sikkerhetsrådgivning og testing.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        5
-      ],
-      "links": [],
-      "char_count": 340,
-      "has_link": false
-    }
-  ]
+  "new_posts_count": 0,
+  "posts": []
 }
