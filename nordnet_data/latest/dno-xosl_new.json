@@ -1,9 +1,39 @@
 {
   "slug": "dno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dno-xosl",
-  "scraped_at": "2026-12-28T19:51:34.198820+00:00",
+  "scraped_at": "2026-12-29T02:45:21.119610+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "1f742eb680c50a46",
+      "author": "Moment",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/moment",
+      "posted_relative": "for 12 t siden",
+      "text": "Hei ! Da er det ikke mange dagene igjen av Q 4 og til vi får en oppdatering av hvor vi lander med rekord-resultatet med gjennomgående høy produksjon olje/gass og  bra pris på segmentet- samt høy US $ kurs- gleder meg på et godt utbytte !!! Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7,
+        2
+      ],
+      "links": [],
+      "char_count": 259,
+      "has_link": false
+    },
+    {
+      "key": "3422786dbb7e1306",
+      "author": "Barcabert",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/barcabert",
+      "posted_relative": "for 3 t siden",
+      "text": "Utbyttet blir neppe økt.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 24,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,23 @@
 {
   "slug": "scatec-scatc-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/scatec-scatc-xosl",
-  "scraped_at": "2026-12-28T19:50:08.401457+00:00",
+  "scraped_at": "2026-12-29T02:43:52.142559+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "8005559478aa36fa",
+      "author": "Kulturell kapital",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kulturell-kapital",
+      "posted_relative": "for 5 t siden",
+      "text": "· Se",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 4,
+      "has_link": false
+    }
+  ]
 }

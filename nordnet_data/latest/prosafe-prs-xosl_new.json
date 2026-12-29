@@ -1,25 +1,39 @@
 {
   "slug": "prosafe-prs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/prosafe-prs-xosl",
-  "scraped_at": "2026-12-28T19:55:16.763022+00:00",
+  "scraped_at": "2026-12-29T02:49:09.020141+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "0c2045c9e147daf7",
-      "author": "Ikke peilling",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ikke-peilling",
+      "key": "eee37d549c86ba4e",
+      "author": "Junior63",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/junior63",
       "posted_relative": null,
-      "text": "24. des. · God Jul 🎅",
+      "text": "24. des. · God Jul 🎅🏼🧑🏻‍🎄☃️",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        12,
-        1
+        2
       ],
       "links": [],
-      "char_count": 20,
+      "char_count": 27,
+      "has_link": false
+    },
+    {
+      "key": "4393125a5e987dc6",
+      "author": "pennyinvest",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pennyinvest",
+      "posted_relative": null,
+      "text": "24. des. God jul🎄",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        13
+      ],
+      "links": [],
+      "char_count": 17,
       "has_link": false
     }
   ]

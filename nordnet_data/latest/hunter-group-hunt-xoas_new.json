@@ -1,52 +1,103 @@
 {
   "slug": "hunter-group-hunt-xoas",
   "url": "https://www.nordnet.no/aksjer/kurser/hunter-group-hunt-xoas",
-  "scraped_at": "2026-12-28T19:52:40.761156+00:00",
+  "scraped_at": "2026-12-29T02:46:30.583984+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 3,
+  "new_posts_count": 6,
   "posts": [
     {
-      "key": "a6279f7f4231e7ab",
-      "author": "ks1977",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
-      "posted_relative": "for 1 t siden",
-      "text": "Sidi Kerir er nok en bug skulle jeg tro - hun seiler fortsatt vestover i følge Marinetraffic (sist oppdatert for to min siden) https://www.marinetraffic.com/en/ais/details/ships/shipid:4270875",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [
-        "https://www.marinetraffic.com/en/ais/details/ships/shipid:4270875"
-      ],
-      "char_count": 192,
-      "has_link": true
-    },
-    {
-      "key": "7d13edac2b653a4a",
-      "author": "HoleInOne1",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/holeinone1",
-      "posted_relative": "for 58 min siden",
-      "text": "To skip, to kontrakter, og begge er ute innen mars. Hva er det egentlig man betaler for i HUNT etter det, utenom kontantene og et søksmål?",
+      "key": "09200b376129b27e",
+      "author": "Nunez",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nunez",
+      "posted_relative": "for 6 t siden",
+      "text": "DHT Holdings oppgir fortsatt i sin egen flåteoversikt at DHT Puma er på en leiekontrakt med overskuddsdeling frem til første kvartal 2027. Det betyr ikke nødvendigvis at Hunters kontrakt løper like lenge, men det gjør situasjonen ekstra interessant. Mercuria leier skipet av DHT Holdings, leier det videre til Hunter på en fast rate og leier det deretter tilbake på en flytende rate knyttet til TD3C-indeksen. Med Hunters faste innleierate på 52 500 dollar dagen og en TD3C-rate på 717 338 dollar den 18. desember, snakker vi potensielt om en kontraktsmargin på rundt 6,65 millioner dollar på bare ti ekstra dager, dersom betalingsplikten består og raten holder seg på tilsvarende nivå. Mercuria fremskyndet dessuten tilbakeleveringen fra 31. til 25. desember, til tross for at Hunter bestred både tilbakeleveringsstedet og skipets lastetilstand. Hvis Mercuria fortsatt disponerer skipet kommersielt gjennom en tredjepart, blir det interessant å se hvordan de eventuelt skal argumentere for at betalingsplikten overfor Hunter har opphørt. Husk også at de 109,8 millioner dollarene som allerede er omstridt, kun gjelder frem til utgangen av november. Eventuelle tilbakeholdte betalinger for desember kommer i tillegg. Jeg synes derfor det blir minst like spennende å følge skipet ut av Rotterdam som inn. En betydelig reduksjon i dypgangen etter anløpet vil kunne indikere at skipet har losset olje. Det store spørsmålet er hvorvidt Hunter fortsatt tjener opp kontraktsinntekter på et skip som motparten allerede har varslet tilbakelevert. Per nå har Hunter fortsatt ikke offentlig bekreftet at tilbakeleveringen faktisk har funnet sted. Kilder: https://www.dhtankers.com/fleetlist/ https://huntergroup.no/press-releases/release/5481380 https://huntergroup.no/press-releases/release/5475614 https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-51.html",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        1
+        5
+      ],
+      "links": [
+        "https://huntergroup.no/press-releases/release/5475614",
+        "https://huntergroup.no/press-releases/release/5481380",
+        "https://www.balticexchange.com/en/data-services/WeeklyRoundup/tanker/news/2026/tanker-report-week-51.html",
+        "https://www.dhtankers.com/fleetlist/"
+      ],
+      "char_count": 1895,
+      "has_link": true
+    },
+    {
+      "key": "d4d4f645dd475ca2",
+      "author": "phor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/phor",
+      "posted_relative": "for 4 t siden",
+      "text": "https://huntergroup.no/app/uploads/hunter-group-asa-acquisition-of-jacktel.pdf Billigere drift og økt inntjening (ny sterkere kontrakt etter 2028) er kort oppsummert om Jacktel. Videre handler Hunter mest om hva ledelsen klarer å skape med overskuddet ifra vlcc kontraktene. Det blir flere oppkjøp som Jacktel.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [
+        "https://huntergroup.no/app/uploads/hunter-group-asa-acquisition-of-jacktel.pdf"
+      ],
+      "char_count": 310,
+      "has_link": true
+    },
+    {
+      "key": "aa42201efb1391c0",
+      "author": "HoleInOne1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/holeinone1",
+      "posted_relative": "for 7 t siden",
+      "text": "To skip, to kontrakter, og begge er ute innen mars. Hva er det egentlig man betaler for i HUNT etter det, utenom kontantene og et søksmål? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4,
+        3
       ],
       "links": [],
-      "char_count": 138,
+      "char_count": 158,
       "has_link": false
     },
     {
-      "key": "6b79e37e9c589c8c",
+      "key": "49a524f5b41764a6",
       "author": "Biocash",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/biocash",
-      "posted_relative": "for 2 min siden",
-      "text": "En boligrigg på kontrakt med AkerBP til 30/06-28 hvis alle opsjoner utløses (Gamle Jacktel)",
+      "posted_relative": "for 6 t siden",
+      "text": "Goldman selv har nok ingen eksponering selv mot HUNT, men de er antagelig prime broker for et knippe kunder som har aksjer på termin eller swaps for å shorte",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 91,
+      "char_count": 157,
+      "has_link": false
+    },
+    {
+      "key": "b28c3d9c81d351d6",
+      "author": "IFTRABW",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/iftrabw",
+      "posted_relative": "for 11 t siden",
+      "text": "Goldman Sacks: ut i fra hva jeg leser låner de aksjer som jeg antar betyr at de skal shorte. Noen erfarne som kan uttale seg om dette?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 134,
+      "has_link": false
+    },
+    {
+      "key": "9110429507562ba4",
+      "author": "Money gang",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/money-gang",
+      "posted_relative": "for 4 t siden",
+      "text": "· Ok. 🤷",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 7,
       "has_link": false
     }
   ]

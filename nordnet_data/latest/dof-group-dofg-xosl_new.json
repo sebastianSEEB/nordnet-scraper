@@ -1,9 +1,41 @@
 {
   "slug": "dof-group-dofg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dof-group-dofg-xosl",
-  "scraped_at": "2026-12-28T19:49:53.277453+00:00",
+  "scraped_at": "2026-12-29T02:43:36.609329+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "a9b6238f538ffce5",
+      "author": "Haraldisius",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/haraldisius",
+      "posted_relative": "for 5 t siden",
+      "text": "https://www.finansavisen.no/energi/2026/12/28/8405167/dof-group-er-milliardeventyret-nesten-ingen-ville-ha-trodde-ikke-de-skulle-tjene-inn-halve-kursen-hvert-ar Mye medvind for Dof for tiden. Det er gøy!!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7,
+        3
+      ],
+      "links": [
+        "https://www.finansavisen.no/energi/2026/12/28/8405167/dof-group-er-milliardeventyret-nesten-ingen-ville-ha-trodde-ikke-de-skulle-tjene-inn-halve-kursen-hvert-ar"
+      ],
+      "char_count": 204,
+      "has_link": true
+    },
+    {
+      "key": "ca603be536c9fea6",
+      "author": "Inbestor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/inbestor",
+      "posted_relative": "for 4 t siden",
+      "text": "det er vel nesten aldri folk legger ut bak mur",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 46,
+      "has_link": false
+    }
+  ]
 }

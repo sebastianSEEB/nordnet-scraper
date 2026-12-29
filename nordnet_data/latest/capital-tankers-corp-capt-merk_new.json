@@ -1,9 +1,59 @@
 {
   "slug": "capital-tankers-corp-capt-merk",
   "url": "https://www.nordnet.no/aksjer/kurser/capital-tankers-corp-capt-merk",
-  "scraped_at": "2026-12-28T19:49:16.123582+00:00",
+  "scraped_at": "2026-12-29T02:42:56.703833+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "eea65e034f3e2c6f",
+      "author": "Hodetovervann",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hodetovervann",
+      "posted_relative": "for 6 t siden",
+      "text": "Hvem er det snakk om her? Har noen tilgang og kan dele? https://e24.no/boers-og-finans/i/7P5o4v/shippingfavoritter-for-2027-den-billigste-tankaksjen Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [
+        "https://e24.no/boers-og-finans/i/7P5o4v/shippingfavoritter-for-2027-den-billigste-tankaksjen"
+      ],
+      "char_count": 168,
+      "has_link": true
+    },
+    {
+      "key": "2d14ab4861a25446",
+      "author": "Investor 2035",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/investor-2035",
+      "posted_relative": "for 5 t siden",
+      "text": "Stor optimisme for Capital Tankers: https://www.finansavisen.no/shipping/2026/12/27/8406031/over-100-prosent-opp-fortsatt-pa-topp",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [
+        "https://www.finansavisen.no/shipping/2026/12/27/8406031/over-100-prosent-opp-fortsatt-pa-topp"
+      ],
+      "char_count": 129,
+      "has_link": true
+    },
+    {
+      "key": "3a75f4a8a696d593",
+      "author": "ARothschild",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/arothschild",
+      "posted_relative": "for 6 t siden",
+      "text": "\"– På råolje liker vi Capital Tankers. Det er fortsatt en av favorittene våre, sammen med Frontline og Volare Shipping, som er den billigste oljetank-aksjen på hele børsen.\"",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 173,
+      "has_link": false
+    }
+  ]
 }
