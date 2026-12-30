@@ -1,9 +1,39 @@
 {
   "slug": "multiconsult-multi-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/multiconsult-multi-xosl",
-  "scraped_at": "2026-12-30T14:48:21.788861+00:00",
+  "scraped_at": "2026-12-30T20:36:05.756162+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "d41605757732845d",
+      "author": "Mortys",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mortys",
+      "posted_relative": "for 5 t siden",
+      "text": "Konsolidering i bransjen trengs og vil gi bedre inntjening. Timesratene har vært for lave og jeg mener de vil ta seg opp - og jeg tror den prosessen alt har begynt. Tusenlappen er forlatt og rater på 1500 og oppover blir vel mer normalen.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 238,
+      "has_link": false
+    },
+    {
+      "key": "88caee753cde7537",
+      "author": "Mortys",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mortys",
+      "posted_relative": null,
+      "text": "21. des. Hvor langt opp skal vi folkens? Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        2
+      ],
+      "links": [],
+      "char_count": 60,
+      "has_link": false
+    }
+  ]
 }

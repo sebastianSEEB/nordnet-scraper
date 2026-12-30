@@ -1,53 +1,110 @@
 {
   "slug": "frontline-fro-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/frontline-fro-xosl",
-  "scraped_at": "2026-12-30T14:41:45.200628+00:00",
+  "scraped_at": "2026-12-30T20:29:15.523391+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 3,
+  "total_posts_on_page": 7,
+  "new_posts_count": 7,
   "posts": [
     {
-      "key": "8c35a268ca00cd9a",
-      "author": "ØienEriksen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ieneriksen",
-      "posted_relative": "for 59 min siden",
-      "text": "Vi får se. Usikker på om det blir opp/ned/sidelengs..",
+      "key": "a1864b7486be236b",
+      "author": "Fasadeendring",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fasadeendring",
+      "posted_relative": "for 2 t siden",
+      "text": "Spent på hvordan 3. Januar påvirker markedet. Da får plutselig demokratene mer makt. Redd det vil påvirket frontline negativt, så trakk meg ut alt for tidlig 🙃",
+      "reply_count": 3,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 159,
+      "has_link": false
+    },
+    {
+      "key": "c66adc3e850876e6",
+      "author": "Mona-Liisa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mona-liisa",
+      "posted_relative": "for 3 t siden",
+      "text": "· Det ser ut til at statseide arabiske oljeselskaper (i Persiagolfen) har lagt de fleste ordrene på nybygde VLCC-er som vil bli levert i 2028 og kommende år",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 156,
+      "has_link": false
+    },
+    {
+      "key": "22c702e8c27d81eb",
+      "author": "Mona-Liisa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mona-liisa",
+      "posted_relative": "for 1 t siden",
+      "text": "· Terminprisen er 76 dollar desember 2027 hva betyr det frakt i forhold til offshore",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 53,
+      "char_count": 84,
       "has_link": false
     },
     {
-      "key": "68759b712f120cea",
-      "author": "Speedsjark",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/speedsjark",
-      "posted_relative": "for 39 min siden · Endret",
-      "text": "· Dagens første sluttkurs på 442k, tips fra Oman",
+      "key": "3026749e7e0e3f56",
+      "author": "Mona-Liisa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mona-liisa",
+      "posted_relative": "for 1 t siden",
+      "text": "· Når faller aksjen mer enn utbyttet",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 36,
+      "has_link": false
+    },
+    {
+      "key": "95a9391ff7958e3c",
+      "author": "Jegern666",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jegern666",
+      "posted_relative": "for 3 t siden",
+      "text": "Noen kloke ord om morgendagen 😊?",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        4
+        1,
+        10
       ],
       "links": [],
-      "char_count": 48,
+      "char_count": 32,
       "has_link": false
     },
     {
-      "key": "7976584097a474bd",
+      "key": "9fa726df687b31d4",
       "author": "Rattus",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rattus",
-      "posted_relative": "for 1 t siden",
-      "text": "Gjør klar for 15.30 dippen🤞 Vis 1 kommentar til",
+      "posted_relative": "for 7 t siden",
+      "text": "Gjør klar for 15.30 dippen🤞",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
         2,
+        5
+      ],
+      "links": [],
+      "char_count": 27,
+      "has_link": false
+    },
+    {
+      "key": "4be8bd6fce99095f",
+      "author": "Knerten24",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/knerten24",
+      "posted_relative": "for 5 t siden · Endret",
+      "text": "Dippen kom feil vei.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
         2
       ],
       "links": [],
-      "char_count": 47,
+      "char_count": 20,
       "has_link": false
     }
   ]

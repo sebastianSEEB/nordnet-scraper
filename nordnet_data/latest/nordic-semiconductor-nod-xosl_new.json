@@ -1,9 +1,25 @@
 {
   "slug": "nordic-semiconductor-nod-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/nordic-semiconductor-nod-xosl",
-  "scraped_at": "2026-12-30T14:43:15.274215+00:00",
+  "scraped_at": "2026-12-30T20:30:45.118943+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "c41e1f64a9619d31",
+      "author": "stock12321",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/stock12321",
+      "posted_relative": "for 1 t siden",
+      "text": "https://ssr.finanstilsynet.no/Home/Details/NO0003055501",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://ssr.finanstilsynet.no/Home/Details/NO0003055501"
+      ],
+      "char_count": 55,
+      "has_link": true
+    }
+  ]
 }

@@ -1,22 +1,37 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-30T14:46:47.341486+00:00",
+  "scraped_at": "2026-12-30T20:34:29.437371+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "total_posts_on_page": 10,
+  "new_posts_count": 2,
   "posts": [
     {
-      "key": "1153bb31a4c7dafc",
-      "author": "I like",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/i-like",
-      "posted_relative": "for 52 min siden",
-      "text": "Når tenker dere at DNB aksjen passer 500 kr.?",
+      "key": "8e304f9df6594d23",
+      "author": "panikkselgeren",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/panikkselgeren",
+      "posted_relative": "for 2 døgn siden",
+      "text": "Skjermingsfradrag 👍🏻",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 20,
+      "has_link": false
+    },
+    {
+      "key": "1c277c7fc4a7a3d8",
+      "author": "kilkenny72",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kilkenny72",
+      "posted_relative": "for 1 t siden",
+      "text": "· 5+ år",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
       "links": [],
-      "char_count": 45,
+      "char_count": 7,
       "has_link": false
     }
   ]
