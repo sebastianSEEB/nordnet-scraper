@@ -1,33 +1,33 @@
 # Nyhets-ML: paper trading-backtest
 
-Generert 2026-12-29T22:25 UTC · 120 aksjer · 39676 børsmeldinger
-Testperiode (modellen har aldri sett disse dagene): 2021-12-01 → 2026-12-29
+Generert 2026-12-30T22:26 UTC · 120 aksjer · 39690 børsmeldinger
+Testperiode (modellen har aldri sett disse dagene): 2021-12-01 → 2026-12-30
 
 | | ML-strategi | Regel (KOG-mønster) | OSEBX |
 |---|---|---|---|
-| Total avkastning | +11.0 % | +8.0 % | +84.2 % |
-| Årlig (CAGR) | +2.1 % | +1.5 % | +12.8 % |
-| Største fall | -31.9 % | -5.7 % | -16.1 % |
-| Sharpe | 0.20 | 0.45 | 0.91 |
-| Handler | 984 | 56 | – |
-| Treffrate | +50.5 % | +55.4 % | – |
+| Total avkastning | +8.2 % | +8.0 % | +84.1 % |
+| Årlig (CAGR) | +1.6 % | +1.5 % | +12.8 % |
+| Største fall | -49.7 % | -5.7 % | -16.1 % |
+| Sharpe | 0.18 | 0.45 | 0.91 |
+| Handler | 990 | 56 | – |
+| Treffrate | +48.4 % | +55.4 % | – |
 
-**Tilfeldighetstest:** 68.3 % av 300 tilfeldige porteføljer med samme handelsfrekvens endte like godt eller bedre (median tilfeldig: +28.1 %).
+**Tilfeldighetstest:** 70.3 % av 300 tilfeldige porteføljer med samme handelsfrekvens endte like godt eller bedre (median tilfeldig: +22.7 %).
 
-**AUC ut-av-utvalget:** 0.501 (0,50 = mynt­kast) · **IC:** 0.014 (t = 3.8)
+**AUC ut-av-utvalget:** 0.501 (0,50 = mynt­kast) · **IC:** 0.014 (t = 3.6)
 
 ## Viktigste signaler (permutasjon, siste 9 mnd)
 
-- Kursreaksjon på forrige rapport: +0.0063
-- Avkastning 120 d: +0.0041
-- Kursreaksjon på kontrakter 90 d: +0.0039
-- Rang volatilitet: +0.0034
-- OSEBX volatilitet: +0.0028
-- Rang avkastning 60 d: +0.0027
-- Avkastning 60 d: +0.0025
-- Omsetning (log): +0.0020
+- Rang volatilitet: +0.0065
+- Kursreaksjon på forrige rapport: +0.0062
+- Avkastning 120 d: +0.0044
+- Kursreaksjon på kontrakter 90 d: +0.0042
+- OSEBX volatilitet: +0.0038
+- Rang avkastning 60 d: +0.0037
+- Omsetning (log): +0.0034
+- Tilbakekjøp 90 d: +0.0018
+- OSEBX 20 d: +0.0015
 - Avkastning 5 d: +0.0015
-- Tilbakekjøp 90 d: +0.0014
 
 ## ⚠ Sentiment-scoringen feiler
 
@@ -35,21 +35,21 @@ Siste forsøk 2026-10-30T12:59: HTTP 400: {"type":"error","error":{"type":"inval
 
 ## Forumsentiment som tillegg
 
-Periode med forumdata: 2026-08-31 → 2026-12-29 (85 handelsdager, 75 med fasit = ca. 7.5 uavhengige 10-dagersperioder).
+Periode med forumdata: 2026-08-31 → 2026-12-30 (86 handelsdager, 76 med fasit = ca. 7.6 uavhengige 10-dagersperioder).
 
 | Signal | Samme dag (reagerer) | Neste 10 dager (forutsier) | p (tilfeldig) |
 |---|---|---|---|
-| Antall innlegg 5 d | 0.015 | -0.045 | 0.226 |
-| Forum-oppmerksomhet mot normalt | 0.003 | -0.028 | 0.318 |
-| Sentiment 5 d | 0.047 | 0.024 | 0.398 |
-| Sentiment 20 d | 0.023 | 0.075 | 0.03 |
-| Stemningen snur (5 d mot 20 d) | 0.047 | -0.003 | 0.908 |
-| Forum positivt mens kursen faller | None | 0.035 | 0.2 |
-| Andel nyhet/analyse-innlegg | 0.021 | -0.008 | 0.75 |
-| Modellscore (uten forum) | -0.102 | -0.04 | 0.224 |
-| Kombinert (modell + forum) | -0.194 | -0.015 | 0.59 |
+| Antall innlegg 5 d | 0.014 | -0.042 | 0.242 |
+| Forum-oppmerksomhet mot normalt | 0.005 | -0.029 | 0.3 |
+| Sentiment 5 d | 0.045 | 0.023 | 0.418 |
+| Sentiment 20 d | 0.022 | 0.075 | 0.028 |
+| Stemningen snur (5 d mot 20 d) | 0.046 | -0.005 | 0.796 |
+| Forum positivt mens kursen faller | None | 0.036 | 0.174 |
+| Andel nyhet/analyse-innlegg | 0.021 | -0.005 | 0.826 |
+| Modellscore (uten forum) | -0.103 | -0.034 | 0.302 |
+| Kombinert (modell + forum) | -0.196 | -0.011 | 0.686 |
 
-Paper trading i perioden: modell alene -3.6 % (59 handler), modell + forum -6.5 % (64 handler), OSEBX +3.5 %. Tilfeldig median +4.0 %.
+Paper trading i perioden: modell alene +1.0 % (57 handler), modell + forum +2.9 % (64 handler), OSEBX +3.4 %. Tilfeldig median +4.2 %.
 
 ## Begrensninger
 
