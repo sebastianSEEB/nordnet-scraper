@@ -1,9 +1,65 @@
 {
   "slug": "norsk-hydro-nhy-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/norsk-hydro-nhy-xosl",
-  "scraped_at": "2026-12-30T05:26:57.682288+00:00",
+  "scraped_at": "2026-12-30T13:27:06.223124+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "44fd8e8375d29fbc",
+      "author": "IndexKumulativ",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/indexkumulativ",
+      "posted_relative": "for 3 t siden",
+      "text": "My \"Pal\" Warren said : Vær grådig når andre er redde, og redd når andre er grådige",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        5
+      ],
+      "links": [],
+      "char_count": 82,
+      "has_link": false
+    },
+    {
+      "key": "3c447fd64968083d",
+      "author": "tospann",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tospann",
+      "posted_relative": "for 1 t siden",
+      "text": "Få reelle handler i dette \"verdipapiret\" i dag. Stort sett robothandel",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 70,
+      "has_link": false
+    },
+    {
+      "key": "38d39bcc8278479b",
+      "author": "tospann",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tospann",
+      "posted_relative": "for 1 t siden",
+      "text": "Sitter man loong  \"skal\" man verken være redd eller grådig",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 58,
+      "has_link": false
+    },
+    {
+      "key": "d76e812c7e18f76e",
+      "author": "Raudnord",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/raudnord",
+      "posted_relative": "for 3 t siden",
+      "text": "Ser dessverre ut som kun reversen er i orden",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 44,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,52 @@
 {
   "slug": "axactor-acr-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/axactor-acr-xosl",
-  "scraped_at": "2026-12-30T05:28:08.886003+00:00",
+  "scraped_at": "2026-12-30T13:28:20.853033+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "516bf9d0815515a7",
+      "author": "neeskens",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/neeskens",
+      "posted_relative": null,
+      "text": "25. des. · Endret Får vi en re Prising i 27 eller kommer den i 28 !. Fortesss og Geveran har det ikke travelt. Vi får se. Tenker tilbake kjøp av obligasjon og deretter utbytte er en kurs trigger fremover. Long",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        3
+      ],
+      "links": [],
+      "char_count": 209,
+      "has_link": false
+    },
+    {
+      "key": "59e4d7eb9b7c2296",
+      "author": "neeskens",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/neeskens",
+      "posted_relative": "for 6 min siden",
+      "text": "Litt bedre volum. Har tro på en god utvikling for selskapet i 2027. Håper de kjøper tilbake obligasjonen og betaler utbytter i Q3.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 130,
+      "has_link": false
+    },
+    {
+      "key": "49d502eeb891636c",
+      "author": "Ergate",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ergate",
+      "posted_relative": "for 2 t siden",
+      "text": "Den er sterk nå! Ikke langt til 5-tallet nå…",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 44,
+      "has_link": false
+    }
+  ]
 }

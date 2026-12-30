@@ -1,9 +1,23 @@
 {
   "slug": "vend-marketplaces-vend-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/vend-marketplaces-vend-xosl",
-  "scraped_at": "2026-12-30T05:23:32.445131+00:00",
+  "scraped_at": "2026-12-30T13:23:27.542322+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "5eb03d2cfdcab83a",
+      "author": "skrukken",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/skrukken",
+      "posted_relative": "for 2 t siden",
+      "text": "Analytikerene er veldig delt i synet på Vend. …..",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 49,
+      "has_link": false
+    }
+  ]
 }

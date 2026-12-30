@@ -1,9 +1,69 @@
 {
   "slug": "sal-mar-salm-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sal-mar-salm-xosl",
-  "scraped_at": "2026-12-30T05:25:34.311660+00:00",
+  "scraped_at": "2026-12-30T13:25:37.772218+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 4,
+  "posts": [
+    {
+      "key": "1facf8ea58a68f89",
+      "author": "Kalle1234",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kalle1234",
+      "posted_relative": "for 5 t siden",
+      "text": "Oslo (Infront TDN Direkt): Gjennomsnittlig eksportpris var 89,85 kroner pr kilo for fersk eller kjølt oppdrettslaks i uke 52, opp 11,2 prosent fra foregående uke. Nå snakker vi!!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        3
+      ],
+      "links": [],
+      "char_count": 178,
+      "has_link": false
+    },
+    {
+      "key": "ea3feb4cd63b8e28",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": "for 3 t siden",
+      "text": "Ergo lavere kg-pris i uke 52, og generelt sett lavere priser i Q4/26, pluss lavere volum enn Q4/25 også, betyr vel litt skuffende Q4/26-tall i febr eller hur ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 159,
+      "has_link": false
+    },
+    {
+      "key": "0a6ceac96fcb0a3f",
+      "author": "Moment",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/moment",
+      "posted_relative": "for 3 t siden",
+      "text": "Positivt at prisen gikk opp, men hva med volumet ???",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 52,
+      "has_link": false
+    },
+    {
+      "key": "92665f47ac134025",
+      "author": "Babbai",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/babbai",
+      "posted_relative": "for 2 t siden",
+      "text": "Kordan går det med prisan i dag, Eddie?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 39,
+      "has_link": false
+    }
+  ]
 }

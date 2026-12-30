@@ -1,9 +1,160 @@
 {
   "slug": "thor-medical-trmed-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/thor-medical-trmed-xosl",
-  "scraped_at": "2026-12-30T05:28:51.171853+00:00",
+  "scraped_at": "2026-12-30T13:29:06.209691+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 10,
+  "posts": [
+    {
+      "key": "9051d4cce046f7ce",
+      "author": "Hugoil",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hugoil",
+      "posted_relative": "for 2 t siden",
+      "text": "Ser du noen mønstre som kan være spuriøs handel? Ja, det er flere konkrete mønstre i dataene fra 15.12 til 29.12.2026 som ligner spuriøs handel (strukturell rundgang, kortsiktig derivat-hedging eller kunstig volumskaping uten reelt langsiktig eierskifte), selv om ekte wash trading (samme juridiske eier på begge sider) ikke kan bevises direkte uten ordrebok- og meglerdata: 1. «In-and-Out» nullsum-sykluser (1–3 dagers holdetid) Fire ulike bank- og utlånskonti har bygget opp store poster på 345 000–755 000 aksjer over 1–2 dager, for deretter å tømme hele posten ned til null på dag 3: • BNP Paribas Financial Markets: +304 711 (16.12) → +449 538 (17.12) → -754 249 (18.12). • Nordea Bank Abp – Securities Lending: +593 879 (17.12) → +160 788 (18.12) → -754 667 (22.12). (Merk den nesten identiske størrelsen på ~754k aksjer). • BofA Securities Europe SA: +358 945 (17.12) → -358 945 (18.12). • DNB Bank ASA – Meglerkonto innland: +159 461 (16.12) → +185 790 (17.12) → -345 251 (18.12). 2. Speilvendte bevegelser mellom meglerhus og depotbanker (T+1 forskyvning) Flere ganger tømmes én utenlandsk bankkonto nøyaktig samtidig som en tilsvarende post dukker opp hos en annen bank: • 17.12 → 18.12: BofA Securities Europe (-358 945) og J.P. Morgan Securities PLC (-196 615) reduserer kraftig, samtidig som BNY Mellon SA/NV (+192 504) og Merrill Lynch International (+169 973, også Bank of America) dukker opp som nye i topp 300. • 21.12 → 22.12: Merrill Lynch International (-169 973) tømmes, mens Barclays Capital Sec. Ltd Firm (+159 941) og Citibank (+125 000) dukker opp i samme størrelsesorden. • 23.12 → 28.12: ABN AMRO Clearing Bank (-420 086 i topp 100, netto -66 792) og BNY Mellon SA/NV (-338 944) selger ned, mens J.P. Morgan SE (+255 815) og Skandinaviska Enskilda Banken (+129 280) kjøper tilsvarende volum. 3. Sagtann-mønster hos J.P. Morgan Securities PLC og indekskonti • J.P. Morgan Securities PLC: Har endret beholdning i samtlige 8 overganger, med annenhver dag kjøp og salg (-216k → +358k → -197k → +4k → -33k → +14k → +64k → -75k), slik at nettoresultatet over to uker kun er -81k til tross for 1,29 millioner aksjer i brutto bevegelse. • Storebrand Indeks: Svinger kraftig frem og tilbake (-192k → +200k → +131k → -462k → +210k → +417k), noe som tyder på hyppig utlån og tilbakelevering av aksjer til meglerhus rather enn vanlig fondsforvaltning. Hva dette indikerer i praksis Dette mønsteret er typisk for algoritmisk market making, syntetiske swap-posisjoner (TRS/CFD) og verdipapirutlån mellom prime brokers, der aksjer flyttes mellom meglerbøker for å skape likviditet, dekke kortsiktige leveringsforpliktelser eller flytte risiko uten at det ligger reelle, langsiktige investorer bak omsetningen. Har du fått opp dagens liste for 30.12.2026 [handel 23.12] i aksjeeierregisteret.no? Lim inn sidene (1–100, 101–200, 201–300, 301–400), så ser vi om disse meglerkontoene fortsetter rundgangen før jul. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        2
+      ],
+      "links": [],
+      "char_count": 2942,
+      "has_link": false
+    },
+    {
+      "key": "b7b19ad249d82e1e",
+      "author": "Hugoil",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hugoil",
+      "posted_relative": "for 3 t siden",
+      "text": "Jeg vil si det er størst sjangs for at formert candlestick salgssignal bear 3 gaps up på lurekulevisa til DNB sprekker..",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 120,
+      "has_link": false
+    },
+    {
+      "key": "11c47faced54aa3f",
+      "author": "Notrich",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/notrich",
+      "posted_relative": "for 4 t siden",
+      "text": "Bryter den 3,6 med volum bør lunten være farlig nær kruttet som sender raketten vertikalt 😬😅",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        5
+      ],
+      "links": [],
+      "char_count": 92,
+      "has_link": false
+    },
+    {
+      "key": "8cb61921cc5e9ea6",
+      "author": "Grytten",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/grytten",
+      "posted_relative": "for 3 t siden · Endret",
+      "text": "Jeg tror også det. Litt dumt om man må permitere fordi man venter på en formalitet.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 83,
+      "has_link": false
+    },
+    {
+      "key": "efadd1a71b2401d7",
+      "author": "vehaa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vehaa",
+      "posted_relative": "for 2 t siden",
+      "text": "Blir ikke rakett av dette mine hens.  Hold og logg av. 😅",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 56,
+      "has_link": false
+    },
+    {
+      "key": "9dd8ec53db702a1d",
+      "author": "GeitPåBadeland",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/geitpabadeland",
+      "posted_relative": "for 2 t siden",
+      "text": "· Ikke hat spillet, bli en ekte spiller ;)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 42,
+      "has_link": false
+    },
+    {
+      "key": "d31170adc1f46d5f",
+      "author": "vehaa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/vehaa",
+      "posted_relative": "for 1 t siden · Endret",
+      "text": "Bra den. Noen detaljer jeg merket meg. 👌",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 40,
+      "has_link": false
+    },
+    {
+      "key": "cfc2a501cacebcd6",
+      "author": "Trmed",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/trmed",
+      "posted_relative": "for 1 t siden",
+      "text": "· Fin ny nettside; Thormedical.com",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        7,
+        1
+      ],
+      "links": [],
+      "char_count": 34,
+      "has_link": false
+    },
+    {
+      "key": "53d2ae45017ac60d",
+      "author": "Daeedor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/daeedor",
+      "posted_relative": "for 1 t siden",
+      "text": "Bra inngang, ellers hold . 😉",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 28,
+      "has_link": false
+    },
+    {
+      "key": "cc525370127ab9c9",
+      "author": "pompingen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/pompingen",
+      "posted_relative": "for 5 t siden",
+      "text": "Snart kommer grønt lys🚦",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4,
+        4
+      ],
+      "links": [],
+      "char_count": 23,
+      "has_link": false
+    }
+  ]
 }

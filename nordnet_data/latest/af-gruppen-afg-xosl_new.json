@@ -1,9 +1,38 @@
 {
   "slug": "af-gruppen-afg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/af-gruppen-afg-xosl",
-  "scraped_at": "2026-12-30T05:27:19.698027+00:00",
+  "scraped_at": "2026-12-30T13:27:29.818136+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "7ceb672f1588647e",
+      "author": "A20",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/a20",
+      "posted_relative": "for 4 t siden",
+      "text": "Kontrakt på 5,6milliarder er ikke småpenger .  Stadt skipstunnel utgjør 12 prosent  av AF gruppens ordrereserve. Får håpe at dette sikrer god kontantstrøm i 2027-2032 om ikke regjeringen finner på nye vedtak om fremdriften",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 222,
+      "has_link": false
+    },
+    {
+      "key": "b7f3308954270eae",
+      "author": "Turbokrutt",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/turbokrutt",
+      "posted_relative": null,
+      "text": "24. des. Er jo nesten bare \"lommerusk ' \" som selges ( 5-50 aksjer i slengen.) Eneste som tjener på dette er skatteetaten i form av formueskatt og og skatt på ligningsverdi . Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 194,
+      "has_link": false
+    }
+  ]
 }

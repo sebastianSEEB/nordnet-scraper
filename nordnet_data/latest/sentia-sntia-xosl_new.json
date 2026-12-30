@@ -1,9 +1,39 @@
 {
   "slug": "sentia-sntia-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/sentia-sntia-xosl",
-  "scraped_at": "2026-12-30T05:27:33.925509+00:00",
+  "scraped_at": "2026-12-30T13:27:44.659666+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "509b151fe1fca291",
+      "author": "TJ INVEST",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tj-invest",
+      "posted_relative": null,
+      "text": "22. des. Skal denne videre opp? 😃 den har stoppet nær 105.. Som jo også er høyeste kursmål fra analytikere. Den kan vel gå videre, i 2027. Men, jeg vurderer å selge og putte pengene i noe som kan gi større avkastning.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        6
+      ],
+      "links": [],
+      "char_count": 217,
+      "has_link": false
+    },
+    {
+      "key": "f795699e8092326f",
+      "author": "lumiere",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lumiere",
+      "posted_relative": "for 17 min siden",
+      "text": "· Enig beste IPO på lenge eneste fornuftige som kom ut av Ratos på lenge, ha et bra 2027 ☀️",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 91,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,52 @@
 {
   "slug": "borregaard-brg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/borregaard-brg-xosl",
-  "scraped_at": "2026-12-30T05:26:24.379811+00:00",
+  "scraped_at": "2026-12-30T13:26:30.515003+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "03c3fea614338290",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": "for 5 t siden",
+      "text": "Jeg tippet kurs 165 før julaften, ser ut som, kanskje, at det heller skjer før nyttårsaften eller hur ?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 103,
+      "has_link": false
+    },
+    {
+      "key": "15bc774906684444",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": "for 46 min siden",
+      "text": "Ja en tålmodighetsprøve. Blir likevel sett på som en mulig nyttårsrakett, ifølge DNB Carnegie.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 94,
+      "has_link": false
+    },
+    {
+      "key": "6e5adfba261f5b23",
+      "author": "OAST",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/oast",
+      "posted_relative": "for 2 t siden",
+      "text": "Umulig å si, ser ut som en trygg investering nå, men det går oppover med museskritt",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 83,
+      "has_link": false
+    }
+  ]
 }

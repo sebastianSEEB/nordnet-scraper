@@ -1,9 +1,58 @@
 {
   "slug": "bw-lpg-bwlpg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/bw-lpg-bwlpg-xosl",
-  "scraped_at": "2026-12-30T05:22:16.788675+00:00",
+  "scraped_at": "2026-12-30T13:22:05.963111+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "9297e2e08b7861b2",
+      "author": "safe_heaven",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/safe_heaven",
+      "posted_relative": "for 2 t siden · Endret",
+      "text": "Det skal være en analyse publisert på Seeking Alpha fra slutten av nov, som forespeiler et ubytte fra q4 til 22-24.50, men konsensus fra analytikere ellers er rundt 18 kroner, uansett nå når det gjenstår 2 dager av q4 er dette spennende tall. https://seekingalpha.com/article/4973199-bw-lpg-17-percent-yield-own-real-income-not-empty-talk",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [
+        "https://seekingalpha.com/article/4973199-bw-lpg-17-percent-yield-own-real-income-not-empty-talk"
+      ],
+      "char_count": 338,
+      "has_link": true
+    },
+    {
+      "key": "b15208ee09863f92",
+      "author": "Mona-Liisa",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mona-liisa",
+      "posted_relative": null,
+      "text": "26. des. · Endret · I morgen senker Panamakanalen fra 50 fot til 49 fot, men VLGC trenger 44 fot, det senker vel antallet med 2 skip som får passere per døgn. BW LPG bestilte 8 nybygde Panamax som kan passere sidekanaler, men de leveres trolig ikke med start før i 2029, likevel bra for tiden flyr",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        1
+      ],
+      "links": [],
+      "char_count": 297,
+      "has_link": false
+    },
+    {
+      "key": "d70f8cfde06f5a46",
+      "author": "ALLVIS",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/allvis",
+      "posted_relative": "for 2 t siden",
+      "text": "Takk, bekrefter hva jeg  har observert og konkludert med..Solid selskap.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 72,
+      "has_link": false
+    }
+  ]
 }

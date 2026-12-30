@@ -1,9 +1,39 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2026-12-30T05:25:30.736091+00:00",
+  "scraped_at": "2026-12-30T13:25:33.602725+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "baf2a63859e9c147",
+      "author": "Lordbenji",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lordbenji",
+      "posted_relative": "for 21 t siden",
+      "text": "Har veldig troa på autostore. Tror dere selskaper kommer til å etterspørre avtaler med autostore i kommende år?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        4
+      ],
+      "links": [],
+      "char_count": 111,
+      "has_link": false
+    },
+    {
+      "key": "46714390be9f3f44",
+      "author": "mingus77",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mingus77",
+      "posted_relative": "for 4 t siden",
+      "text": "· Klink JA!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 11,
+      "has_link": false
+    }
+  ]
 }

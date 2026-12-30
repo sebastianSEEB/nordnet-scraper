@@ -1,9 +1,40 @@
 {
   "slug": "havila-shipping-havi-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/havila-shipping-havi-xosl",
-  "scraped_at": "2026-12-30T05:23:00.198335+00:00",
+  "scraped_at": "2026-12-30T13:22:51.687175+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "30d27b7e5805c28a",
+      "author": "Doffen1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/doffen1",
+      "posted_relative": "for 4 t siden",
+      "text": "Obligasjonslånet er tilbakebetalt i dag. :)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        6
+      ],
+      "links": [],
+      "char_count": 43,
+      "has_link": false
+    },
+    {
+      "key": "2af36d0e6cd45d69",
+      "author": "Apex001",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/apex001",
+      "posted_relative": "for 1 t siden",
+      "text": "Innlegget er slettet. Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2
+      ],
+      "links": [],
+      "char_count": 41,
+      "has_link": false
+    }
+  ]
 }

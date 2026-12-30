@@ -1,9 +1,25 @@
 {
   "slug": "blue-nord-bnor-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/blue-nord-bnor-xosl",
-  "scraped_at": "2026-12-30T05:23:18.142372+00:00",
+  "scraped_at": "2026-12-30T13:23:11.216614+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "ba7a9a82833445fa",
+      "author": "Salmo Salar",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/salmo-salar",
+      "posted_relative": "for 1 t siden",
+      "text": "Nå kan vi snart legge til Vår Q4 sitt utbytte og kanskje vi kan legge til Q1 27 også. Det er litt dårlig butikk å ha så mye kapital låst til noen byråkrater får ut fingen og godkjenner fusjonen.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 194,
+      "has_link": false
+    }
+  ]
 }

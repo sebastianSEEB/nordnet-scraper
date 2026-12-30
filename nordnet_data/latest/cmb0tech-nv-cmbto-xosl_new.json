@@ -1,9 +1,54 @@
 {
   "slug": "cmb0tech-nv-cmbto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/cmb0tech-nv-cmbto-xosl",
-  "scraped_at": "2026-12-30T05:23:10.833284+00:00",
+  "scraped_at": "2026-12-30T13:23:02.832095+00:00",
   "first_run": false,
-  "total_posts_on_page": 6,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 7,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "a3f876d240eec06a",
+      "author": "Inbestor",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/inbestor",
+      "posted_relative": "for 58 min siden",
+      "text": "om du får velge mellom Elkem og Cmb, kommende 3-6 mnd hvilken har du mest tro på ?",
+      "reply_count": 2,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 82,
+      "has_link": false
+    },
+    {
+      "key": "c7a640fa27dfa7e3",
+      "author": "PetrusMandrus",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/petrusmandrus",
+      "posted_relative": "for 3 t siden",
+      "text": "Selger det meste når vi bikker nyttår. Må bare utsette skatten er år.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 69,
+      "has_link": false
+    },
+    {
+      "key": "9616b179f3c825ed",
+      "author": "Sky is the limit",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/sky-is-the-limit",
+      "posted_relative": "for 5 t siden",
+      "text": "Går så det suser (smilefjes).",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3,
+        3
+      ],
+      "links": [],
+      "char_count": 29,
+      "has_link": false
+    }
+  ]
 }
