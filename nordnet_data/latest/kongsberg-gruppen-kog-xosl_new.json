@@ -1,9 +1,36 @@
 {
   "slug": "kongsberg-gruppen-kog-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-gruppen-kog-xosl",
-  "scraped_at": "2026-12-31T08:50:35.792064+00:00",
+  "scraped_at": "2026-12-31T14:58:22.584959+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "1d21f4c576a234c1",
+      "author": "mehtalainen",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mehtalainen-1",
+      "posted_relative": "for 1 t siden",
+      "text": "· 👍+ også utbytte + nye Maritime-aksjer. For et år. Mine nyttårshilsener til Norge!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 83,
+      "has_link": false
+    },
+    {
+      "key": "282024f981abf30d",
+      "author": "Fredrik -D",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fredrik-d",
+      "posted_relative": "for 3 t siden",
+      "text": "Den er høyt priset.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 19,
+      "has_link": false
+    }
+  ]
 }

@@ -1,25 +1,82 @@
 {
   "slug": "prosafe-prs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/prosafe-prs-xosl",
-  "scraped_at": "2026-12-31T08:52:57.331878+00:00",
+  "scraped_at": "2026-12-31T15:00:42.859921+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 1,
+  "total_posts_on_page": 8,
+  "new_posts_count": 5,
   "posts": [
     {
-      "key": "8381a9e76d6dcff8",
-      "author": "Mrhifi",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mrhifi",
-      "posted_relative": "for 42 min siden",
-      "text": "Innlegget er slettet.",
+      "key": "bbcecee219cbd670",
+      "author": "Viddami",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/viddami",
+      "posted_relative": "for 2 t siden",
+      "text": "Har lagt inn mange scenarioer viss vi får begge kontraktene og at 50% dekning på Caledonia og en middels rate på Boreas i 28. Middels kurs blir 12-15 uten hensyn til bedre refinansiering",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [
-        2,
+        4,
         1
       ],
       "links": [],
-      "char_count": 21,
+      "char_count": 186,
+      "has_link": false
+    },
+    {
+      "key": "b5782a3155e04cf8",
+      "author": "høiby",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hiby",
+      "posted_relative": "for 26 min siden",
+      "text": "Se for deg en verden hvor markedet er så stramt at de må ta ut nye rigger fra verft. Det hadde blitt moro det😆",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 110,
+      "has_link": false
+    },
+    {
+      "key": "a1599cc4057751fc",
+      "author": "GullBull",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gullbull",
+      "posted_relative": "for 1 t siden",
+      "text": "Godt nytt år - måtte Flotellene kontrakteres som aldri før i 2027.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1,
+        1
+      ],
+      "links": [],
+      "char_count": 66,
+      "has_link": false
+    },
+    {
+      "key": "bec0334d1432bf7a",
+      "author": "Rampeline",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rampeline",
+      "posted_relative": "for 37 min siden",
+      "text": "Ett riktig godt Prosafe år🚀🚀🚀",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 29,
+      "has_link": false
+    },
+    {
+      "key": "ad6d3884558ae7e0",
+      "author": "Viddami",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/viddami",
+      "posted_relative": "for 1 t siden",
+      "text": "· For info : ChatGPT :)",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 23,
       "has_link": false
     }
   ]

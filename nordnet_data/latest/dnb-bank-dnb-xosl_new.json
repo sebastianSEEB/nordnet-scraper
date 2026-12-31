@@ -1,9 +1,25 @@
 {
   "slug": "dnb-bank-dnb-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dnb-bank-dnb-xosl",
-  "scraped_at": "2026-12-31T08:50:32.209819+00:00",
+  "scraped_at": "2026-12-31T14:58:18.028811+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "78909fa964533e00",
+      "author": "tim..",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/tim-3",
+      "posted_relative": "for 3 t siden",
+      "text": "seb11: Da blir det jo i forbindelse med 40-årsjubileet for fusjonen mellom DnC og Bergen Bank. Regner med at du har tatt høyde for jubileumsutbyttet også?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 154,
+      "has_link": false
+    }
+  ]
 }
