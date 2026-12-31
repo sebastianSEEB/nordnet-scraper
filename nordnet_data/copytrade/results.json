@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:27:01.198064+00:00",
+ "generated_at": "2026-12-31T22:11:11.550530+00:00",
  "price_last_date": "2026-12-30",
  "paper_started_at": "2026-10-30T16:04:43.860866+00:00",
  "main_key": "senior_500k|20",
@@ -10,198 +10,198 @@
    "hold": 5,
    "n": 285,
    "n_open": 0,
-   "avg_ret": 0.010137175996014805,
+   "avg_ret": 0.010137172083776793,
    "median_ret": 0.005747208346977839,
-   "hit_rate": 0.5368421052631579,
-   "avg_excess": 0.01041060077091925,
+   "hit_rate": 0.5403508771929825,
+   "avg_excess": 0.010410596858681237,
    "beat_bench": 0.5473684210526316,
-   "t_stat": 2.4555433965601563,
-   "total_pnl": 28890.9515886422
+   "t_stat": 2.455542551022701,
+   "total_pnl": 28890.94043876387
   },
   "senior_500k|20": {
    "label": "CEO/CFO/styreleder, ≥ 500k",
    "hold": 20,
    "n": 258,
    "n_open": 1,
-   "avg_ret": 0.021087006929157843,
-   "median_ret": 0.012146238269266862,
+   "avg_ret": 0.021086993386179496,
+   "median_ret": 0.012146376423463279,
    "hit_rate": 0.562015503875969,
-   "avg_excess": 0.01162512172205093,
+   "avg_excess": 0.011625108179072587,
    "beat_bench": 0.5193798449612403,
-   "t_stat": 1.6391377628211334,
-   "total_pnl": 54404.47787722724
+   "t_stat": 1.6391360101829386,
+   "total_pnl": 54404.4429363431
   },
   "senior_500k|60": {
    "label": "CEO/CFO/styreleder, ≥ 500k",
    "hold": 60,
    "n": 221,
    "n_open": 10,
-   "avg_ret": 0.056606835661631924,
+   "avg_ret": 0.05660683704792458,
    "median_ret": 0.04281100905580759,
-   "hit_rate": 0.5656108597285068,
-   "avg_excess": 0.020518519916112633,
+   "hit_rate": 0.5701357466063348,
+   "avg_excess": 0.020518521302405283,
    "beat_bench": 0.5067873303167421,
-   "t_stat": 1.5935382705743923,
-   "total_pnl": 125101.1068122066
+   "t_stat": 1.5935384075624037,
+   "total_pnl": 125101.10987591335
   },
   "alle_100k|5": {
    "label": "Alle innsidere, ≥ 100k",
    "hold": 5,
    "n": 889,
    "n_open": 2,
-   "avg_ret": 0.005365651224485587,
+   "avg_ret": 0.0053656504851584035,
    "median_ret": 0.004629647208502563,
-   "hit_rate": 0.5376827896512936,
-   "avg_excess": 0.002767980280131504,
+   "hit_rate": 0.5399325084364455,
+   "avg_excess": 0.002767979540804321,
    "beat_bench": 0.5084364454443194,
-   "t_stat": 1.1620813522993871,
-   "total_pnl": 47700.639385676855
+   "t_stat": 1.1620811125856578,
+   "total_pnl": 47700.63281305818
   },
   "alle_100k|20": {
    "label": "Alle innsidere, ≥ 100k",
    "hold": 20,
    "n": 727,
    "n_open": 6,
-   "avg_ret": 0.017781854675062388,
-   "median_ret": 0.012280463776011441,
-   "hit_rate": 0.5708390646492435,
-   "avg_excess": 0.006423947927165145,
+   "avg_ret": 0.017781851577143525,
+   "median_ret": 0.012280740862446127,
+   "hit_rate": 0.5694635488308115,
+   "avg_excess": 0.0064239448292462845,
    "beat_bench": 0.5103163686382394,
-   "t_stat": 1.5518003519000254,
-   "total_pnl": 129274.08348770365
+   "t_stat": 1.5517996163121877,
+   "total_pnl": 129274.06096583347
   },
   "alle_100k|60": {
    "label": "Alle innsidere, ≥ 100k",
    "hold": 60,
    "n": 544,
    "n_open": 29,
-   "avg_ret": 0.05384025210529385,
+   "avg_ret": 0.0538402524463256,
    "median_ret": 0.032299907118730764,
-   "hit_rate": 0.5808823529411765,
-   "avg_excess": 0.015600855493035574,
+   "hit_rate": 0.5827205882352942,
+   "avg_excess": 0.01560085583406734,
    "beat_bench": 0.5,
-   "t_stat": 1.5552880582137132,
-   "total_pnl": 292890.9714527983
+   "t_stat": 1.5552881906966003,
+   "total_pnl": 292890.9733080109
   },
   "alle_1m|5": {
    "label": "Alle innsidere, ≥ 1 mill",
    "hold": 5,
    "n": 358,
    "n_open": 0,
-   "avg_ret": 0.004263513002473302,
+   "avg_ret": 0.0042635115608250845,
    "median_ret": 0.004300213600076597,
-   "hit_rate": 0.5363128491620112,
-   "avg_excess": 0.002503858570761191,
+   "hit_rate": 0.5391061452513967,
+   "avg_excess": 0.0025038571291129724,
    "beat_bench": 0.5251396648044693,
-   "t_stat": 0.575624036817614,
-   "total_pnl": 15263.37654885444
+   "t_stat": 0.5756237618507087,
+   "total_pnl": 15263.371387753816
   },
   "alle_1m|20": {
    "label": "Alle innsidere, ≥ 1 mill",
    "hold": 20,
    "n": 302,
    "n_open": 1,
-   "avg_ret": 0.014128051180157614,
-   "median_ret": 0.011904881075536222,
+   "avg_ret": 0.01412804228072587,
+   "median_ret": 0.011904840862663302,
    "hit_rate": 0.5695364238410596,
-   "avg_excess": 0.003098301262819297,
+   "avg_excess": 0.003098292363387552,
    "beat_bench": 0.5066225165562914,
-   "t_stat": 0.43299123293003705,
-   "total_pnl": 42666.71456407599
+   "t_stat": 0.43298997358374675,
+   "total_pnl": 42666.68768779214
   },
   "alle_1m|60": {
    "label": "Alle innsidere, ≥ 1 mill",
    "hold": 60,
    "n": 246,
    "n_open": 7,
-   "avg_ret": 0.03215605550556869,
+   "avg_ret": 0.03215606015787284,
    "median_ret": 0.024437518281533066,
    "hit_rate": 0.540650406504065,
-   "avg_excess": -0.004825763367574436,
+   "avg_excess": -0.0048257587152702765,
    "beat_bench": 0.4715447154471545,
-   "t_stat": -0.3778703536428483,
-   "total_pnl": 79103.89654369894
+   "t_stat": -0.37786998356362766,
+   "total_pnl": 79103.90798836714
   },
   "klynge|5": {
    "label": "Klynge: ≥ 2 innsidere kjøper innen 10 d",
    "hold": 5,
    "n": 328,
    "n_open": 1,
-   "avg_ret": 0.0022446761135061243,
+   "avg_ret": 0.0022446709427355,
    "median_ret": 0.004048513823052491,
    "hit_rate": 0.5335365853658537,
-   "avg_excess": 0.00024483562414432037,
+   "avg_excess": 0.00024483045337369674,
    "beat_bench": 0.4725609756097561,
-   "t_stat": 0.06268133475293261,
-   "total_pnl": 7362.537652300069
+   "t_stat": 0.06268001443495486,
+   "total_pnl": 7362.520692172433
   },
   "klynge|20": {
    "label": "Klynge: ≥ 2 innsidere kjøper innen 10 d",
    "hold": 20,
    "n": 260,
    "n_open": 2,
-   "avg_ret": 0.015030054029205974,
-   "median_ret": 0.010718670043570855,
-   "hit_rate": 0.5576923076923077,
-   "avg_excess": 0.0012082004205974154,
+   "avg_ret": 0.015030051975598747,
+   "median_ret": 0.01071866908476149,
+   "hit_rate": 0.5615384615384615,
+   "avg_excess": 0.0012081983669901858,
    "beat_bench": 0.5,
-   "t_stat": 0.16969593105334807,
-   "total_pnl": 39078.14047593556
+   "t_stat": 0.16969565675243353,
+   "total_pnl": 39078.13513655676
   },
   "klynge|60": {
    "label": "Klynge: ≥ 2 innsidere kjøper innen 10 d",
    "hold": 60,
    "n": 218,
    "n_open": 9,
-   "avg_ret": 0.05661862018016197,
-   "median_ret": 0.0470159107666106,
+   "avg_ret": 0.056618616377716036,
+   "median_ret": 0.04701596830889421,
    "hit_rate": 0.6055045871559633,
-   "avg_excess": 0.011701318307577263,
+   "avg_excess": 0.01170131450513133,
    "beat_bench": 0.5091743119266054,
-   "t_stat": 0.8960802827392379,
-   "total_pnl": 123428.5919927531
+   "t_stat": 0.896079990646988,
+   "total_pnl": 123428.583703421
   }
  },
  "main": {
   "stats": {
    "n": 258,
    "n_open": 1,
-   "avg_ret": 0.021087006929157843,
-   "median_ret": 0.012146238269266862,
+   "avg_ret": 0.021086993386179496,
+   "median_ret": 0.012146376423463279,
    "hit_rate": 0.562015503875969,
-   "avg_excess": 0.01162512172205093,
+   "avg_excess": 0.011625108179072587,
    "beat_bench": 0.5193798449612403,
-   "t_stat": 1.6391377628211334,
-   "total_pnl": 54404.47787722724
+   "t_stat": 1.6391360101829386,
+   "total_pnl": 54404.4429363431
   },
   "by_year": {
    "2020": {
     "n": 45,
-    "avg_excess": 0.03070647672569934
+    "avg_excess": 0.030706457555085536
    },
    "2021": {
     "n": 35,
-    "avg_excess": -0.011862067460416523
+    "avg_excess": -0.01186211420785492
    },
    "2022": {
     "n": 50,
-    "avg_excess": -0.002165105519887447
+    "avg_excess": -0.002165112200785768
    },
    "2023": {
     "n": 33,
-    "avg_excess": 0.004171094645502292
+    "avg_excess": 0.004171083776813286
    },
    "2024": {
     "n": 28,
-    "avg_excess": 0.008355292592536577
+    "avg_excess": 0.008355277879103328
    },
    "2025": {
     "n": 30,
-    "avg_excess": 0.030457891211613155
+    "avg_excess": 0.03045790091865338
    },
    "2026": {
     "n": 37,
-    "avg_excess": 0.023123960445962842
+    "avg_excess": 0.023123955533155566
    }
   },
   "equity": [
@@ -1179,11 +1179,11 @@
    ],
    [
     "2024-02-04",
-    21663
+    21662
    ],
    [
     "2024-02-11",
-    21663
+    21662
    ],
    [
     "2024-02-18",
@@ -1311,43 +1311,43 @@
    ],
    [
     "2024-09-22",
-    26446
+    26445
    ],
    [
     "2024-09-29",
-    26446
+    26445
    ],
    [
     "2024-10-06",
-    26446
+    26445
    ],
    [
     "2024-10-13",
-    26446
+    26445
    ],
    [
     "2024-10-20",
-    26446
+    26445
    ],
    [
     "2024-10-27",
-    26446
+    26445
    ],
    [
     "2024-11-03",
-    26446
+    26445
    ],
    [
     "2024-11-10",
-    26446
+    26445
    ],
    [
     "2024-11-17",
-    26446
+    26445
    ],
    [
     "2024-11-24",
-    26446
+    26445
    ],
    [
     "2024-12-01",
@@ -1579,7 +1579,7 @@
    ],
    [
     "2026-01-04",
-    42305
+    42304
    ],
    [
     "2026-01-11",
@@ -1663,7 +1663,7 @@
    ],
    [
     "2026-05-31",
-    42091
+    42090
    ],
    [
     "2026-06-07",
@@ -2291,10 +2291,10 @@
     "entry_date": "2026-05-29",
     "exit_date": "2026-06-26",
     "days_held": 20,
-    "ret": 0.04315614940231094,
+    "ret": 0.04315614631423759,
     "bench_ret": -0.04941559752598934,
-    "excess": 0.09257174692830028,
-    "pnl": 431.5614940231094,
+    "excess": 0.09257174384022693,
+    "pnl": 431.5614631423759,
     "first_seen": "2026-10-30T16:04:49.846602+00:00"
    },
    {
@@ -2309,10 +2309,10 @@
     "entry_date": "2026-05-26",
     "exit_date": "2026-06-23",
     "days_held": 20,
-    "ret": 0.048402926045004735,
+    "ret": 0.04840281223236076,
     "bench_ret": -0.04745275511194391,
-    "excess": 0.09585568115694865,
-    "pnl": 484.02926045004733,
+    "excess": 0.09585556734430467,
+    "pnl": 484.0281223236076,
     "first_seen": "2026-10-30T16:04:49.846599+00:00"
    },
    {
@@ -2601,9 +2601,9 @@
   ]
  },
  "stars": {
-  "profiles_checked": 6209,
-  "three_star": 829,
-  "two_star": 1202,
+  "profiles_checked": 6235,
+  "three_star": 831,
+  "two_star": 1218,
   "top_users": [
    {
     "user": "nordnetadrian",
@@ -2645,7 +2645,7 @@
     "user": "bennyz",
     "stars": 3,
     "followers": 543,
-    "forum_posts": 28,
+    "forum_posts": 29,
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/bennyz",
     "three_since": "2026-10-31",
     "three_streak_checks": 5
@@ -2672,7 +2672,7 @@
     "user": "ks1977",
     "stars": 3,
     "followers": 525,
-    "forum_posts": 473,
+    "forum_posts": 479,
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/ks1977",
     "three_since": "2026-11-28",
     "three_streak_checks": 3
@@ -2762,7 +2762,7 @@
     "user": "hanharal",
     "stars": 3,
     "followers": 369,
-    "forum_posts": 1,
+    "forum_posts": 2,
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/hanharal",
     "three_since": "2026-12-21",
     "three_streak_checks": 1
@@ -2777,22 +2777,22 @@
     "three_streak_checks": 5
    },
    {
+    "user": "kloroformkluten",
+    "stars": 3,
+    "followers": 355,
+    "forum_posts": 3,
+    "url": "https://www.nordnet.no/aksjeforum/medlemmer/kloroformkluten",
+    "three_since": "2026-11-03",
+    "three_streak_checks": 5
+   },
+   {
     "user": "kiimkong",
     "stars": 3,
     "followers": 352,
     "forum_posts": 3,
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/kiimkong",
     "three_since": "2026-12-03",
-    "three_streak_checks": 2
-   },
-   {
-    "user": "kloroformkluten",
-    "stars": 3,
-    "followers": 337,
-    "forum_posts": 3,
-    "url": "https://www.nordnet.no/aksjeforum/medlemmer/kloroformkluten",
-    "three_since": "2026-11-03",
-    "three_streak_checks": 4
+    "three_streak_checks": 3
    },
    {
     "user": "keyb9",
@@ -2847,15 +2847,6 @@
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/brukernavn-finnes-allerede",
     "three_since": "2026-11-06",
     "three_streak_checks": 4
-   },
-   {
-    "user": "frydsholt",
-    "stars": 3,
-    "followers": 277,
-    "forum_posts": 3,
-    "url": "https://www.nordnet.no/aksjeforum/medlemmer/frydsholt",
-    "three_since": "2026-12-03",
-    "three_streak_checks": 2
    },
    {
     "user": "rasputin1917",
@@ -2964,6 +2955,15 @@
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/auroraedge",
     "three_since": "2026-11-16",
     "three_streak_checks": 4
+   },
+   {
+    "user": "bastus68",
+    "stars": 3,
+    "followers": 210,
+    "forum_posts": 110,
+    "url": "https://www.nordnet.no/aksjeforum/medlemmer/bastus68",
+    "three_since": "2026-10-30",
+    "three_streak_checks": 5
    }
   ],
   "veterans": [
@@ -3016,7 +3016,7 @@
     "user": "yamarin64dc",
     "stars": 3,
     "followers": 179,
-    "forum_posts": 69,
+    "forum_posts": 70,
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/yamarin64dc",
     "three_since": "2026-10-30",
     "three_streak_checks": 5
@@ -3052,7 +3052,7 @@
     "user": "batty-2",
     "stars": 3,
     "followers": 67,
-    "forum_posts": 107,
+    "forum_posts": 108,
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/batty-2",
     "three_since": "2026-10-30",
     "three_streak_checks": 5
@@ -3061,7 +3061,7 @@
     "user": "zonnoe",
     "stars": 3,
     "followers": 62,
-    "forum_posts": 105,
+    "forum_posts": 108,
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/zonnoe",
     "three_since": "2026-10-30",
     "three_streak_checks": 5
@@ -3079,7 +3079,7 @@
     "user": "peabob",
     "stars": 3,
     "followers": 59,
-    "forum_posts": 45,
+    "forum_posts": 46,
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/peabob",
     "three_since": "2026-10-30",
     "three_streak_checks": 5
@@ -3124,7 +3124,7 @@
     "user": "bennyz",
     "stars": 3,
     "followers": 543,
-    "forum_posts": 28,
+    "forum_posts": 29,
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/bennyz",
     "three_since": "2026-10-31",
     "three_streak_checks": 5
@@ -3169,7 +3169,7 @@
     "user": "ansvarlig-redaktr",
     "stars": 3,
     "followers": 169,
-    "forum_posts": 21,
+    "forum_posts": 22,
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/ansvarlig-redaktr",
     "three_since": "2026-10-31",
     "three_streak_checks": 5
@@ -3223,7 +3223,7 @@
     "user": "aksjeminister",
     "stars": 3,
     "followers": 66,
-    "forum_posts": 18,
+    "forum_posts": 19,
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/aksjeminister",
     "three_since": "2026-10-31",
     "three_streak_checks": 5
@@ -3241,7 +3241,7 @@
     "user": "ape-invest",
     "stars": 3,
     "followers": 49,
-    "forum_posts": 31,
+    "forum_posts": 32,
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/ape-invest",
     "three_since": "2026-10-31",
     "three_streak_checks": 5
@@ -3250,7 +3250,7 @@
     "user": "mrpoopenstein",
     "stars": 3,
     "followers": 43,
-    "forum_posts": 23,
+    "forum_posts": 24,
     "url": "https://www.nordnet.no/aksjeforum/medlemmer/mrpoopenstein",
     "three_since": "2026-10-31",
     "three_streak_checks": 5
@@ -3421,447 +3421,469 @@
   "history_since": "2026-10-30T15:16:29.558016+00:00",
   "recent_posts": [
    {
-    "key": "ec86ee8bf5874e4c",
-    "user": "stortro",
-    "stars": 2,
-    "slug": "circio-holding-crna-xosl",
-    "posted_at": "2026-12-30T19:44:24.879376+00:00",
-    "text": "Ønsker alle et riktig Godt Nyttår 🎉🎉🎉 Har stål  tro  på circio og vi er vel her av en grunn alle, vi håper  bli litt rikere og vi håper medisinene blir knall bra slik at mange syke kan få mye  bedre hjelp🩷 Vi heier og håper på begge deler. Nå er det snart 2027 og det er lenge sid",
-    "sentiment": 0.879,
-    "relevance": 0.7,
-    "in_watchlist": true
-   },
-   {
-    "key": "2071cec18eee512b",
-    "user": "robertkv",
-    "stars": 2,
-    "slug": "kongsberg-automotive-koa-xosl",
-    "posted_at": "2026-12-30T19:37:07.937398+00:00",
-    "text": "Du skriver ganske ålreite innlegg, når du ikke gnåler i kursmål og innsidekjøp OR. Dette er et kompliment. Godt Nytt År!",
-    "sentiment": 0.77,
-    "relevance": 0.45,
-    "in_watchlist": true
-   },
-   {
-    "key": "3bb4a00a1be91703",
-    "user": "rullekake86",
+    "key": "d0d0b980bc8ca10f",
+    "user": "ks1977",
     "stars": 3,
-    "slug": "sats-xosl",
-    "posted_at": "2026-12-30T18:33:37.904746+00:00",
-    "text": "Har prøvd medlemsskap hos både EVO og feel24 i nærheten av der jeg bor, men hardt endt tilbake på SATS etter noen mnd begge gangene.  De kan si hva de vil, men prisen gjenspeiler kvaliteten på både bemanningen, renhold, garderobefasiliteter, utstyret osv.  I tillegg er muligheten",
-    "sentiment": 0.461,
-    "relevance": 0.7,
-    "in_watchlist": true
-   },
-   {
-    "key": "8c641a00c24e6ef3",
-    "user": "shov6",
-    "stars": 3,
-    "slug": "dno-xosl",
-    "posted_at": "2026-12-30T18:33:04.282675+00:00",
-    "text": "Det fins altså 2 av oss. Jeg kjøper ofte bare en liten slant som karma for resten. Litt som med været, derfor har jeg sikkert 6 sett med regntøy jeg har kjøpt bare for å få litt sol igjen.",
-    "sentiment": 0.15,
-    "relevance": 0.35,
-    "in_watchlist": true
-   },
-   {
-    "key": "4b32fbc2e85e2f34",
-    "user": "alexnordnet",
-    "stars": 2,
-    "slug": "kongsberg-gruppen-kog-xosl",
-    "posted_at": "2026-12-30T17:34:33.774556+00:00",
-    "text": "· Det var det for i år. Wow for et vilt år",
-    "sentiment": 0.559,
-    "relevance": 0.25,
-    "in_watchlist": true
-   },
-   {
-    "key": "4e5b77c0794f9b1e",
-    "user": "jak0b",
-    "stars": 2,
-    "slug": "atea-xosl",
-    "posted_at": "2026-12-30T17:33:56.920818+00:00",
-    "text": "Tror vi nærmer oss 8 kr i utbytte. Noen tanker?",
-    "sentiment": 0.094,
-    "relevance": 0.35,
-    "in_watchlist": true
-   },
-   {
-    "key": "adb9d22f391aefdb",
-    "user": "tafjord1",
-    "stars": 2,
-    "slug": "sats-xosl",
-    "posted_at": "2026-12-30T17:33:37.904746+00:00",
-    "text": "Godt nyttår ! Det er mulig at Sats tar seg vann over hodet. De øker kontingenten med ca 35 % til svært mange av medlemmene. Nå er de opp i 800 kroner pr måned for et medlemskap. De har nesten monopol i Norge på treningsstudioer, men allikevel kan det  bli for høy pris for mange. ",
-    "sentiment": 0.137,
-    "relevance": 1.0,
-    "in_watchlist": true
-   },
-   {
-    "key": "05b9f3683c71ec30",
-    "user": "onklskrue",
-    "stars": 2,
-    "slug": "autostore-auto-xosl",
-    "posted_at": "2026-12-30T17:33:08.612138+00:00",
-    "text": "Da ble det 6kr opp pr aksje i år 🥳 Gratulerer til de som fikk med seg verdiøkningen i selskapet. Skal droppe å komme med spådommer fem år frem, men som de selv sier «det beste ligger foran oss». 6kr til neste år hadde vært strålende📈",
-    "sentiment": 0.97,
-    "relevance": 0.45,
-    "in_watchlist": true
-   },
-   {
-    "key": "66ef7fc7a8fc9cc9",
-    "user": "merci",
-    "stars": 2,
-    "slug": "norwegian-air-shuttle-nas-xosl",
-    "posted_at": "2026-12-30T17:30:49.436778+00:00",
-    "text": "takk d samme, med reduserte fly i q3,og lavere flybensinpriser så tror jeg at NAS kommer  med veldig gode tall ( i forhold til normalen) ,forventer G.K i feb. kommer med gode nyheter på Q4 resultatet og info om oppkjøpet",
-    "sentiment": 0.692,
+    "slug": "hunter-group-hunt-xoas",
+    "posted_at": "2026-12-31T16:22:21.714832+00:00",
+    "text": "Du får ikke samme utvikling i 2027 som i 2026 hvis det er det du mener. 2026 markerer (nær) slutten på et 3 årig veddemål på at tankratene (nærmere bestemt TD3C som går gjennom Hormuzstredet) ville være høyere enn ca 55k.  Det startet dårlig og var ikke så langt fra å gå skikkeli",
+    "sentiment": -0.2,
     "relevance": 0.9,
     "in_watchlist": true
    },
    {
-    "key": "df79cecd8ccc55d1",
-    "user": "terrybob-76",
-    "stars": 2,
-    "slug": "blue-nord-bnor-xosl",
-    "posted_at": "2026-12-30T17:30:40.712336+00:00",
-    "text": "Hadde et stort ønske om å forsette å ha Bluenord i porteføljen for å høste gode utbytter i årene fremover, men sånn ble det ikke .  Men vi krysser fingrene for at «nye» Vår Energi med Bluenord, Conoco Philips blir en pengemaskin i årene fremover. Godt nytt år 🥂✨🚀 Så snakkes vi un",
-    "sentiment": 0.939,
-    "relevance": 0.8,
-    "in_watchlist": true
-   },
-   {
-    "key": "6139c1fad63af731",
-    "user": "joneseyman",
-    "stars": 2,
-    "slug": "2020-bulkers-2020-xosl",
-    "posted_at": "2026-12-30T17:29:45.898365+00:00",
-    "text": "· Hvis du tenker på at det siste utbyttet var 129,50 kr, så har det ingenting med nåværende avkastning å gjøre. Selskapet solgte skipene sine og delte ut all verdi til eierne. Derfor 129,50 i utbytte. Nå har de kjøpt nye skip og betalt for disse ved å skape 1,2 milliarder nye aks",
-    "sentiment": -0.001,
-    "relevance": 0.65,
-    "in_watchlist": true
-   },
-   {
-    "key": "8ffa27b02144a0c9",
-    "user": "hulten",
-    "stars": 2,
-    "slug": "circio-holding-crna-xosl",
-    "posted_at": "2026-12-30T16:34:24.879376+00:00",
-    "text": "Circio – noen refleksjoner ved inngangen til 2027 🧬 Del 1 av 2 Da jeg begynte å lese om Circio og sirkulært RNA, var jeg mest opptatt av hvor mye mer protein man kunne få cellene til å produsere. Nå, på tampen av 2026, har jeg nesten blitt mer opptatt av hvor mye som faktisk er n",
-    "sentiment": -0.053,
-    "relevance": 1.0,
-    "in_watchlist": true
-   },
-   {
-    "key": "fa85ed1b08c40807",
-    "user": "zonnoe",
+    "key": "a0590af3176586d4",
+    "user": "kiimkong",
     "stars": 3,
-    "slug": "circio-holding-crna-xosl",
-    "posted_at": "2026-12-30T16:34:24.879376+00:00",
-    "text": "✨✩°｡⋆⸜ ✮ ⋆｡°✩✨✩°｡⋆⸜ ✮ ⋆｡°✩✨ █▀▀ █ █▀█ █▀▀ █ █▀█ █▄▄ █ █▀▄ █▄▄ █ █▄█ ✨✩°｡⋆⸜ ✮ ⋆｡°✩✨✩°｡⋆⸜ ✮ ⋆｡°✩✨         GODT NYTT ÅR💯💥💥",
-    "sentiment": 0.115,
-    "relevance": 0.25,
+    "slug": "prosafe-prs-xosl",
+    "posted_at": "2026-12-31T15:59:51.660899+00:00",
+    "text": "Eller hvilken som helst LLM... De er så og si identiske alle sammen for slik info. Best av alt, få info fra folk som faktisk følger selskapet daglig, enda bedre.",
+    "sentiment": 0.861,
+    "relevance": 0.35,
     "in_watchlist": true
    },
    {
-    "key": "2254967af2c5b1f9",
-    "user": "zonnoe",
-    "stars": 3,
-    "slug": "circio-holding-crna-xosl",
-    "posted_at": "2026-12-30T16:34:24.879376+00:00",
-    "text": "Godt nytt år💯💥💥💥💥💥💥💥",
-    "sentiment": 0.82,
-    "relevance": 0.05,
-    "in_watchlist": true
-   },
-   {
-    "key": "b583020877382f04",
-    "user": "ydkd",
+    "key": "595b1a113a4fb1a0",
+    "user": "murrinho",
     "stars": 2,
-    "slug": "dno-xosl",
-    "posted_at": "2026-12-30T16:33:04.282675+00:00",
-    "text": "Bare til info: Jeg har nettopp kjøpt meg inn her. Med min historikk betyr det som regel at kursen snur nedover nå – beklager på forhånd! 🙂",
-    "sentiment": 0.848,
+    "slug": "sats-xosl",
+    "posted_at": "2026-12-31T15:56:45.696383+00:00",
+    "text": "35% økning er jo det ikke. Så billig har ikke medlemskapet vært. Om det er for høy prisøkning er heller et annet spørsmål!",
+    "sentiment": -0.462,
     "relevance": 0.45,
     "in_watchlist": true
    },
    {
-    "key": "c0c2eba3564de8ba",
-    "user": "hanharal",
-    "stars": 3,
-    "slug": "cmb0tech-nv-cmbto-xosl",
-    "posted_at": "2026-12-30T16:30:31.717408+00:00",
-    "text": "_Råoljetank_ VLCC: postiv Q1; lange seilingsdistanser, geopolitikk, nybygg Suezmax: positiv hele året; regional knapphet, handelsmønstre Aframax: positiv hele året; flåtealder, regionale oljestrømmer  _Produkttank_ LR2: nøytral til negativ; stor ordrebok, konkurranse fra råoljeta",
-    "sentiment": 0.113,
-    "relevance": 0.65,
-    "in_watchlist": true
-   },
-   {
-    "key": "d86eb391c45220cd",
-    "user": "knez",
-    "stars": 3,
-    "slug": "hafnia-hafni-xosl",
-    "posted_at": "2026-12-30T16:29:25.182016+00:00",
-    "text": "· Tenksomt, det du spør om heter \"et godt spørsmål\" på dansk. Godt Nyttår.",
-    "sentiment": 0.684,
+    "key": "d2225219f39796a5",
+    "user": "bm1985",
+    "stars": 2,
+    "slug": "autostore-auto-xosl",
+    "posted_at": "2026-12-31T15:56:20.007624+00:00",
+    "text": "Noen som kan dele hovedpoenget i artikkelen?",
+    "sentiment": -0.074,
     "relevance": 0.25,
     "in_watchlist": true
    },
    {
-    "key": "80e7aca761122532",
-    "user": "2good2go",
+    "key": "b96f86b6330a203d",
+    "user": "marv",
     "stars": 2,
-    "slug": "circio-holding-crna-xosl",
-    "posted_at": "2026-12-30T15:34:24.879376+00:00",
-    "text": "En pengesterk som plukka til seg ca 200k akjser på slutten der - godt å se andre også har troen på Circio inn i 2027🎉❤️ Må feiringen i morgen bli heilmax - husk, ikkje alkohol og fyrverkeri!! Ta vare på hverandre å oppføre dere!  Godt nyttår🥂🍾💃 Vis 1 kommentar til",
-    "sentiment": 0.883,
-    "relevance": 0.7,
+    "slug": "blue-nord-bnor-xosl",
+    "posted_at": "2026-12-31T15:54:06.910293+00:00",
+    "text": "Nei, bedre å vente til neste år",
+    "sentiment": -0.352,
+    "relevance": 0.25,
     "in_watchlist": true
    },
    {
-    "key": "7055c76071885f29",
-    "user": "ericen",
+    "key": "e08de5536c6755d8",
+    "user": "ogellers",
     "stars": 3,
-    "slug": "sats-xosl",
-    "posted_at": "2026-12-30T15:33:37.904746+00:00",
-    "text": "eller ro-maskinen som det kalles på SATS ;-)",
-    "sentiment": 0.354,
+    "slug": "hoegh-autoliners-hauto-xosl",
+    "posted_at": "2026-12-31T15:53:30.713107+00:00",
+    "text": "Jeg våger ikke å kjøpe shipping no, men jeg har heller ingen planer om å selge de jeg har. Heldigvis kommet inn på gode nivåer i alle segmentene. Tror vi får et godt 2027 med utbytter",
+    "sentiment": 0.482,
+    "relevance": 0.45,
+    "in_watchlist": true
+   },
+   {
+    "key": "549a9685f1f318a5",
+    "user": "ogellers",
+    "stars": 3,
+    "slug": "himalaya-shipping-hshp-xosl",
+    "posted_at": "2026-12-31T15:53:19.648169+00:00",
+    "text": "Jeg er glad utbyttet først kommer i januar. Lettere å få et solid 2027 som forhåpentligvis kan konkurrere med 2026",
+    "sentiment": 0.959,
+    "relevance": 0.35,
+    "in_watchlist": true
+   },
+   {
+    "key": "ea9ff4e626b4a065",
+    "user": "korona",
+    "stars": 2,
+    "slug": "frontline-fro-xosl",
+    "posted_at": "2026-12-31T15:52:48.622651+00:00",
+    "text": "55,16 $, og NYSE peers tilsvarende",
+    "sentiment": -0.019,
+    "relevance": 0.25,
+    "in_watchlist": true
+   },
+   {
+    "key": "4c7dca1ad14c7d48",
+    "user": "carrlo",
+    "stars": 2,
+    "slug": "kongsberg-automotive-koa-xosl",
+    "posted_at": "2026-12-31T15:00:51.021562+00:00",
+    "text": "😂👍👏",
+    "sentiment": null,
+    "relevance": null,
+    "in_watchlist": true
+   },
+   {
+    "key": "85394def3f1fd22a",
+    "user": "sjogland",
+    "stars": 3,
+    "slug": "dof-group-dofg-xosl",
+    "posted_at": "2026-12-31T14:37:15.097174+00:00",
+    "text": "Tenker det blir ett bra år for DOF, Sea1, Soff,Soma og flere i samme bransjen👍🏻",
+    "sentiment": 0.858,
     "relevance": 0.6,
     "in_watchlist": true
    },
    {
-    "key": "d9c98fcb0a598811",
-    "user": "nokar",
+    "key": "e0cd7ed3c6aaa315",
+    "user": "rampeline",
     "stars": 2,
-    "slug": "end-r-endur-xosl",
-    "posted_at": "2026-12-30T15:33:24.640085+00:00",
-    "text": "gleder meg til ett år fremover med denne  ser jo meget lovende ut over 100% stigning pr år  godt nytt år :)",
-    "sentiment": 0.923,
-    "relevance": 0.7,
-    "in_watchlist": true
-   },
-   {
-    "key": "9a0427fe19d34ef2",
-    "user": "batty-2",
-    "stars": 3,
-    "slug": "vend-marketplaces-vend-xosl",
-    "posted_at": "2026-12-30T15:30:58.225058+00:00",
-    "text": "TA: Triangel med tydelig motstandsnivå ved 235-237 nivået. Testet en del ganger og kan komme et brudd opp her...",
-    "sentiment": -0.447,
-    "relevance": 0.25,
-    "in_watchlist": true
-   },
-   {
-    "key": "ef9e117bb607a581",
-    "user": "merci",
-    "stars": 2,
-    "slug": "norwegian-air-shuttle-nas-xosl",
-    "posted_at": "2026-12-30T15:30:49.436778+00:00",
-    "text": "prisen på flybensin ned ca 25 % siden oktober , og synkende pga. økende raffinering,og lavere oljepris. Nas har hedget lite for 2027,kan vise seg å være smart. GLEDER meg til nltg er i cocpit og vi kan utvikle og se synergier.Jeg tenker at vi ser NAS over 20.- i løpet av 2027",
-    "sentiment": 0.465,
-    "relevance": 0.8,
-    "in_watchlist": true
-   },
-   {
-    "key": "74f4b7e6ac33352a",
-    "user": "tef1",
-    "stars": 3,
-    "slug": "blue-nord-bnor-xosl",
-    "posted_at": "2026-12-30T15:30:40.712336+00:00",
-    "text": "Etter et meget godt børsår, vil jeg ønske alle med aksjonærer det beste for det nye kommende børsår og bare glede seg til fusjonen blir avsluttet og overføringer av kontanter, mange Vår aksjer, utbytter og nye eventyr starter. Et riktig Godt Nyttår 2027👌🤩🎉🍾🥂🚀",
+    "slug": "autostore-auto-xosl",
+    "posted_at": "2026-12-31T14:25:01.580903+00:00",
+    "text": "Godt nytt Autostore år🚀🚀🚀",
     "sentiment": 1.0,
-    "relevance": 0.65,
+    "relevance": 0.6,
     "in_watchlist": true
    },
    {
-    "key": "5485d1535f23c201",
-    "user": "mr-brolin",
+    "key": "bec0334d1432bf7a",
+    "user": "rampeline",
     "stars": 2,
-    "slug": "capital-tankers-corp-capt-merk",
-    "posted_at": "2026-12-30T15:30:36.349627+00:00",
-    "text": "· Ta en titt på analytikernes kursmål, og flere i forumet har spådd fremover, og annenhver dag er det masse å lese",
-    "sentiment": 0.34,
-    "relevance": 0.45,
+    "slug": "prosafe-prs-xosl",
+    "posted_at": "2026-12-31T14:23:42.763344+00:00",
+    "text": "Ett riktig godt Prosafe år🚀🚀🚀",
+    "sentiment": 1.0,
+    "relevance": 0.6,
     "in_watchlist": true
    },
    {
-    "key": "286bc12083d9f7a1",
-    "user": "ks1977",
-    "stars": 3,
-    "slug": "2020-bulkers-2020-xosl",
-    "posted_at": "2026-12-30T15:29:45.898365+00:00",
-    "text": "Nei, det skal den ikke. Dersom de gjentar bragden med (nesten) 4x på 7 år som de gjorde med bulkskipene så ser du 12kr i 2033... (ref emisjonskursen på 0,299USD)  Tullekursene - før de 1200 millioner unoterte aksjene ble samlet på samme ISIN som de 22 millioner gamle noterte aksj",
-    "sentiment": -0.501,
-    "relevance": 0.65,
-    "in_watchlist": true
-   },
-   {
-    "key": "33a460ef73d8116a",
-    "user": "ks1977",
-    "stars": 3,
-    "slug": "okeanis-eco-tankers-oet-xosl",
-    "posted_at": "2026-12-30T15:29:20.707632+00:00",
-    "text": "Problemet er jo ordreboka, både for crude og produkt - vel, de fleste segment innen shipping.  Det kan godt være at det fortsatt er gode penger å hente i tank - avhenger av når og hvordan ting løser seg med Iran. Jeg har solgt, men tror likevel at oppsiderisikoen er større enn ne",
-    "sentiment": -0.465,
-    "relevance": 0.55,
-    "in_watchlist": true
-   },
-   {
-    "key": "c61119adfb3134e9",
-    "user": "alanarkus",
+    "key": "fdb982a130eaa38a",
+    "user": "egpml",
     "stars": 2,
-    "slug": "hunter-group-hunt-xoas",
-    "posted_at": "2026-12-30T14:43:35.308068+00:00",
-    "text": "· Ikke kall meg det...",
-    "sentiment": -0.496,
+    "slug": "circio-holding-crna-xosl",
+    "posted_at": "2026-12-31T14:18:13.874263+00:00",
+    "text": "Godt Nyttår",
+    "sentiment": 0.634,
     "relevance": 0.05,
     "in_watchlist": true
    },
    {
-    "key": "b463791aafccc256",
-    "user": "kabi22",
-    "stars": 3,
-    "slug": "cmb0tech-nv-cmbto-xosl",
-    "posted_at": "2026-12-30T14:37:02.180614+00:00",
-    "text": "Starter opp i US nå",
-    "sentiment": 0.037,
-    "relevance": 0.05,
-    "in_watchlist": true
-   },
-   {
-    "key": "0931c6c549ac5df4",
-    "user": "ksv89",
+    "key": "82bdd9447af26ef3",
+    "user": "marbella1",
     "stars": 2,
-    "slug": "circio-holding-crna-xosl",
-    "posted_at": "2026-12-30T14:35:43.098083+00:00",
-    "text": "Var ikke du nettopp sint?",
-    "sentiment": -0.681,
-    "relevance": 0.25,
-    "in_watchlist": true
-   },
-   {
-    "key": "a96637c193c42faf",
-    "user": "elgat",
-    "stars": 2,
-    "slug": "circio-holding-crna-xosl",
-    "posted_at": "2026-12-30T14:32:43.098083+00:00",
-    "text": "Ikke for en kurs på 9,07 vel?🙈",
-    "sentiment": -0.036,
+    "slug": "moreld-morld-xosl",
+    "posted_at": "2026-12-31T13:56:42.321418+00:00",
+    "text": "Det er mye flere kontrakter på gang enn den på Venus feltet",
+    "sentiment": 0.041,
     "relevance": 0.35,
     "in_watchlist": true
    },
    {
-    "key": "db6b492fcc4cb3ed",
-    "user": "pinarello",
+    "key": "2579684b158e323f",
+    "user": "ieneriksen",
+    "stars": 2,
+    "slug": "frontline-fro-xosl",
+    "posted_at": "2026-12-31T13:53:19.521014+00:00",
+    "text": "Noen fyrte lunta på nyttårsraketten 🥳",
+    "sentiment": -0.336,
+    "relevance": 0.25,
+    "in_watchlist": true
+   },
+   {
+    "key": "ed06cb6be28b4b6b",
+    "user": "tommy-ds-larsen",
     "stars": 3,
-    "slug": "norwegian-air-shuttle-nas-xosl",
-    "posted_at": "2026-12-30T14:30:49.436778+00:00",
-    "text": "Liten oppsummering og grunnen til at jeg har troen på NAS: Status på NAS: Ned 16 % i 2026 – Er det krise eller mulighet? Det er helt naturlig å bli usikker når aksjen har falt i løpet av året.  Hvorfor falt aksjen i 2026? Luftfartssektoren har i 2026 vært preget av økte drivstoff",
-    "sentiment": 0.168,
+    "slug": "var-energi-var-xosl",
+    "posted_at": "2026-12-31T12:58:41.257130+00:00",
+    "text": "Er ikke dette et gammelt funn?",
+    "sentiment": -0.519,
+    "relevance": 0.25,
+    "in_watchlist": true
+   },
+   {
+    "key": "6ce5c5220809b7b1",
+    "user": "gutti",
+    "stars": 2,
+    "slug": "axactor-acr-xosl",
+    "posted_at": "2026-12-31T11:59:47.713838+00:00",
+    "text": "Er også long, har veldig tro på caset nå som Fortress også er med.  Det blir mye historikk på NPL kjøp når disse selskapene setter seg sammen, og jeg tipper risikoen for bom kjøp går ned. Så er det ACR05 refinansiering til våren og kanskje et lite ut bytte. Så er det bare følge N",
+    "sentiment": 0.735,
+    "relevance": 0.35,
+    "in_watchlist": true
+   },
+   {
+    "key": "643b5aae625e696a",
+    "user": "moment",
+    "stars": 2,
+    "slug": "dno-xosl",
+    "posted_at": "2026-12-31T11:56:57.258850+00:00",
+    "text": "Hei ! Ser nå på Google kjøpsanbefaling av DNO med gjennomsnittlige kursmål  rundt 27,90-28,10 !!! Fortsatt godt NYTT-ÅR !!!",
+    "sentiment": 0.734,
+    "relevance": 0.8,
+    "in_watchlist": true
+   },
+   {
+    "key": "4dde3f5607471ac2",
+    "user": "tesk",
+    "stars": 2,
+    "slug": "var-energi-var-xosl",
+    "posted_at": "2026-12-31T10:58:41.257130+00:00",
+    "text": "Sterkt stigende oljepris og Trump rasler med sablene overfor Iran igjen, kan bli en sterk start på det nye året",
+    "sentiment": 0.656,
+    "relevance": 0.25,
+    "in_watchlist": true
+   },
+   {
+    "key": "89c1a733ccbff3c5",
+    "user": "locamexicana",
+    "stars": 2,
+    "slug": "var-energi-var-xosl",
+    "posted_at": "2026-12-31T10:58:41.257130+00:00",
+    "text": "Oslo Børs stengt idag ?",
+    "sentiment": -0.142,
+    "relevance": 0.15,
+    "in_watchlist": true
+   },
+   {
+    "key": "41cd6da53b77fcd6",
+    "user": "tesk",
+    "stars": 2,
+    "slug": "okea-xosl",
+    "posted_at": "2026-12-31T10:57:23.878523+00:00",
+    "text": "Bare sitt rolig og vent på nyttårs-gaven 🎉",
+    "sentiment": 0.636,
+    "relevance": 0.25,
+    "in_watchlist": true
+   },
+   {
+    "key": "8bfeab572ec7583c",
+    "user": "investor-1-1",
+    "stars": 3,
+    "slug": "scatec-scatc-xosl",
+    "posted_at": "2026-12-31T10:55:30.546072+00:00",
+    "text": "2 av 5 eksperter trekker fram Scatec som vinneraksje i 2027 (Dine Penger - 30.12.) Fem rutinerte aksjeeksperter åpner opp om sine favorittselskaper å investere i nå. Karin Busch, Porteføljeforvalter i Storebrand: \"Det norske fornybarenergiselskapet Scatec går inn i 2027 med gode ",
+    "sentiment": 0.362,
     "relevance": 1.0,
     "in_watchlist": true
    },
    {
-    "key": "2db8af5a6f60773e",
-    "user": "mr-brolin",
-    "stars": 2,
-    "slug": "okeanis-eco-tankers-oet-xosl",
-    "posted_at": "2026-12-30T14:28:50.271558+00:00",
-    "text": "· Jeg har redusert beholdningen i tank og økt i dry bulk og rigg de siste 2 månedene. 2027-28 vil vise om det var riktig. Har en for meg stor porsjon igjen i tank og tror at de kan levere gode utbytter på høye rater en god stund til. Jeg tror ikke vi er i nærheten av en fred i su",
-    "sentiment": -0.089,
-    "relevance": 0.45,
-    "in_watchlist": true
-   },
-   {
-    "key": "06add263d72a9f29",
-    "user": "egpml",
-    "stars": 2,
-    "slug": "circio-holding-crna-xosl",
-    "posted_at": "2026-12-30T14:26:43.098083+00:00",
-    "text": "Ja blir det noe Nytårs tale her",
-    "sentiment": -0.003,
-    "relevance": 0.25,
-    "in_watchlist": true
-   },
-   {
-    "key": "4c63e7ba891e2ccb",
-    "user": "rrleggern",
-    "stars": 2,
-    "slug": "kongsberg-gruppen-kog-xosl",
-    "posted_at": "2026-12-30T14:25:51.533080+00:00",
-    "text": "Pleier å gå opp på slutten av dagen, så da slutter den vel på 409,80",
-    "sentiment": 0.524,
-    "relevance": 0.25,
-    "in_watchlist": true
-   },
-   {
-    "key": "b61d1ca0d933ae43",
-    "user": "linjemannen",
+    "key": "7a0929f231a95334",
+    "user": "adaptsurvive",
     "stars": 2,
     "slug": "blue-nord-bnor-xosl",
-    "posted_at": "2026-12-30T14:25:10.863035+00:00",
-    "text": "Med bare en time igjen av børsåret 2026, så vil jeg gratulere alle BlueNord eiere med et fantastisk børsår! 😊",
-    "sentiment": 0.925,
-    "relevance": 0.8,
+    "posted_at": "2026-12-31T10:54:40.039924+00:00",
+    "text": "· Neste \"BlueNord\" håper jeg blir SED Energy Holdings. Ta en kikk på det selskapet...",
+    "sentiment": 0.307,
+    "relevance": 0.6,
     "in_watchlist": true
    },
    {
-    "key": "a48dbe7778140b46",
-    "user": "salmo-salar",
+    "key": "2ae4908118f50a15",
+    "user": "modernity",
     "stars": 2,
-    "slug": "var-energi-var-xosl",
-    "posted_at": "2026-12-30T14:19:10.983541+00:00",
-    "text": "Hold på hatten, de offisielle oljelagertallene kommer ikke før 16.30 i dag.",
-    "sentiment": -0.169,
-    "relevance": 0.25,
+    "slug": "circio-holding-crna-xosl",
+    "posted_at": "2026-12-31T09:58:13.874263+00:00",
+    "text": "CIRCIO – FRA VITENSKAPELIG TIL KOMMERSIELT GJENNOMBRUDD Dagens innlegg fra Almanack og Hulten illustrerer etter min mening to sider av det samme investeringscaset. Rznomics viser at Big Pharma er villig til å inngå milliardavtaler allerede på et tidlig utviklingsstadium, mens Hul",
+    "sentiment": 0.091,
+    "relevance": 0.9,
     "in_watchlist": true
    },
    {
-    "key": "c75ca5f76a754922",
-    "user": "007-2",
+    "key": "94b147768a54a2c6",
+    "user": "nkamok",
     "stars": 2,
-    "slug": "kongsberg-automotive-koa-xosl",
-    "posted_at": "2026-12-30T14:06:22.595465+00:00",
-    "text": "Bra, godt Nytt År💙🤩",
-    "sentiment": 0.893,
-    "relevance": 0.05,
-    "in_watchlist": true
-   },
-   {
-    "key": "a8e82bcf945e4fb9",
-    "user": "carrlo",
-    "stars": 2,
-    "slug": "kongsberg-automotive-koa-xosl",
-    "posted_at": "2026-12-30T14:06:22.595465+00:00",
-    "text": "KOA søker også en VP AI & Business Transformation, som skal bygge opp en egen AI-avdeling på Kongsberg og rapportere direkte til Trond. De to nye stillingene skal bidra til å skape verdier, og synliggjøre verdiene. Snuoperasjonen fortsetter: vekst, innovasjon, konkurransefortrinn",
-    "sentiment": 0.692,
-    "relevance": 0.8,
-    "in_watchlist": true
-   },
-   {
-    "key": "68759b712f120cea",
-    "user": "speedsjark",
-    "stars": 3,
-    "slug": "frontline-fro-xosl",
-    "posted_at": "2026-12-30T14:02:45.199360+00:00",
-    "text": "· Dagens første sluttkurs på 442k, tips fra Oman",
-    "sentiment": 0.157,
+    "slug": "dno-xosl",
+    "posted_at": "2026-12-31T09:56:57.258850+00:00",
+    "text": "· Ja hvis den fortsetter litt mer opp - gjerne 90 + og flere må sannsynligvis kjøpe seg opp igjen etter skattesaken før nyttår, så tror jeg på en nokså fin stigning på mandag 🙏🤩 Godt nytt år til dere alle 🥳",
+    "sentiment": 0.847,
     "relevance": 0.35,
     "in_watchlist": true
    },
    {
-    "key": "7f11a651704748ec",
-    "user": "tankefull",
+    "key": "5ce926e2caf6eaf4",
+    "user": "hulten",
+    "stars": 2,
+    "slug": "circio-holding-crna-xosl",
+    "posted_at": "2026-12-31T08:50:27.992363+00:00",
+    "text": "Tusen takk for ditt bidrag og riktig godt nyttår 👏🥳🚀",
+    "sentiment": 1.0,
+    "relevance": 0.25,
+    "in_watchlist": true
+   },
+   {
+    "key": "e0a2aa0055cf4728",
+    "user": "annamarta",
+    "stars": 2,
+    "slug": "frontline-fro-xosl",
+    "posted_at": "2026-12-31T08:24:41.358671+00:00",
+    "text": "Godt Nytt År !",
+    "sentiment": 0.743,
+    "relevance": 0.05,
+    "in_watchlist": true
+   },
+   {
+    "key": "cfe8453549212a26",
+    "user": "ks1977",
     "stars": 3,
-    "slug": "okeanis-eco-tankers-oet-xosl",
-    "posted_at": "2026-12-30T13:54:50.271558+00:00",
-    "text": "Om vi tillater oss et tankeeksperiment (jeg legger ut denne kommentaren også på noen andre shippingaksjer): Shipping har vært et bra sted å være i 2026. Tank i særlig grad. Hvordan ser dere på utsiktene for 2027 innen: Tank, dvs. fra produksjon til raffineri. Produkttank, fra raf",
-    "sentiment": 0.064,
-    "relevance": 0.55,
+    "slug": "2020-bulkers-2020-xosl",
+    "posted_at": "2026-12-31T08:07:09.060857+00:00",
+    "text": "Nei, nå som de 1200 millioner unoterte aksjene har havnet på samme ISIN som de gamle 22 millioner noterte så kan ikke alt skje lenger",
+    "sentiment": -0.507,
+    "relevance": 0.65,
+    "in_watchlist": true
+   },
+   {
+    "key": "ede7b7d4f8be3549",
+    "user": "ks1977",
+    "stars": 3,
+    "slug": "hunter-group-hunt-xoas",
+    "posted_at": "2026-12-31T08:04:20.286158+00:00",
+    "text": "Jeg har stusset fælt på hvordan TD3C dalte/falt gjennom første halvdel av desember. Iran har jo eskalert kraftig (mange skipsangrep, men også angrep ved Fujairah m.m) - økt eskalering skulle gi økt risikopremie for å seile gjennom Hormuzstredet og dermed økt TD3C, hvordan kan da ",
+    "sentiment": -0.307,
+    "relevance": 0.45,
+    "in_watchlist": true
+   },
+   {
+    "key": "7bbb9509b5523bab",
+    "user": "gestalter",
+    "stars": 2,
+    "slug": "circio-holding-crna-xosl",
+    "posted_at": "2026-12-31T07:50:27.992363+00:00",
+    "text": "Godt nyttår🍾🎉🥳🚀🚀🚀",
+    "sentiment": 0.96,
+    "relevance": 0.05,
+    "in_watchlist": true
+   },
+   {
+    "key": "ed5ad552b62b6dfe",
+    "user": "ks1977",
+    "stars": 3,
+    "slug": "hunter-group-hunt-xoas",
+    "posted_at": "2026-12-31T07:50:20.286158+00:00",
+    "text": "Hunter sitt eventyr i tank slutter i løpet av mars (evt april) 2027 så vi snakker om ca 4kr etter skatt pr aksje for Eagle Victoria (ved 750k netto pr dag). Det er jo ikke neglisjerbart, men ikke veldig dramatisk.  Personlig så har jeg ikke noen tro på noen umiddelbar løsning, og",
+    "sentiment": 0.128,
+    "relevance": 1.0,
+    "in_watchlist": true
+   },
+   {
+    "key": "20f4efb64e0fa2f5",
+    "user": "mr-brolin",
+    "stars": 2,
+    "slug": "capital-tankers-corp-capt-merk",
+    "posted_at": "2026-12-31T06:46:56.850373+00:00",
+    "text": "· Takk for god oppdatering og godt nytt Må aksjegudene være med oss 2027",
+    "sentiment": 0.898,
+    "relevance": 0.35,
+    "in_watchlist": true
+   },
+   {
+    "key": "fbfebc17304956ee",
+    "user": "lakafanten",
+    "stars": 2,
+    "slug": "prosafe-prs-xosl",
+    "posted_at": "2026-12-31T00:32:48.228964+00:00",
+    "text": "Ikke stol på regnskapstallene her inne. P/E på 0.42 er feil.",
+    "sentiment": -0.648,
+    "relevance": 0.25,
+    "in_watchlist": true
+   },
+   {
+    "key": "7265c70e1a0bc9bc",
+    "user": "sistemann-inn",
+    "stars": 2,
+    "slug": "norsk-hydro-nhy-xosl",
+    "posted_at": "2026-12-30T23:30:40.225838+00:00",
+    "text": "Det blir vanskelig for Norsk Hydro når de viktigste konkurrentene ikke er bundet av Paris-avtalen. All den tid det ikke finnes fnugg av bevis for at globale utslipp endrer klimaet - så ser unektelig Paris-avtalen litt frynsete ut. Da blir det for meg absurd med klimapolitikk.",
+    "sentiment": -0.925,
+    "relevance": 0.7,
+    "in_watchlist": true
+   },
+   {
+    "key": "5f05bf27dababd7a",
+    "user": "sistemann-inn",
+    "stars": 2,
+    "slug": "tomra-systems-tom-xosl",
+    "posted_at": "2026-12-30T23:27:21.193915+00:00",
+    "text": "Pant alt uansett. Om få år så er vi nok ikke alene om å tenke sånn. Tipper Tomra vil profittere stort på å ha vært tidlig ute.",
+    "sentiment": 0.557,
+    "relevance": 0.8,
+    "in_watchlist": true
+   },
+   {
+    "key": "76d66e92fd3d6bad",
+    "user": "stortro",
+    "stars": 2,
+    "slug": "circio-holding-crna-xosl",
+    "posted_at": "2026-12-30T21:30:21.215358+00:00",
+    "text": "Ønsker alle et riktig Godt Nyttår 🎉🎉🎉 Har stål  tro  på circio og vi er vel her av en grunn alle, vi håper  bli litt rikere og vi håper medisinene blir knall bra slik at mange  kan få bedre hjelp🩷 Vi heier og håper på begge deler. Nå er det snart 2027 og det er lenge siden jeg ha",
+    "sentiment": 0.876,
+    "relevance": 0.7,
+    "in_watchlist": true
+   },
+   {
+    "key": "e45ed14252f7292d",
+    "user": "drevil",
+    "stars": 2,
+    "slug": "hunter-group-hunt-xoas",
+    "posted_at": "2026-12-30T21:30:13.375862+00:00",
+    "text": "Kanskje ikke så smart med åpen profil, når du skriver i forumet?",
+    "sentiment": -0.503,
+    "relevance": 0.25,
+    "in_watchlist": true
+   },
+   {
+    "key": "39fa9bb0e97fa788",
+    "user": "dansoren",
+    "stars": 3,
+    "slug": "2020-bulkers-2020-xosl",
+    "posted_at": "2026-12-30T21:25:58.187282+00:00",
+    "text": "· Solgte det jeg hadde 23. des. Kjøpte tilbake samme mengde 29. des. Grunnen er at jeg hadde et lite tap som vil henge med. Nå får jeg bedre oversikt over GAV-en min slik at jeg vet hvor mye/lite jeg har gått i pluss eller minus og slipper å lure. Nå er planen å ligge lavt og ove",
+    "sentiment": 0.283,
+    "relevance": 0.45,
+    "in_watchlist": true
+   },
+   {
+    "key": "f635439505f87cf1",
+    "user": "stortro",
+    "stars": 2,
+    "slug": "circio-holding-crna-xosl",
+    "posted_at": "2026-12-30T20:50:27.992363+00:00",
+    "text": "Ønsker alle et riktig Godt Nyttår 🎉🎉🎉 Har stål  tro  på circio og vi er vel her av en grunn alle, vi håper  bli litt rikere og vi håper medisinene blir knall bra slik at mange  kan få bedre hjelp🩷 Vi heier og håper på begge deler. Nå er det snart 2027 og det er lenge siden jeg ha",
+    "sentiment": 0.876,
+    "relevance": 0.7,
+    "in_watchlist": true
+   },
+   {
+    "key": "678bc1f500f36d7f",
+    "user": "aldririk",
+    "stars": 2,
+    "slug": "scatec-scatc-xosl",
+    "posted_at": "2026-12-30T20:27:34.851526+00:00",
+    "text": "Har lagt merke til at den ofte går ned endel i sluttauksjonen. 🤔 Litt mystisk, men jeg har troen på den i 2027 🤞🚀",
+    "sentiment": 0.491,
+    "relevance": 0.25,
     "in_watchlist": true
    }
   ],
   "trades": [
+   {
+    "id": "star:a0590af3176586d4",
+    "published": "2026-12-31T15:59:51.660899+00:00",
+    "ticker": "PRS.OL",
+    "issuer_name": "prosafe-prs-xosl",
+    "role": "@kiimkong",
+    "value_nok": 0,
+    "title": "Eller hvilken som helst LLM... De er så og si identiske alle sammen for slik info. Best av alt, få info fra folk som fak",
+    "status": "venter",
+    "entry_date": null
+   },
+   {
+    "id": "star:e08de5536c6755d8",
+    "published": "2026-12-31T15:53:30.713107+00:00",
+    "ticker": "HAUTO.OL",
+    "issuer_name": "hoegh-autoliners-hauto-xosl",
+    "role": "@ogellers",
+    "value_nok": 0,
+    "title": "Jeg våger ikke å kjøpe shipping no, men jeg har heller ingen planer om å selge de jeg har. Heldigvis kommet inn på gode ",
+    "status": "venter",
+    "entry_date": null
+   },
    {
     "id": "star:d86eb391c45220cd",
     "published": "2026-12-30T16:29:25.182016+00:00",
@@ -4242,23 +4264,6 @@
     "pnl": 703.2968709757048
    },
    {
-    "id": "star:d89f822b1458f0e0",
-    "published": "2026-12-14T14:43:29.068250+00:00",
-    "ticker": "GSF.OL",
-    "issuer_name": "grieg-seafood-gsf-xosl",
-    "role": "@zwagbag",
-    "value_nok": 0,
-    "title": "Blir nok en liten stund til vi får se utbytte her. Tenker at driften skal stabilisere seg, de må bygge EK også blir det ",
-    "status": "åpen",
-    "entry_date": "2026-12-15",
-    "exit_date": "2026-12-30",
-    "days_held": 9,
-    "ret": -0.016159702366598916,
-    "bench_ret": 0.04810593771368077,
-    "excess": -0.06426564008027968,
-    "pnl": -161.59702366598916
-   },
-   {
     "id": "star:75d2ac180e7e2c1d",
     "published": "2026-12-13T13:38:25.988753+00:00",
     "ticker": "CMBTO.OL",
@@ -4342,35 +4347,18 @@
     "bench_ret": 0.058523056672288076,
     "excess": -0.030001948333473916,
     "pnl": 285.2110833881416
-   },
-   {
-    "id": "star:9a1a09497b896e49",
-    "published": "2026-12-11T10:39:21.254895+00:00",
-    "ticker": "MORG.OL",
-    "issuer_name": "sparebanken-more-morg-xosl",
-    "role": "@ape-invest",
-    "value_nok": 0,
-    "title": "Fikk det ikke med meg, takk for tips. La inn en ordre for syns skyld. PYMWYMI liksom 😁",
-    "status": "åpen",
-    "entry_date": "2026-12-14",
-    "exit_date": "2026-12-30",
-    "days_held": 10,
-    "ret": 0.05457910831785395,
-    "bench_ret": 0.058523056672288076,
-    "excess": -0.003943948354434124,
-    "pnl": 545.7910831785396
    }
   ],
   "stats": {
-   "n": 76,
-   "n_open": 67,
-   "avg_ret": 0.026437900356186084,
-   "median_ret": 0.02316178584098716,
-   "hit_rate": 0.631578947368421,
-   "avg_excess": 0.018799264998637977,
-   "beat_bench": 0.618421052631579,
-   "t_stat": 1.7338310199322928,
-   "total_pnl": 20092.804270701425
+   "n": 75,
+   "n_open": 66,
+   "avg_ret": 0.02697058655558937,
+   "median_ret": 0.023255813953488413,
+   "hit_rate": 0.64,
+   "avg_excess": 0.019351493799687414,
+   "beat_bench": 0.6266666666666667,
+   "t_stat": 1.7634106906290556,
+   "total_pnl": 20227.93991669203
   }
  },
  "combo": {
@@ -4543,8 +4531,8 @@
  },
  "forum_tests": {
   "started_at": "2026-11-13T22:11:34.392881+00:00",
-  "signals_logged": 15623,
-  "signals_new": 442,
+  "signals_logged": 15778,
+  "signals_new": 155,
   "sent_threshold": 0.3,
   "review_at_n": 100,
   "t_hurdle": 3.0,
@@ -4565,7 +4553,7 @@
     "t_weekly": 1.7872721012216877,
     "weeks": 5,
     "open_now": 47,
-    "pending": 4,
+    "pending": 6,
     "ready_for_review": true,
     "passed": false,
     "backtest_avg_excess": 0.0041,
@@ -4587,7 +4575,7 @@
     "t_weekly": 2.1052389396203637,
     "weeks": 3,
     "open_now": 63,
-    "pending": 3,
+    "pending": 5,
     "ready_for_review": false,
     "passed": false,
     "backtest_avg_excess": 0.015,
@@ -4605,11 +4593,11 @@
     "avg_excess": 0.0026937475324502707,
     "beat_bench": 0.531578947368421,
     "t_stat": 0.5981580702038294,
-    "total_pnl": 16469.247795918178,
+    "total_pnl": 16469.247795918174,
     "t_weekly": 0.32244093118170813,
     "weeks": 5,
     "open_now": 54,
-    "pending": 2,
+    "pending": 4,
     "ready_for_review": true,
     "passed": false,
     "backtest_avg_excess": -0.0026,
@@ -4631,7 +4619,7 @@
     "t_weekly": 0.7400375087450908,
     "weeks": 3,
     "open_now": 66,
-    "pending": 3,
+    "pending": 5,
     "ready_for_review": false,
     "passed": false,
     "backtest_avg_excess": -0.0002,
@@ -4648,7 +4636,7 @@
     "hit_rate": 0.5544554455445545,
     "avg_excess": -0.0004945893050814357,
     "beat_bench": 0.5214521452145214,
-    "t_stat": -0.12898825078768242,
+    "t_stat": -0.12898825078768245,
     "total_pnl": 18102.182148747917,
     "t_weekly": -0.05029910061965104,
     "weeks": 5,
