@@ -1,43 +1,9 @@
 {
   "slug": "napatech-napa-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/napatech-napa-xosl",
-  "scraped_at": "2026-12-31T14:56:05.350915+00:00",
+  "scraped_at": "2026-12-31T16:55:26.719062+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 2,
-  "posts": [
-    {
-      "key": "1cc7a477b148b5fa",
-      "author": "Polarstjernen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/polarstjernen",
-      "posted_relative": "for 51 min siden",
-      "text": "Så må vi heller ikke glemme kvantesikker kryptering og Napatech sitt samarbeid med Eideticom. NSA og flere andre myndighetsorganer ber næringslivet fremskynde overgangen til kvantesikker kryptering. https://www.finansavisen.no/teknologi/2026/12/31/8407328/usa-slar-ny-alarm-om-kryptering Løsningen (basert på Eideticoms NoLoad®-plattform) støtter NIST-godkjente kvantesikre algoritmer. Ved å kjøre krypteringen direkte på Napatechs FPGA-baserte SmartNIC-kort reduseres CPU-bruken med opptil 99 %, og strømforbruket synker med rundt 43 %. Kortene håndterer nettverkshastigheter fra 10G helt opp til 100G (og 200G i porteføljen), noe som gjør dem egnet for datasentre, finanssektoren (Fintech), tungregning (HPC) og kritisk infrastruktur. Fordi Napatech bruker programmerbare brikker (FPGA), kan kryptografiske algoritmer oppdateres i ettertid uten at selskapene må bytte ut selve maskinvaren.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        1
-      ],
-      "links": [
-        "https://www.finansavisen.no/teknologi/2026/12/31/8407328/usa-slar-ny-alarm-om-kryptering"
-      ],
-      "char_count": 891,
-      "has_link": true
-    },
-    {
-      "key": "9cdd3010c83bd7cf",
-      "author": "alex70",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/alex70",
-      "posted_relative": "for 1 døgn siden",
-      "text": "NAPATECH – EN TIKKENDE BOMBE? Jeg tror rett og slett mange ikke har forstått hva som kan være i ferd med å skje i Napatech. Vi snakker om et selskap som posisjonerer seg midt i et av verdens heteste vekstområder: AI-infrastruktur og neste generasjons datasentre. Det mest interessante er det CEO Kartik Srinivasan har sagt om 2027. Han har uttalt at én enkelt kunde potensielt kan stå for over 100.000 enheter alene. Samtidig ser selskapet et samlet potensial for ordre på over 100.000 enheter fra flere kundeprogrammer i 2027. La det synke inn litt! Napatech har allerede kommet i kommersiell produksjon med sin første AI-kunde. Første produksjonsordre var på 1.000 enheter, og deretter kom en oppfølgingsordre på ytterligere 2.000 enheter. Dette er ikke lenger bare PowerPoint og lovnader. Teknologien er på vei ut i markedet. Selskapet har dessuten en pipeline med 15 utvalgte AI-muligheter innen nettverk, lagring og overvåking av AI-infrastruktur. Tenk på hva som kan skje dersom flere av disse kundeprogrammene går over i full produksjon! Vi snakker om en helt annen skala enn det Napatech har levert historisk. Det er nettopp dette jeg tror markedet ennå ikke har tatt ordentlig innover seg. Når de store ordrene begynner å komme inn, kan forventningene endre seg raskt. Og når markedet først begynner å prise inn muligheten for slike volumer, kan aksjen få en helt annen oppmerksomhet. Jeg mener Napatech er en av de mest spennende AI-casene på Oslo Børs. Det kan bli veldig interessant å følge utviklingen gjennom 2027. Jeg tror mange kan komme til å ønske at de hadde fulgt bedre med før de store ordrene eventuelt kommer. 🚀 Dette er min vurdering, ikke garanterte ordre eller sikre kursgevinster.  Dokumentasjon: CEO-uttalelsene finnes i Napatechs Q3 2026-presentasjon og resultatkonferanse. Oppfølgingsordren på 2.000 enheter er også omtalt i selskapets børsmelding. Vis 1 kommentar til",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [
-        8,
-        2
-      ],
-      "links": [],
-      "char_count": 1898,
-      "has_link": false
-    }
-  ]
+  "new_posts_count": 0,
+  "posts": []
 }

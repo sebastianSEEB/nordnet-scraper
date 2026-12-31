@@ -1,36 +1,25 @@
 {
   "slug": "kongsberg-gruppen-kog-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kongsberg-gruppen-kog-xosl",
-  "scraped_at": "2026-12-31T14:58:22.584959+00:00",
+  "scraped_at": "2026-12-31T16:57:36.941664+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 2,
+  "total_posts_on_page": 7,
+  "new_posts_count": 1,
   "posts": [
     {
-      "key": "1d21f4c576a234c1",
-      "author": "mehtalainen",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mehtalainen-1",
+      "key": "3809e20efdf00fa5",
+      "author": "Symfoni",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/symfoni",
       "posted_relative": "for 1 t siden",
-      "text": "· 👍+ også utbytte + nye Maritime-aksjer. For et år. Mine nyttårshilsener til Norge!",
+      "text": "Trump vurderer nye angrep mot Iran https://www.dagbladet.no/nyheter/trump-vurderer-nye-angrep-mot-iran/85605620",
       "reply_count": null,
       "is_reply": false,
       "engagement_numbers": [],
-      "links": [],
-      "char_count": 83,
-      "has_link": false
-    },
-    {
-      "key": "282024f981abf30d",
-      "author": "Fredrik -D",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/fredrik-d",
-      "posted_relative": "for 3 t siden",
-      "text": "Den er høyt priset.",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
-      "links": [],
-      "char_count": 19,
-      "has_link": false
+      "links": [
+        "https://www.dagbladet.no/nyheter/trump-vurderer-nye-angrep-mot-iran/85605620"
+      ],
+      "char_count": 111,
+      "has_link": true
     }
   ]
 }
