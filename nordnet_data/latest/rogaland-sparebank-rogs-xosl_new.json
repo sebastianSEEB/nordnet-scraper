@@ -1,9 +1,27 @@
 {
   "slug": "rogaland-sparebank-rogs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/rogaland-sparebank-rogs-xosl",
-  "scraped_at": "2026-12-31T01:32:08.419685+00:00",
+  "scraped_at": "2026-12-31T08:52:15.479851+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "f9badcf4c9156b39",
+      "author": "Erik Norheim",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/erik-norheim",
+      "posted_relative": null,
+      "text": "3. apr. https://e24.no/boers-og-finans/i/QJJAgP/ukens-investtech-kjoep-disse-bankaksjene?utm_source=iosapp&utm_medium=share",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [
+        "https://e24.no/boers-og-finans/i/QJJAgP/ukens-investtech-kjoep-disse-bankaksjene?utm_source=iosapp&utm_medium=share"
+      ],
+      "char_count": 123,
+      "has_link": true
+    }
+  ]
 }

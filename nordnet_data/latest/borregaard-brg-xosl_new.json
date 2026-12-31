@@ -1,9 +1,25 @@
 {
   "slug": "borregaard-brg-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/borregaard-brg-xosl",
-  "scraped_at": "2026-12-31T01:30:05.975954+00:00",
+  "scraped_at": "2026-12-31T08:50:12.348742+00:00",
   "first_run": false,
   "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "fcdd7fdcfdc03bfc",
+      "author": "Rentesrente",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/rentesrente",
+      "posted_relative": null,
+      "text": "27. des. Hans Thrane Nielsen, dyktig Storebrand-forvalter, anbefaler BRG. \" Borregaard driver fortsatt veldig godt, og er repriset ned fra P/E 25x til P/E 15x i løpet av de siste fire år. Selskapet bør klare noe over 10 kroner i EPS både i 2027 og 2028, \"sier han til Finansavisen.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5
+      ],
+      "links": [],
+      "char_count": 281,
+      "has_link": false
+    }
+  ]
 }

@@ -1,9 +1,39 @@
 {
   "slug": "salmon-evolution-salme-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/salmon-evolution-salme-xosl",
-  "scraped_at": "2026-12-31T01:32:44.606730+00:00",
+  "scraped_at": "2026-12-31T08:52:53.168418+00:00",
   "first_run": false,
   "total_posts_on_page": 10,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "e5dc1e8fba30565a",
+      "author": "truebeam",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/truebeam",
+      "posted_relative": "for 2 t siden",
+      "text": "Veldig bra, men sammenlignet med uke 52 i 2024: 111kr og i 2025: 103kr så er det ikke like imponerende. Håper vi ser bedre priser som forespeilet i 2027 og høyere etterspørsel.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 176,
+      "has_link": false
+    },
+    {
+      "key": "904ce310505e154c",
+      "author": "Royskatten1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/royskatten1",
+      "posted_relative": "for 1 døgn siden",
+      "text": "· I veke 52 i 2026 var eksportprisen for fersk laks 89,85 kr/kg, ein auke på 11,2 prosent samanlikna med veka før. Kilde: ssb Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        20,
+        2
+      ],
+      "links": [],
+      "char_count": 145,
+      "has_link": false
+    }
+  ]
 }
