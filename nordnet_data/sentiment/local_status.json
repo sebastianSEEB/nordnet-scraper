@@ -1,8 +1,8 @@
 {
-  "started": "2026-12-30T21:39:56.907033+00:00",
-  "to_model": 443,
-  "rule": 10,
-  "scored": 443,
+  "started": "2026-12-31T21:31:49.828874+00:00",
+  "to_model": 156,
+  "rule": 4,
+  "scored": 156,
   "model": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
   "labels": {
     "0": "negative",
@@ -10,5 +10,5 @@
     "2": "positive"
   },
   "load_errors": [],
-  "finished": "2026-12-30T21:41:08.904449+00:00"
+  "finished": "2026-12-31T21:32:51.786762+00:00"
 }
