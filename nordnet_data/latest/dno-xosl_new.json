@@ -1,9 +1,25 @@
 {
   "slug": "dno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/dno-xosl",
-  "scraped_at": "2026-12-31T16:56:16.486329+00:00",
+  "scraped_at": "2026-12-31T22:28:22.997874+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "617ba18a997ed511",
+      "author": "obed",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/obed",
+      "posted_relative": "for 5 t siden",
+      "text": "Olje over 90$  Godt nyttår folkens",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 34,
+      "has_link": false
+    }
+  ]
 }
