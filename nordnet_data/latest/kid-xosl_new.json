@@ -1,9 +1,81 @@
 {
   "slug": "kid-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kid-xosl",
-  "scraped_at": "2026-12-31T22:29:16.583785+00:00",
+  "scraped_at": "2027-01-01T03:28:37.743338+00:00",
   "first_run": false,
   "total_posts_on_page": 5,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 5,
+  "posts": [
+    {
+      "key": "8eec04aa72c72a13",
+      "author": "snopselger47",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/snopselger47",
+      "posted_relative": null,
+      "text": "28. des. 2026 Historisk sett er vi nå igjen på toppunktet til Kid. Lurer på om dette vil fortsette å stige, har hørt at enten Kid eller Hemtex prøver å trenge seg inn i nye land. Noen som har noen tanker?",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 204,
+      "has_link": false
+    },
+    {
+      "key": "834f1a389fc4b3aa",
+      "author": "Aloso",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/aloso",
+      "posted_relative": null,
+      "text": "10. des. 2026 Nordea oppjusterer kursmålet på Kid til 170 kroner fra 155 kroner og gjentar kjøpsanbefalingen på aksjen, ifølge en analyse torsdag.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        4
+      ],
+      "links": [],
+      "char_count": 146,
+      "has_link": false
+    },
+    {
+      "key": "26f9af1c9a29d6f2",
+      "author": "Hr Dust",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hr-dust",
+      "posted_relative": null,
+      "text": "16. nov. 2026 Ser ingen argumenter for å selge KID nå, her skal vi se nye topper fremover.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 90,
+      "has_link": false
+    },
+    {
+      "key": "53ef4d057cc583cc",
+      "author": "Hr Dust",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/hr-dust",
+      "posted_relative": null,
+      "text": "13. nov. 2026 Det tynnes ut på selgersiden. Får vi et rykk snart? Kurs nå 150,-",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 79,
+      "has_link": false
+    },
+    {
+      "key": "d9b9243a983305ba",
+      "author": "RonniAndreKapital",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/ronniandrekapital",
+      "posted_relative": null,
+      "text": "16. nov. 2026 · Eks-dag i morgen!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 33,
+      "has_link": false
+    }
+  ]
 }
