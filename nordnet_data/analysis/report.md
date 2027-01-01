@@ -1,18 +1,18 @@
 # Forum-sentiment mot avkastning
 
-Generert 2026-12-31 21:33 UTC · 50,299 scorede innlegg · 5,694 aksje-dager · 115 aksjer · 2026-08-27 → 2026-12-29 (87 handelsdager) · marked: OSEBX
+Generert 2027-01-01 21:55 UTC · 51,330 scorede innlegg · 5,704 aksje-dager · 115 aksjer · 2026-08-27 → 2026-12-29 (87 handelsdager) · marked: OSEBX
 
 ## Konklusjon
 
-Sentimentet henger mye tettere sammen med samme dags kurs (0.110) enn neste dags (0.012) – forumet reagerer mest på bevegelser som allerede har skjedd. Neste-dags-sammenhengen (IC 0.010) er ikke statistisk skillbar fra flaks (p = 0.479). Ingen modell slår «gjett 0» på ukjente data ennå – det vanligste utfallet med lite data. Med 87 handelsdager er alt dette foreløpig; ca. 6–12 måneder data trengs før konklusjonene blir solide.
+Sentimentet henger mye tettere sammen med samme dags kurs (0.111) enn neste dags (0.013) – forumet reagerer mest på bevegelser som allerede har skjedd. Neste-dags-sammenhengen (IC 0.011) er ikke statistisk skillbar fra flaks (p = 0.432). Ingen modell slår «gjett 0» på ukjente data ennå – det vanligste utfallet med lite data. Med 87 handelsdager er alt dette foreløpig; ca. 6–12 måneder data trengs før konklusjonene blir solide.
 
 ## 1. Reagerer forumet, eller forutsier det?
 
 | Sammenheng | Korrelasjon (Spearman) | p-verdi | n |
 |---|---|---|---|
-| Sentiment ↔ meravkastning samme dag | 0.110 | 0.000 | 5,690 |
-| Sentiment → meravkastning neste dag | 0.012 | 0.353 | 5,694 |
-| Sentiment → meravkastning neste 5 dager* | 0.008 | 0.540 | 5,464 |
+| Sentiment ↔ meravkastning samme dag | 0.111 | 0.000 | 5,700 |
+| Sentiment → meravkastning neste dag | 0.013 | 0.326 | 5,704 |
+| Sentiment → meravkastning neste 5 dager* | 0.008 | 0.539 | 5,464 |
 
 *5-dagers vinduer overlapper, så p-verdien der er for optimistisk.
 
@@ -20,8 +20,8 @@ Sentimentet henger mye tettere sammen med samme dags kurs (0.110) enn neste dags
 
 ## 2. Tverrsnitts-IC og tilfeldighetstest
 
-Snitt daglig IC: **0.010** (t = 0.74, 87 dager, positiv 53 % av dagene).
-Tilfeldighetstest (2000 stokkinger): p = **0.479**. Stokkede data gir |IC| over 0.027 i 5 % av tilfellene.
+Snitt daglig IC: **0.011** (t = 0.82, 87 dager, positiv 53 % av dagene).
+Tilfeldighetstest (2000 stokkinger): p = **0.432**. Stokkede data gir |IC| over 0.026 i 5 % av tilfellene.
 
 IC over 0,02–0,03 som holder seg over tid regnes som interessant i kvant-verdenen. p under 0,05 betyr at sammenhengen sjelden oppstår av ren flaks.
 
@@ -33,9 +33,9 @@ IC over 0,02–0,03 som holder seg over tid regnes som interessant i kvant-verde
 |---|---|---|---|---|---|---|
 | Gjett 0 (nullmodell) | 1.58 % | 2.41 % | 0.0000 | – | – | – |
 | Gjett snittet | 1.58 % | 2.41 % | -0.0012 | 48.4 % | – | – |
-| Lineær: kun snitt-sentiment | 1.58 % | 2.41 % | -0.0016 | 48.8 % | -0.014 | -0.053 % |
-| Ridge: alle features | 1.59 % | 2.42 % | -0.0051 | 49.1 % | -0.011 | -0.181 % |
-| Gradient boosting (grunne trær) | 1.61 % | 2.44 % | -0.0252 | 50.7 % | 0.017 | 0.002 % |
+| Lineær: kun snitt-sentiment | 1.58 % | 2.41 % | -0.0016 | 48.8 % | -0.011 | 0.002 % |
+| Ridge: alle features | 1.58 % | 2.41 % | -0.0051 | 49.2 % | -0.011 | -0.178 % |
+| Gradient boosting (grunne trær) | 1.60 % | 2.44 % | -0.0247 | 50.2 % | 0.015 | 0.012 % |
 
 R² over 0 betyr at modellen bommer mindre enn å bare gjette 0 % meravkastning. Med daglige aksjeavkastninger er selv 0,005 bra – de fleste ekte signaler er svake.
 
@@ -47,7 +47,7 @@ R² over 0 betyr at modellen bommer mindre enn å bare gjette 0 % meravkastning.
 |---|---|---|
 | Lineær: kun snitt-sentiment | 0.0000 | -0.0016 |
 | Ridge: alle features | 0.0015 | -0.0051 |
-| Gradient boosting (grunne trær) | 0.0619 | -0.0252 |
+| Gradient boosting (grunne trær) | 0.0621 | -0.0247 |
 
 Stort gap = modellen har lært støy i treningsdataene som ikke gjentar seg.
 
