@@ -1,9 +1,41 @@
 {
   "slug": "var-energi-var-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/var-energi-var-xosl",
-  "scraped_at": "2027-01-01T15:26:51.160066+00:00",
+  "scraped_at": "2027-01-01T19:28:59.359922+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "55c6b99c85bfe174",
+      "author": "matsnil",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/matsnil",
+      "posted_relative": "for 10 t siden",
+      "text": "· Verdt å få med seg i helgen https://x.com/chrismartenson/status/2138688977272008743 Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        2
+      ],
+      "links": [
+        "https://x.com/chrismartenson/status/2138688977272008743"
+      ],
+      "char_count": 105,
+      "has_link": true
+    },
+    {
+      "key": "874d251ebf15c7f9",
+      "author": "nopetter",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/nopetter",
+      "posted_relative": "for 52 min siden",
+      "text": "Yankeene som stort sett styrer oljeprisen på børs har for lenge lukket øynene for Hormuz konflikten dem ser heller på bevegelsen i oljemarkedet på hjemmebane som de rett og slett manipulere. Derfor sier han at noen må lyge uten å komme nærmere inn i hvem hva hvorfor",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 266,
+      "has_link": false
+    }
+  ]
 }

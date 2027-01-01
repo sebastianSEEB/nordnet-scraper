@@ -1,9 +1,43 @@
 {
   "slug": "2020-bulkers-2020-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/2020-bulkers-2020-xosl",
-  "scraped_at": "2027-01-01T15:22:05.750495+00:00",
+  "scraped_at": "2027-01-01T19:24:15.650546+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "8733721d5ebb24cb",
+      "author": "lillejohn1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lillejohn1",
+      "posted_relative": "for 3 t siden",
+      "text": "økende interesse i AHTS markedet. https://www.finansavisen.no/energi/2027/01/01/8407502/sveaas-rederi-hoyner-i-ahts",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.finansavisen.no/energi/2027/01/01/8407502/sveaas-rederi-hoyner-i-ahts"
+      ],
+      "char_count": 115,
+      "has_link": true
+    },
+    {
+      "key": "879fc62379419124",
+      "author": "lillejohn1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/lillejohn1",
+      "posted_relative": null,
+      "text": "31. des. 2026 https://www.finansavisen.no/energi/2026/12/31/8407102/spar-opptur-i-2027-kan-gi-nye-topper",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        2,
+        3
+      ],
+      "links": [
+        "https://www.finansavisen.no/energi/2026/12/31/8407102/spar-opptur-i-2027-kan-gi-nye-topper"
+      ],
+      "char_count": 104,
+      "has_link": true
+    }
+  ]
 }
