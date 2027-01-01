@@ -1,9 +1,23 @@
 {
   "slug": "nordic-semiconductor-nod-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/nordic-semiconductor-nod-xosl",
-  "scraped_at": "2027-01-01T11:58:59.284490+00:00",
+  "scraped_at": "2027-01-01T15:23:00.783816+00:00",
   "first_run": false,
-  "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 9,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "c2b310ea0dbd02f0",
+      "author": "NoobieGains",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/noobiegains",
+      "posted_relative": "for 1 min siden",
+      "text": "Så? Kan jo gjerne si litt når du deler en lenke.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 48,
+      "has_link": false
+    }
+  ]
 }

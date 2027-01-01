@@ -1,9 +1,38 @@
 {
   "slug": "prosafe-prs-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/prosafe-prs-xosl",
-  "scraped_at": "2027-01-01T12:04:53.045716+00:00",
+  "scraped_at": "2027-01-01T15:28:50.662821+00:00",
   "first_run": false,
   "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "e0899029f894732e",
+      "author": "Viddami",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/viddami",
+      "posted_relative": null,
+      "text": "31. des. 2026 · For info : ChatGPT :) Vis 1 kommentar til",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        3
+      ],
+      "links": [],
+      "char_count": 57,
+      "has_link": false
+    },
+    {
+      "key": "3bc58c0786ee7230",
+      "author": "Jon333",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/jon333",
+      "posted_relative": "for 1 t siden",
+      "text": "hva er infoen :)",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 16,
+      "has_link": false
+    }
+  ]
 }
