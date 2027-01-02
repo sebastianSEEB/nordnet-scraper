@@ -1,40 +1,24 @@
 {
   "slug": "autostore-auto-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/autostore-auto-xosl",
-  "scraped_at": "2027-01-01T19:27:22.991990+00:00",
+  "scraped_at": "2027-01-02T01:02:15.933846+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 2,
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
   "posts": [
     {
-      "key": "adb2b9f61064d4d2",
+      "key": "06fe32c870119786",
       "author": "KMWD",
       "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/kmwd",
-      "posted_relative": "for 1 t siden",
-      "text": "· https://atoz.amazon/en-us/jobs/job/10639776",
-      "reply_count": null,
+      "posted_relative": "for 4 t siden",
+      "text": "· «Vi designet Amazons første AutoStore-system i Nord-Amerika med unike frosne moduler.»",
+      "reply_count": 1,
       "is_reply": false,
       "engagement_numbers": [
-        2,
-        1
+        4
       ],
-      "links": [
-        "https://atoz.amazon/en-us/jobs/job/10639776"
-      ],
-      "char_count": 45,
-      "has_link": true
-    },
-    {
-      "key": "f11c59dcef414c8f",
-      "author": "mingus77",
-      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mingus77",
-      "posted_relative": "for 15 min siden",
-      "text": "😍 Er det fortsatt sånn at mange LURER på om Amazon skal bruke Autostore😂",
-      "reply_count": null,
-      "is_reply": false,
-      "engagement_numbers": [],
       "links": [],
-      "char_count": 72,
+      "char_count": 88,
       "has_link": false
     }
   ]

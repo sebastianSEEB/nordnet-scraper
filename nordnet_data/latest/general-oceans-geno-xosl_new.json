@@ -1,9 +1,25 @@
 {
   "slug": "general-oceans-geno-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/general-oceans-geno-xosl",
-  "scraped_at": "2027-01-01T19:30:12.434598+00:00",
+  "scraped_at": "2027-01-02T01:05:03.325806+00:00",
   "first_run": false,
   "total_posts_on_page": 8,
-  "new_posts_count": 0,
-  "posts": []
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "7481ec13da70d950",
+      "author": "MAVO",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/mavo",
+      "posted_relative": "for 57 min siden",
+      "text": "Blir trangt inn dørene her etter at enkelte har realisert tap. Lykke til, 2027 blir ett stort år for GENO.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        1
+      ],
+      "links": [],
+      "char_count": 106,
+      "has_link": false
+    }
+  ]
 }

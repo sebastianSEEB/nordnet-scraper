@@ -1,9 +1,38 @@
 {
   "slug": "panoro-energy-pen-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/panoro-energy-pen-xosl",
-  "scraped_at": "2027-01-01T19:25:33.194940+00:00",
+  "scraped_at": "2027-01-02T01:00:26.789159+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 5,
+  "new_posts_count": 2,
+  "posts": [
+    {
+      "key": "87a2fcdbf66d009c",
+      "author": "MagnusFB",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/magnusfb",
+      "posted_relative": "for 2 t siden",
+      "text": "https://www.dagbladet.no/nyheter/nye-angrep-mot-iran/85609246",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.dagbladet.no/nyheter/nye-angrep-mot-iran/85609246"
+      ],
+      "char_count": 61,
+      "has_link": true
+    },
+    {
+      "key": "06f8296fbc5e932f",
+      "author": "DrDrago",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/drdrago",
+      "posted_relative": "for 1 t siden",
+      "text": "· Både Kina og USA har tatt fat fra de nasjonale reservene og gjort dem offentlige. Spørsmålet er om det stopper her, eller om de vil fortsette for å holde prisen nede? Jeg mistenker at Trump gjør dette for å holde prisen nede over jul og nyttår når mange kjører lange strekninger over delstatene, men nå trapper han opp igjen akkurat i tide til at han mister huset og kongressen. Då kan man skylde på opposisjonen for at oljeprisen går opp for å få fortsatte midler til kriget eller øke opinionen.",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 498,
+      "has_link": false
+    }
+  ]
 }
