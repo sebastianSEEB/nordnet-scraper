@@ -1,9 +1,52 @@
 {
   "slug": "frontline-fro-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/frontline-fro-xosl",
-  "scraped_at": "2027-01-02T00:58:45.250993+00:00",
+  "scraped_at": "2027-01-02T07:30:51.052154+00:00",
   "first_run": false,
-  "total_posts_on_page": 7,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 3,
+  "posts": [
+    {
+      "key": "10fd5d0e479c53c5",
+      "author": "Gufas",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/gufas",
+      "posted_relative": "for 4 t siden",
+      "text": "· Stiger nok kraftig... USA og Israel angriper Iran igjen... krigen forlenges betraktelig !! 💥💰💵💥",
+      "reply_count": 1,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 97,
+      "has_link": false
+    },
+    {
+      "key": "486590224bab251f",
+      "author": "Bjørni-RB1",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/bjrni-rb1",
+      "posted_relative": "for 5 t siden",
+      "text": "Så spørsmålet nå er hva skjer på mandag 😂",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [
+        5,
+        2
+      ],
+      "links": [],
+      "char_count": 41,
+      "has_link": false
+    },
+    {
+      "key": "155ed1c8b5280a50",
+      "author": "Risky58",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/risky58",
+      "posted_relative": "for 5 t siden",
+      "text": "Og nå er angrepene igang igjen!",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 31,
+      "has_link": false
+    }
+  ]
 }

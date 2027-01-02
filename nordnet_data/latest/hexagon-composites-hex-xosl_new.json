@@ -1,9 +1,25 @@
 {
   "slug": "hexagon-composites-hex-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/hexagon-composites-hex-xosl",
-  "scraped_at": "2027-01-02T01:02:34.258135+00:00",
+  "scraped_at": "2027-01-02T07:34:46.032317+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 8,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "86f822f6df62642a",
+      "author": "th59",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/th59",
+      "posted_relative": "for 3 t siden",
+      "text": "Anbud utlyst på 175 busser i New York. https://www.transittalent.com/solicitation_listing.cfm?SolicitationID=181621&utm_source=chatgpt.com",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [
+        "https://www.transittalent.com/solicitation_listing.cfm?SolicitationID=181621&utm_source=chatgpt.com"
+      ],
+      "char_count": 138,
+      "has_link": true
+    }
+  ]
 }

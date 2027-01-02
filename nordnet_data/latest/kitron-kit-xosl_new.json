@@ -1,9 +1,23 @@
 {
   "slug": "kitron-kit-xosl",
   "url": "https://www.nordnet.no/aksjer/kurser/kitron-kit-xosl",
-  "scraped_at": "2027-01-02T01:00:23.292088+00:00",
+  "scraped_at": "2027-01-02T07:32:33.450601+00:00",
   "first_run": false,
-  "total_posts_on_page": 9,
-  "new_posts_count": 0,
-  "posts": []
+  "total_posts_on_page": 10,
+  "new_posts_count": 1,
+  "posts": [
+    {
+      "key": "1c31228e1a1ab568",
+      "author": "Valderama64",
+      "profile_url": "https://www.nordnet.no/aksjeforum/medlemmer/valderama64",
+      "posted_relative": "for 1 t siden",
+      "text": "Ingen toll på forsvarsmateriell til USA",
+      "reply_count": null,
+      "is_reply": false,
+      "engagement_numbers": [],
+      "links": [],
+      "char_count": 39,
+      "has_link": false
+    }
+  ]
 }
